@@ -75,6 +75,8 @@ The Sports & Fitness Industry Association estimated that 247.1 million Americans
 
 Two newer guides cover tools for tracking that work: [Fitbod alternatives](/fitness/fitbod-alternatives/) compares strength apps by price and free tier, and our roundup of the [best body composition scales](/fitness/best-body-composition-scales/) explains what smart scales can and can't measure.
 
+Choosing gym equipment? Compare [elliptical vs treadmill](/fitness/elliptical-vs-treadmill/) and [exercise bike vs treadmill](/fitness/exercise-bike-vs-treadmill/) for impact, calories and training goals.
+
 ## FAQs
 
 ### What Percentage of US Adults Meet Aerobic Activity Guidelines?

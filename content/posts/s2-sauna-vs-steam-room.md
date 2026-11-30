@@ -167,6 +167,8 @@ Do not choose either solely because a venue promises detoxification, rapid fat l
 
 Heat is one recovery tool among several. For tracking how you recover, compare [Oura Ring alternatives](/longevity-recovery/oura-ring-alternatives/) and [WHOOP alternatives](/longevity-recovery/whoop-alternatives/). For light-based therapy, see our guide to the [best red light therapy devices](/longevity-recovery/best-red-light-therapy-devices/).
 
+Wondering about timing? Read what research says about using a [sauna before bed](/longevity-recovery/sauna-before-bed/). For other recovery tools, see our guides to [compression boots benefits](/longevity-recovery/compression-boots-benefits/) and [heart rate variability by age](/longevity-recovery/heart-rate-variability-by-age/).
+
 ## FAQs
 
 ### Is a Sauna Healthier Than a Steam Room?

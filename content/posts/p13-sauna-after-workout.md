@@ -149,6 +149,8 @@ An infrared sauna uses radiant heating equipment rather than relying solely on a
 
 There is not enough comparative clinical evidence to say one sauna type reliably delivers superior post-workout recovery. Hardware, installation and research differences are set out in [infrared sauna vs traditional sauna](/longevity-recovery/infrared-sauna-vs-traditional-sauna/).
 
+For another popular recovery tool, see what research shows about [compression boots benefits](/longevity-recovery/compression-boots-benefits/).
+
 ## FAQs
 
 ### Is Using a Sauna After a Workout Beneficial?

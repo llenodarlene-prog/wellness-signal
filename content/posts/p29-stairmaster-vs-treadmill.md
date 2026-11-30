@@ -115,6 +115,8 @@ Pick by what you want to train, not by which machine burns more.
 
 Many gyms have both, so you don't have to choose forever. Our [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/) show the treadmill is the most-used piece of gym equipment among US facility members.
 
+Prefer to sit while you train? Our [exercise bike vs treadmill](/fitness/exercise-bike-vs-treadmill/) comparison covers calories, knees and bike types.
+
 ## FAQs
 
 ### Is 20 Minutes on the StairMaster Better Than 30 Minutes on a Treadmill?

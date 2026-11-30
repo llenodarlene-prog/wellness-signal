@@ -203,6 +203,8 @@ The better choice depends on the desired experience and physical setting rather 
 
 No format eliminates the need to manage heat exposure. Users should follow product instructions, leave if dizzy or unwell, and avoid sauna use when dehydrated or impaired.
 
+Thinking about an evening session? Read what research says about using a [sauna before bed](/longevity-recovery/sauna-before-bed/).
+
 ## FAQs
 
 ### Is an Infrared Sauna Better Than a Traditional Sauna?
