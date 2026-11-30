@@ -94,6 +94,8 @@ Look for patterns rather than single readings. A sudden change that lasts deserv
 
 Get medical help right away if a fast, slow or irregular heartbeat comes with chest pain, fainting, dizziness or shortness of breath, whatever the number on the screen says.
 
+Heart rate isn't the only age-linked heart metric. Our guide to [heart rate variability by age](/longevity-recovery/heart-rate-variability-by-age/) shows reference values and why wearables differ.
+
 ## FAQs
 
 ### What Is a Normal Resting Heart Rate for Adults?

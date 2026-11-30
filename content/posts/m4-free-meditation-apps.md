@@ -206,6 +206,8 @@ Several free nonprofit apps have no commission programme, and that has not affec
 
 If noise or heat is what keeps you awake, two related guides may help: the [best sleep headphones](/mind-sleep/best-sleep-headphones/) for side sleepers, and [Eight Sleep alternatives](/mind-sleep/eight-sleep-alternatives/) for cooling your bed.
 
+Meditation is one part of a good night. Our guide on [how to improve deep sleep](/mind-sleep/how-to-improve-deep-sleep/) covers the NIH-backed habits and what sleep trackers can and can't measure.
+
 ## FAQs About Free Meditation Apps
 
 ### Are There Meditation Apps That Remain Free Forever?
