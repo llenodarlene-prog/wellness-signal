@@ -9,8 +9,8 @@ category: fitness
 slug: exercise-bike-vs-treadmill
 image: exercise-bike-vs-treadmill
 image_alt: A woman rides an exercise bike next to a man running on a treadmill in a bright home gym
-published: 2026-11-27
-publish_time: "19:00"
+published: 2026-12-05
+publish_time: "18:00"
 role: supporting
 draft: false
 ---

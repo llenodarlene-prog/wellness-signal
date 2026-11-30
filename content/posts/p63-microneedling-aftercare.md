@@ -9,8 +9,8 @@ category: beauty-aesthetics
 slug: microneedling-aftercare
 image: microneedling-aftercare
 image_alt: A woman with slightly red cheeks gently applies serum in a bathroom mirror after a facial treatment
-published: 2026-11-29
-publish_time: "11:00"
+published: 2026-12-02
+publish_time: "09:00"
 role: supporting
 draft: false
 ---

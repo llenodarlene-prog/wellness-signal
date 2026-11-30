@@ -9,8 +9,8 @@ category: beauty-aesthetics
 slug: retinol-vs-retinal
 image: retinol-vs-retinal
 image_alt: Two serum bottles on a bathroom counter while a woman applies cream in the mirror behind
-published: 2026-11-28
-publish_time: "09:00"
+published: 2026-12-01
+publish_time: "10:00"
 role: supporting
 draft: false
 ---

@@ -9,8 +9,8 @@ category: beauty-aesthetics
 slug: dermaplaning-vs-microdermabrasion
 image: dermaplaning-vs-microdermabrasion
 image_alt: An aesthetician prepares a client's face for treatment beside a tray with a dermaplaning blade
-published: 2026-11-28
-publish_time: "18:00"
+published: 2026-12-01
+publish_time: "19:00"
 role: supporting
 draft: false
 ---

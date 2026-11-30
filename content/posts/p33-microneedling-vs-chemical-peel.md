@@ -97,6 +97,8 @@ A good consultation should answer these questions.
 
 Who performs the treatment matters as much as the treatment itself. Our guide on [how to choose a Botox injector](/beauty-aesthetics/how-to-choose-a-botox-injector/) covers credential checks that apply to any aesthetic provider. If you're also weighing gentler facials, see [HydraFacial vs microdermabrasion](/beauty-aesthetics/hydrafacial-vs-microdermabrasion/).
 
+For an at-home option, our [retinol vs retinal](/beauty-aesthetics/retinol-vs-retinal/) guide compares two common vitamin A ingredients.
+
 ## FAQs
 
 ### Is Microneedling Better Than a Chemical Peel for Acne Scars?

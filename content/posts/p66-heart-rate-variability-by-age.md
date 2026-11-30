@@ -9,8 +9,8 @@ category: longevity-recovery
 slug: heart-rate-variability-by-age
 image: heart-rate-variability-by-age
 image_alt: Three people of different ages walk together outdoors as one checks his smartwatch
-published: 2026-12-02
-publish_time: "10:00"
+published: 2026-12-03
+publish_time: "20:00"
 role: supporting
 draft: false
 ---
@@ -28,7 +28,7 @@ A 2017 overview in *Frontiers in Public Health* explains the two most common HRV
 - **RMSSD:** the root mean square of successive differences between normal heartbeats. It reflects short-term, beat-to-beat changes, and most wearables use it.
 - **SDNN:** the standard deviation of normal-to-normal heartbeat intervals. It depends heavily on recording length. The overview calls 24-hour SDNN the "gold standard" for medical cardiac risk assessment.
 
-A 24-hour SDNN can't be compared with a short RMSSD reading. Even two RMSSD values can differ if one was taken awake and the other during sleep.
+A 24-hour SDNN can't be compared with a short RMSSD reading. Even two RMSSD values can differ if one was taken awake and the other during sleep. These measures were standardized in 1996 by a joint task force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology.
 
 ## HRV by Age: Reference Values
 
@@ -92,3 +92,4 @@ Devices can measure at different times, handle errors differently and use differ
 
 1. [van den Berg ME et al., *Normal Values of Corrected Heart-Rate Variability in 10-Second Electrocardiograms for All Ages*, Front Physiol 2018 (PMC5934689)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5934689/). Table 4, 13,943 ECGs.
 2. [Shaffer F, Ginsberg JP, *An Overview of Heart Rate Variability Metrics and Norms*, Front Public Health 2017 (PMC5624990)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5624990/). RMSSD and SDNN definitions.
+3. [Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology, *Heart Rate Variability: Standards of Measurement, Physiological Interpretation and Clinical Use*, Circulation 1996](https://pubmed.ncbi.nlm.nih.gov/8598068/). HRV measurement standards.

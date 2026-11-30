@@ -9,8 +9,8 @@ category: beauty-aesthetics
 slug: chemical-peel-aftercare
 image: chemical-peel-aftercare
 image_alt: A woman with a towel on her hair gently applies moisturizer to her slightly flushed face
-published: 2026-11-29
-publish_time: "20:00"
+published: 2026-12-02
+publish_time: "18:00"
 role: supporting
 draft: false
 ---
@@ -60,7 +60,7 @@ The AAD lists these possible side effects, which tend to be mild in experienced 
 - Lighter skin color, after medium and deep peels
 - Scarring, which is very rare when a dermatologist does the peel
 
-DermNet notes that people with darker skin types (Fitzpatrick IV to VI) have a higher risk of pigment changes and raised scarring, so peels should be done cautiously. Choosing an experienced dermatologist matters.
+DermNet notes that people with darker skin types (Fitzpatrick IV to VI) have a higher risk of pigment changes and raised scarring, so peels should be done cautiously. A 2017 review in the *Journal of Cosmetic Dermatology* adds that complications rise with peel depth, and are more likely with darker skin types, certain peeling agents and sun exposure after treatment. Choosing an experienced dermatologist matters.
 
 ## When to Call Your Dermatologist
 
@@ -92,3 +92,4 @@ Yes. The AAD notes redness can last for months in some people. Redness that gets
 
 1. [American Academy of Dermatology, *Chemical Peels: FAQs*](https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs). Healing times, aftercare, makeup timing, sun rules and side effects by peel depth.
 2. [DermNet, *Chemical Peels*](https://dermnetnz.org/topics/chemical-peels). Picking, complications and risk in darker skin types.
+3. [Costa IMC et al., *Review in Peeling Complications*, J Cosmet Dermatol 2017](https://pubmed.ncbi.nlm.nih.gov/28349655/). Complications by depth, skin type and sun exposure.

@@ -96,6 +96,8 @@ Choose based on what you want to change.
 
 The evidence doesn't support calling either one better for aging, pigmentation, pores or acne. Whoever performs the treatment should be properly trained. Our guide on [how to choose a Botox injector](/beauty-aesthetics/how-to-choose-a-botox-injector/) covers qualification checks that apply to any aesthetic provider.
 
+Considering a blade-based option instead? Compare [dermaplaning vs microdermabrasion](/beauty-aesthetics/dermaplaning-vs-microdermabrasion/).
+
 ## FAQs
 
 ### Is HydraFacial the Same as Microdermabrasion?

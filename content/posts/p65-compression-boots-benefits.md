@@ -9,8 +9,8 @@ category: longevity-recovery
 slug: compression-boots-benefits
 image: compression-boots-benefits
 image_alt: A woman relaxes in a reclining chair wearing black inflatable compression boots in a home gym
-published: 2026-11-30
-publish_time: "10:00"
+published: 2026-12-03
+publish_time: "11:00"
 role: supporting
 draft: false
 ---

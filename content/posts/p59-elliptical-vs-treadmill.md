@@ -9,8 +9,8 @@ category: fitness
 slug: elliptical-vs-treadmill
 image: elliptical-vs-treadmill
 image_alt: A woman on an elliptical trainer beside a man running on a treadmill in a bright gym
-published: 2026-11-27
-publish_time: "10:00"
+published: 2026-12-05
+publish_time: "09:00"
 role: supporting
 draft: false
 ---

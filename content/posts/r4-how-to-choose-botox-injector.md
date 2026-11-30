@@ -161,6 +161,8 @@ A short checklist can make it easier to compare providers after an online search
 
 If a provider cannot answer basic questions about licensing, product sourcing, or complication management, deferring the procedure is a reasonable precaution. An online search result is a way to find candidates, not a credentialing process.
 
+The same questions apply to other treatments. See our guides to [retinol vs retinal](/beauty-aesthetics/retinol-vs-retinal/), [dermaplaning vs microdermabrasion](/beauty-aesthetics/dermaplaning-vs-microdermabrasion/), [microneedling aftercare](/beauty-aesthetics/microneedling-aftercare/) and [chemical peel aftercare](/beauty-aesthetics/chemical-peel-aftercare/).
+
 ## FAQs
 
 ### How Do I Check Whether a Botox Injector Is Qualified?

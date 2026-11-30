@@ -9,8 +9,8 @@ category: mind-sleep
 slug: how-to-improve-deep-sleep
 image: how-to-improve-deep-sleep
 image_alt: A woman in a robe reaches to switch off a bedside lamp in a softly lit bedroom
-published: 2026-12-02
-publish_time: "19:00"
+published: 2026-12-04
+publish_time: "10:00"
 role: supporting
 draft: false
 ---
