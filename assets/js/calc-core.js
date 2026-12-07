@@ -20,6 +20,7 @@
 // - Naismith's rule as quoted in Wood et al. 2023 (arXiv:2303.16065)
 // - Cole CR et al., NEJM 1999 (PMID 10536127): heart rate recovery
 // - USDA FoodData Central SR Legacy (2018), public domain CC0 1.0: nutrient values per 100 g
+// - CDC adult BMI categories; WHO Expert Consultation, Lancet 2004 (PMID 14726171) Asian action points
 // - FDA, Spilling the Beans: How Much Caffeine Is Too Much? (12 fl oz typical amounts)
 (function (root) {
   const LB = 0.45359237;
@@ -226,7 +227,17 @@
   };
   const OZ = 28.349523125;
 
-  const core = { LB, IN, toKg, toCm, mifflin, PAL, tdee, deficitTarget, KCAL_PER_G, macros, PROTEIN, protein, MI, cooper, pctChange, RACE, split, paceSec, acsmWalk, acsmRun, kcalPerMin, mphToMpm, leanMass, whr, WHR_CUT, navyBF, CAFFEINE_12OZ, caffeine, walkMinutes, addDays, daysBetween, periodDates, FIGO_CYCLE, FIBER_AI, fiberByKcal, remaining, YD, toMeters, per100, pandolf, wattsToKcalPerHour, netCarbs, metMinutes, metKcal, metBand, naismith, hrr, HRR_ABNORMAL, addClock, recipeTotals, OZ };
+
+  // BMI = kg / m². The US-units factor 703.07 = 0.45359237 kg/lb ÷ (0.0254 m/in)², both exact.
+  const BMI_US = LB / (0.0254 * 0.0254);
+  const bmi = (kg, m) => kg / (m * m);
+  const bmiCategory = b => (b < 18.5 ? 'Underweight' : b < 25 ? 'Healthy weight' : b < 30 ? 'Overweight' : b < 35 ? 'Obesity, class 1' : b < 40 ? 'Obesity, class 2' : 'Obesity, class 3');
+  // Weight (kg) for a target BMI at a given height (m).
+  const weightForBmi = (target, m) => target * m * m;
+  // WHO 2004 expert consultation: additional public health action points for Asian populations.
+  const WHO_ASIA_POINTS = [23, 27.5, 32.5, 37.5];
+
+  const core = { LB, IN, toKg, toCm, mifflin, PAL, tdee, deficitTarget, KCAL_PER_G, macros, PROTEIN, protein, MI, cooper, pctChange, RACE, split, paceSec, acsmWalk, acsmRun, kcalPerMin, mphToMpm, leanMass, whr, WHR_CUT, navyBF, CAFFEINE_12OZ, caffeine, walkMinutes, addDays, daysBetween, periodDates, FIGO_CYCLE, FIBER_AI, fiberByKcal, remaining, YD, toMeters, per100, pandolf, wattsToKcalPerHour, netCarbs, metMinutes, metKcal, metBand, naismith, hrr, HRR_ABNORMAL, addClock, recipeTotals, OZ, BMI_US, bmi, bmiCategory, weightForBmi, WHO_ASIA_POINTS };
   root.WSCore = core;
   if (typeof module !== 'undefined' && module.exports) module.exports = core;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

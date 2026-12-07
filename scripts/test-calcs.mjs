@@ -165,4 +165,12 @@ near(rm.total[1], 2, 1e-12, 'missing not zero-filled sum'); near(rm.missing[1], 
 throws(() => C.recipeTotals([], 0), 'zero servings');
 near(C.OZ * 16, 453.59237, 1e-9, 'oz');
 
+
+// BMI: 70 kg, 1.75 m -> 22.857; US factor 703.0696; 160 lb at 66 in -> 25.82
+near(C.bmi(70, 1.75), 70 / 3.0625, 1e-12, 'bmi metric');
+near(C.BMI_US, 703.0695796, 1e-6, 'bmi 703 factor');
+near(C.bmi(C.toKg(160, 'lb'), 66 * 0.0254), 160 / (66 * 66) * C.BMI_US, 1e-9, 'bmi imperial equals metric'); // 25.82
+if (C.bmiCategory(18.49) !== 'Underweight' || C.bmiCategory(18.5) !== 'Healthy weight' || C.bmiCategory(25) !== 'Overweight' || C.bmiCategory(30) !== 'Obesity, class 1' || C.bmiCategory(40) !== 'Obesity, class 3') throw new Error('bmiCategory'); n++;
+near(C.weightForBmi(25, 1.6764), 25 * 1.6764 * 1.6764, 1e-12, 'weight for bmi'); // 70.26 kg at 5 ft 6 in
+
 console.log(`Calculator core tests passed (${n} assertions).`);
