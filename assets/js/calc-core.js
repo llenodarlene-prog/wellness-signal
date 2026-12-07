@@ -21,6 +21,7 @@
 // - Cole CR et al., NEJM 1999 (PMID 10536127): heart rate recovery
 // - USDA FoodData Central SR Legacy (2018), public domain CC0 1.0: nutrient values per 100 g
 // - CDC adult BMI categories; WHO Expert Consultation, Lancet 2004 (PMID 14726171) Asian action points
+// - CDC Yellow Book, Jet Lag Disorder: 1.5 h/day westward, 1 h/day eastward adaptation
 // - FDA, Spilling the Beans: How Much Caffeine Is Too Much? (12 fl oz typical amounts)
 (function (root) {
   const LB = 0.45359237;
@@ -237,7 +238,31 @@
   // WHO 2004 expert consultation: additional public health action points for Asian populations.
   const WHO_ASIA_POINTS = [23, 27.5, 32.5, 37.5];
 
-  const core = { LB, IN, toKg, toCm, mifflin, PAL, tdee, deficitTarget, KCAL_PER_G, macros, PROTEIN, protein, MI, cooper, pctChange, RACE, split, paceSec, acsmWalk, acsmRun, kcalPerMin, mphToMpm, leanMass, whr, WHR_CUT, navyBF, CAFFEINE_12OZ, caffeine, walkMinutes, addDays, daysBetween, periodDates, FIGO_CYCLE, FIBER_AI, fiberByKcal, remaining, YD, toMeters, per100, pandolf, wattsToKcalPerHour, netCarbs, metMinutes, metKcal, metBand, naismith, hrr, HRR_ABNORMAL, addClock, recipeTotals, OZ, BMI_US, bmi, bmiCategory, weightForBmi, WHO_ASIA_POINTS };
+
+  // Time zones (IANA) via the built-in Intl API, so daylight saving is handled for the given date.
+  // Offset from UTC in minutes for a zone at local noon on an ISO date.
+  const tzOffset = (tz, iso) => {
+    const [y, m, d] = iso.split('-').map(Number);
+    const at = new Date(Date.UTC(y, m - 1, d, 12));
+    const name = new Intl.DateTimeFormat('en-US', { timeZone: tz, timeZoneName: 'longOffset' }).formatToParts(at).find(p => p.type === 'timeZoneName').value;
+    const mt = /GMT([+-])(\d{2}):?(\d{2})?/.exec(name);
+    return mt ? (mt[1] === '-' ? -1 : 1) * (Number(mt[2]) * 60 + Number(mt[3] || 0)) : 0;
+  };
+  // Shortest body-clock shift between two zones: positive = destination ahead (shift earlier, eastward).
+  const zoneShift = (from, to, iso) => {
+    let d = tzOffset(to, iso) - tzOffset(from, iso);
+    if (d > 720) d -= 1440;
+    if (d <= -720) d += 1440;
+    return d / 60;
+  };
+  // CDC Yellow Book average adaptation: 1 h/day eastward, 1.5 h/day westward.
+  const jetDays = (hours, preShift = 0) => {
+    const h = Math.abs(hours), rate = hours > 0 ? 1 : 1.5;
+    const pre = Math.min(preShift, h);
+    return { rate, pre, remaining: h - pre, days: Math.ceil((h - pre) / rate - 1e-9) };
+  };
+
+  const core = { LB, IN, toKg, toCm, mifflin, PAL, tdee, deficitTarget, KCAL_PER_G, macros, PROTEIN, protein, MI, cooper, pctChange, RACE, split, paceSec, acsmWalk, acsmRun, kcalPerMin, mphToMpm, leanMass, whr, WHR_CUT, navyBF, CAFFEINE_12OZ, caffeine, walkMinutes, addDays, daysBetween, periodDates, FIGO_CYCLE, FIBER_AI, fiberByKcal, remaining, YD, toMeters, per100, pandolf, wattsToKcalPerHour, netCarbs, metMinutes, metKcal, metBand, naismith, hrr, HRR_ABNORMAL, addClock, recipeTotals, OZ, BMI_US, bmi, bmiCategory, weightForBmi, WHO_ASIA_POINTS, tzOffset, zoneShift, jetDays };
   root.WSCore = core;
   if (typeof module !== 'undefined' && module.exports) module.exports = core;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

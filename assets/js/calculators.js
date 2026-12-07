@@ -400,28 +400,39 @@
     },
 
     'jet-lag': v => {
-      const errors = {};
-      if (!(v.zones >= 1)) errors.zones = 'Enter at least one time zone.';
-      if (Object.keys(errors).length) return { errors };
-      const zones = Math.round(v.zones);
-      const pre = Math.min(3, Math.max(0, Math.round(v.preshift || 0)), zones);
-      const rate = v.direction === 'west' ? 1.5 : 1;
-      const left = zones - pre;
-      const days = Math.ceil(left / rate);
-      const noPre = Math.ceil(zones / rate);
-      const east = v.direction !== 'west';
+      const C = window.WSCore;
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(v.date || '')) return { errors: { date: 'Choose your arrival date.' } };
+      if (v.from === v.to) return { errors: { to: 'Choose a destination in a different city.' } };
+      let h;
+      try { h = C.zoneShift(v.from, v.to, v.date); } catch { return { errors: { to: 'This browser could not read that time zone.' } }; }
+      const bed = parseClock(v.bed), wake = parseClock(v.wake);
+      if (bed === null || wake === null) return { errors: { bed: 'Enter your usual bedtime and wake time.' } };
+      const name = z => (z.split('/').pop() || z).replace(/_/g, ' ');
+      if (h === 0) return { hero: { icon: 'plane', value: '0 h', label: 'no time difference' }, rows: [['Time difference', 'None on this date']], insight: `${name(v.from)} and ${name(v.to)} are on the same clock time on this date, so there is no jet lag from time zones.` };
+      const east = h > 0, abs = Math.abs(h);
+      const J = C.jetDays(h, Math.round(v.preshift || 0));
+      const dir = east ? 'earlier' : 'later', sign = east ? -1 : 1;
+      const hh = x => `${Math.floor(x)} h${x % 1 ? ' 30 min' : ''}`;
+      const rows = [
+        ['Time difference', `${hh(abs)} (destination is ${hh(abs)} ${east ? 'ahead' : 'behind'})`],
+        ['Body clock needs to shift', `${hh(abs)} ${dir}`, 'clock'],
+        ['Average adjustment rate', `${num(J.rate, 1)} h per day ${east ? '(eastward)' : '(westward)'}`, 'gauge'],
+      ];
+      for (let k = J.pre; k >= 1; k--) {
+        const s = (J.pre - k + 1) * 60 * sign;
+        rows.push([`${k} day${k > 1 ? 's' : ''} before you fly`, `bed ${fmtClock(bed + s)}, wake ${fmtClock(wake + s)} (home time)`, 'moon-stars']);
+      }
+      let left = J.remaining;
+      for (let d = 1; d <= Math.min(J.days, 10); d++) {
+        left = Math.max(0, left - J.rate);
+        rows.push([`Arrival day ${d}`, left > 0 ? `body clock about ${hh(Math.round(left * 2) / 2)} ${east ? 'behind' : 'ahead of'} local time` : 'roughly adjusted', 'calendar']);
+      }
+      rows.push(['Light tip', east ? 'Get bright morning light at your destination; it helps shift your clock earlier' : 'Get bright evening light at your destination; it helps shift your clock later', 'sun']);
       return {
-        hero: { icon: 'plane', value: num(days, 0), label: `estimated ${days === 1 ? 'day' : 'days'} to adjust after arrival` },
-        rows: [
-          ['Hours your body clock must shift', `${zones} h ${east ? 'earlier' : 'later'}`],
-          ['Shifted before you fly', `${pre} h`, 'moon-stars'],
-          ['Average adjustment rate', `${num(rate, 1)} h per day ${east ? '(eastward)' : '(westward)'}`, 'clock'],
-          ['Estimated days to adjust', `${days}${pre ? ` (vs ${noPre} with no pre-trip shift)` : ''}`, 'calendar'],
-        ],
-        insight: east
-          ? `Flying east means your body clock has to move earlier, which is harder. In the 2 to 3 days before you fly, going to bed and waking up 1 hour earlier each day can cut your adjustment time.`
-          : `Flying west means your body clock has to move later, which most people find easier. In the 2 to 3 days before you fly, going to bed and waking up 1 hour later each day can cut your adjustment time.`,
-        note: 'Averages from the CDC Yellow Book. Sleep on the flight, light exposure and age all change how quickly you adjust.',
+        hero: { icon: 'plane', value: num(J.days, 0), label: `estimated ${J.days === 1 ? 'day' : 'days'} to adjust after arrival` },
+        rows,
+        insight: `On ${new Date(`${v.date}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}, ${name(v.to)} is ${hh(abs)} ${east ? 'ahead of' : 'behind'} ${name(v.from)}. Flying ${east ? 'east' : 'west'}, your body clock may take about ${J.days} ${J.days === 1 ? 'day' : 'days'} to adjust${J.pre ? ` after shifting ${J.pre} h before the trip` : ''}. Aim for your usual ${fmtClock(bed)} bedtime in local time from the first night.`,
+        note: 'Averages from the CDC Yellow Book. Sleep on the flight, light exposure and age all change how quickly you adjust. For long trips, a travel health clinician can help with a personal plan.',
       };
     },
 
