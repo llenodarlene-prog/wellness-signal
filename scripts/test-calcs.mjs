@@ -173,4 +173,15 @@ near(C.bmi(C.toKg(160, 'lb'), 66 * 0.0254), 160 / (66 * 66) * C.BMI_US, 1e-9, 'b
 if (C.bmiCategory(18.49) !== 'Underweight' || C.bmiCategory(18.5) !== 'Healthy weight' || C.bmiCategory(25) !== 'Overweight' || C.bmiCategory(30) !== 'Obesity, class 1' || C.bmiCategory(40) !== 'Obesity, class 3') throw new Error('bmiCategory'); n++;
 near(C.weightForBmi(25, 1.6764), 25 * 1.6764 * 1.6764, 1e-12, 'weight for bmi'); // 70.26 kg at 5 ft 6 in
 
+
+// Time zones with daylight saving: New York -> London is +5 h in July, +4 h on Mar 15 2026 (US DST started Mar 8, UK Mar 29)
+near(C.zoneShift('America/New_York', 'Europe/London', '2026-07-01'), 5, 0, 'NY-LON summer');
+near(C.zoneShift('America/New_York', 'Europe/London', '2026-03-15'), 4, 0, 'NY-LON DST gap');
+// Los Angeles -> Tokyo in January: +17 h wraps to -7 h (a 7 h westward body-clock shift)
+near(C.zoneShift('America/Los_Angeles', 'Asia/Tokyo', '2026-01-15'), -7, 0, 'LA-TYO wrap');
+near(C.zoneShift('Europe/London', 'Asia/Kolkata', '2026-01-15'), 5.5, 0, 'half-hour zone');
+// Jet lag days: 6 h east, no pre-shift -> 6 days; with 2 h pre-shift -> 4; 9 h west -> 6 days
+near(C.jetDays(6).days, 6, 0, 'east 6'); near(C.jetDays(6, 2).days, 4, 0, 'east pre 2'); near(C.jetDays(-9).days, 6, 0, 'west 9');
+near(C.jetDays(-7).days, 5, 0, 'west 7'); // 7 / 1.5 = 4.67 -> 5
+
 console.log(`Calculator core tests passed (${n} assertions).`);
