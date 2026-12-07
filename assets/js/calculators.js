@@ -303,27 +303,49 @@
     },
 
     'bmi': v => {
+      const C = window.WSCore;
       const errors = {};
       if (!(v.weight > 0)) errors.weight = 'Enter your weight.';
-      if (!(v.height > 0)) errors.height = 'Enter your height.';
+      let inches = null, cm = null;
+      if (v.hunit === 'ft') {
+        if (!(v.feet >= 3 && v.feet <= 8)) errors.feet = 'Enter feet from 3 to 8.';
+        else if (v.inches != null && !(v.inches >= 0 && v.inches < 12)) errors.inches = 'Enter inches from 0 to 11.';
+        else inches = v.feet * 12 + (v.inches || 0);
+      } else if (!(v.height > 0)) errors.height = 'Enter your height.';
+      else if (v.hunit === 'cm') cm = v.height; else inches = v.height;
       if (Object.keys(errors).length) return { errors };
-      const kg = toKg(v.weight, v.wunit);
-      const m = (v.hunit === 'cm' ? v.height : v.height * 2.54) / 100;
-      const bmi = kg / (m * m);
-      if (bmi < 8 || bmi > 120) return { errors: { height: 'Check your height and weight units.' } };
-      const cat = bmi < 18.5 ? 'Underweight' : bmi < 25 ? 'Healthy weight' : bmi < 30 ? 'Overweight' : bmi < 35 ? 'Obesity, class 1' : bmi < 40 ? 'Obesity, class 2' : 'Obesity, class 3';
-      const lo = 18.5 * m * m, hi = 24.9 * m * m;
-      const show = kgv => (v.wunit === 'kg' ? `${num(kgv, 1)} kg` : `${num(kgv / 0.45359237, 0)} lb`);
+      const m = cm != null ? cm / 100 : inches * 0.0254;
+      const kg = C.toKg(v.weight, v.wunit);
+      const b = C.bmi(kg, m);
+      if (b < 8 || b > 120) return { errors: { [v.hunit === 'ft' ? 'feet' : 'height']: 'Check your height and weight units.' } };
+      const show = x => (v.wunit === 'kg' ? `${num(x, 1)} kg` : `${num(x / C.LB, 0)} lb`);
+      const hText = cm != null ? `${num(cm, 0)} cm` : `${Math.floor(inches / 12)} ft ${num(inches % 12, 1).replace(/\.0$/, '')} in`;
+      if (v.agegroup === 'young') {
+        return {
+          hero: { icon: 'scale', value: num(b, 1), label: 'BMI (adult categories do not apply under 20)' },
+          rows: [['BMI', num(b, 1)], ['Category', 'Use BMI-for-age percentiles', 'activity']],
+          insight: `Your BMI works out to ${num(b, 1)}, but for ages 2 to 19 the CDC interprets BMI as a percentile for age and sex, not with adult categories. Use the CDC Child and Teen BMI Calculator.`,
+        };
+      }
+      const cat = C.bmiCategory(b);
+      const lo = C.weightForBmi(18.5, m), hi = C.weightForBmi(24.9, m);
+      const rows = [
+        ['BMI', num(b, 1)],
+        ['CDC adult category', cat, 'activity'],
+        [`Healthy weight range at ${hText}`, `${show(lo)} to ${show(hi)}`, 'scale'],
+      ];
+      if (kg > hi) rows.push(['Change to reach the top of that range', `lose about ${show(kg - hi)}`, 'trending-down']);
+      else if (kg < lo) rows.push(['Change to reach the bottom of that range', `gain about ${show(lo - kg)}`, 'trending-up']);
+      if (v.asia === 'yes') {
+        const pts = C.WHO_ASIA_POINTS; const above = pts.filter(p => b >= p);
+        rows.push(['WHO action points for Asian populations', above.length ? `at or above ${above[above.length - 1]} (points: 23, 27.5, 32.5, 37.5)` : 'below the first point, 23', 'flag']);
+      }
       return {
-        hero: { icon: 'scale', value: num(bmi, 1), label: `BMI · ${cat.toLowerCase()}` },
-        rows: [
-          ['BMI', num(bmi, 1)],
-          ['CDC adult category', cat, 'activity'],
-          ['Healthy weight range for your height', `${show(lo)} to ${show(hi)}`, 'scale'],
-        ],
-        range: { title: 'Where your BMI falls', min: 15, max: 45, value: Math.min(45, Math.max(15, bmi)), fmt: n => num(n, 1), bands: [['Under', 15, 18.5], ['Healthy', 18.5, 25], ['Over', 25, 30], ['Obesity', 30, 45]] },
-        insight: `A BMI of ${num(bmi, 1)} falls in the CDC's ${cat.toLowerCase()} category for adults. BMI is a screening tool; it doesn't measure body fat or health directly.`,
-        note: 'For adults 20 and older. Children and teens use BMI-for-age percentiles.',
+        hero: { icon: 'scale', value: num(b, 1), label: `BMI · ${cat.toLowerCase()}` },
+        rows,
+        range: { title: 'Where your BMI falls', min: 15, max: 45, value: Math.min(45, Math.max(15, b)), fmt: n => num(n, 1), bands: [['Under', 15, 18.5], ['Healthy', 18.5, 25], ['Over', 25, 30], ['Obesity', 30, 45]] },
+        insight: `At ${show(kg)} and ${hText}, your BMI is ${num(b, 1)}, in the CDC's ${cat.toLowerCase()} category for adults. BMI is a screening tool; it doesn't measure body fat or health directly.`,
+        note: 'For adults 20 and older. BMI can overestimate body fat in very muscular people.',
       };
     },
 
