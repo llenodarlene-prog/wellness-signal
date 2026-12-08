@@ -184,4 +184,16 @@ near(C.zoneShift('Europe/London', 'Asia/Kolkata', '2026-01-15'), 5.5, 0, 'half-h
 near(C.jetDays(6).days, 6, 0, 'east 6'); near(C.jetDays(6, 2).days, 4, 0, 'east pre 2'); near(C.jetDays(-9).days, 6, 0, 'west 9');
 near(C.jetDays(-7).days, 5, 0, 'west 7'); // 7 / 1.5 = 4.67 -> 5
 
+
+// Sleep efficiency: 8 h in bed (480 min), 20 min to fall asleep, 40 min awake -> 420/480 = 87.5%
+near(C.sleepEfficiency(420, 480), 87.5, 1e-12, 'sleep eff'); throws(() => C.sleepEfficiency(400, 0), 'zero tib');
+// Pool lengths: 1 mile (1609.344 m) in a 25 yd pool (22.86 m) = 70.4 lengths; 1500 m in 50 m = 30
+near(C.poolLengths(1609.344, 25 * 0.9144), 70.4, 1e-9, 'mile in 25yd'); near(C.poolLengths(1500, 50), 30, 0, '1500 in 50m');
+// FTP: 250 W 20-min -> 237.5 classic; 220 recreational -> 220 at 0.88 = 220
+near(C.ftpFrom20(250), 237.5, 1e-12, 'ftp classic'); near(C.ftpFrom20(250, 'recreational'), 220, 1e-9, 'ftp rec'); near(C.ftpFrom20(250, 'professional'), 240, 1e-9, 'ftp pro');
+throws(() => C.ftpFrom20(250, 'elite'), 'ftp level');
+near(C.COGGAN_ZONES[3][2], 91, 0, 'z4 low'); near(C.COGGAN_ZONES[3][3], 105, 0, 'z4 high');
+// Cost: 20 units x $15 + $25 fee = $325; 8% tax -> $351
+let tc = C.treatmentCost({ units: 20, perUnit: 15, fees: 25, taxPct: 8 }); near(tc.subtotal, 325, 1e-12, 'cost sub'); near(tc.total, 351, 1e-9, 'cost total');
+
 console.log(`Calculator core tests passed (${n} assertions).`);

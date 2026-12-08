@@ -27,6 +27,7 @@
     const h = Math.floor(total / 3600), m = Math.floor((total % 3600) / 60), s = total % 60;
     return h ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}` : `${m}:${String(s).padStart(2, '0')}`;
   };
+  const fmtH = m => `${Math.floor(m / 60)} h ${String(Math.round(m % 60)).padStart(2, '0')} min`;
   const parseClock = text => { const m = /^(\d{1,2}):(\d{2})/.exec(text || ''); return m ? Number(m[1]) * 60 + Number(m[2]) : null; };
   const fmtClock = mins => {
     const t = ((Math.round(mins) % 1440) + 1440) % 1440;
@@ -1039,6 +1040,112 @@
         rows,
         insight: `This recipe has about ${num(r.total[0], 0)} calories in total, or ${num(r.perServing[0], 0)} per serving, with ${num(r.perServing[1], 1)} g protein, ${num(r.perServing[3], 1)} g carbohydrate and ${num(r.perServing[2], 1)} g fat per serving.`,
         note: miss ? '* USDA has no value for this nutrient in at least one ingredient, so that total is incomplete.' : 'Values are for ingredients as entered, raw or cooked as described in each USDA entry.',
+      };
+    },
+
+    'sleep-efficiency': v => {
+      const C = window.WSCore;
+      const b = parseClock(v.bed), u = parseClock(v.up);
+      if (b === null || u === null) return { errors: { bed: 'Enter the time you got into and out of bed.' } };
+      let tib = (u - b + 1440) % 1440;
+      if (tib < 60) return { errors: { up: 'Check the times: that is under an hour in bed.' } };
+      const awake = (v.latency || 0) + (v.waso || 0) + (v.early || 0);
+      if (awake >= tib) return { errors: { waso: 'Time awake is longer than your time in bed.' } };
+      const tst = tib - awake, se = C.sleepEfficiency(tst, tib), N = C.NSF_SLEEP;
+      const ok = (x, good) => good ? 'meets the NSF marker' : 'outside the NSF marker';
+      const rows = [
+        ['Time in bed', fmtH(tib), 'bed'],
+        ['Time asleep', fmtH(tst), 'zzz'],
+        ['Time awake in bed', fmtH(awake), 'hourglass'],
+        ['Fell asleep in', `${v.latency || 0} min (${ok(0, (v.latency || 0) <= N.latency)} of 30 min or less)`, 'hourglass'],
+        ['Awake after first falling asleep', `${v.waso || 0} min (${ok(0, (v.waso || 0) <= N.waso)} of 20 min or less)`, 'zzz'],
+      ];
+      if (v.wakings !== undefined) rows.push(['Awakenings over 5 min', `${v.wakings} (${ok(0, v.wakings <= N.awakenings)} of 1 or fewer)`, 'list-check']);
+      return {
+        hero: { icon: 'bed', value: `${num(se, 1)}%`, label: 'sleep efficiency' },
+        rows,
+        range: { title: 'Sleep efficiency', min: 50, max: 100, value: Math.max(50, se), fmt: n => `${num(n, 0)}%`, bands: [['Below 85%', 50, 85], ['85% or higher', 85, 100]] },
+        insight: `You slept ${fmtH(tst)} of ${fmtH(tib)} in bed, a sleep efficiency of ${num(se, 1)}%. The National Sleep Foundation's expert panel treats 85% or higher as a marker of good sleep quality for most adults.`,
+        note: se < 85 ? 'A lower number for one night is common. Track a week or two before reading much into it.' : '',
+      };
+    },
+
+    'swimming-laps': v => {
+      const C = window.WSCore;
+      const per = Number(v.lap) || 1;
+      let poolM, poolLabel;
+      if (v.pool === 'custom') {
+        if (!(v.custom > 0)) return { errors: { custom: 'Enter your pool length.' } };
+        poolM = v.custom * ({ m: 1, yd: C.YD, ft: 0.3048 }[v.cunit] || 1);
+        poolLabel = `${num(v.custom, 1)} ${v.cunit}`;
+      } else { poolM = { '25yd': 25 * C.YD, '25m': 25, '50m': 50 }[v.pool]; poolLabel = v.pool.replace(/(yd|m)$/, ' $1'); }
+      const lapWord = per === 2 ? 'laps (there and back)' : 'laps (one length each)';
+      if (v.mode === 'count') {
+        if (!(v.count > 0)) return { errors: { count: 'Enter the lengths you swam.' } };
+        const d = v.count * poolM;
+        return {
+          hero: { icon: 'route', value: `${num(d, 0)} m`, label: `${num(v.count, 0)} lengths of a ${poolLabel} pool` },
+          rows: [['Meters', num(d, 1)], ['Yards', num(d / C.YD, 1), 'flag'], ['Miles', num(d / 1609.344, 3), 'route'], ['Kilometers', num(d / 1000, 3), 'route'], [`Laps, ${per === 2 ? 'there and back' : 'one length each'}`, num(v.count / per, 1), 'list-check']],
+          insight: `${num(v.count, 0)} lengths of a ${poolLabel} pool is ${num(d, 0)} meters, or ${num(d / C.YD, 0)} yards.`,
+        };
+      }
+      if (!(v.distance > 0)) return { errors: { distance: 'Enter the distance you want to swim.' } };
+      const dM = v.distance * ({ mi: 1609.344, km: 1000, m: 1, yd: C.YD }[v.dunit] || 1);
+      const L = C.poolLengths(dM, poolM), laps = L / per;
+      const unitName = { mi: v.distance === 1 ? 'mile' : 'miles', km: 'km', m: 'meters', yd: 'yards' }[v.dunit];
+      return {
+        hero: { icon: 'list-check', value: num(L, 1), label: `lengths of a ${poolLabel} pool` },
+        rows: [['Lengths', num(L, 1), 'ruler'], [`Laps, ${per === 2 ? 'there and back' : 'one length each'}`, num(laps, 1), 'list-check'], ['Whole lengths to cover it', num(Math.ceil(L - 1e-9), 0), 'flag'], ['Distance in meters', num(dM, 1), 'route'], ['Distance in yards', num(dM / C.YD, 1), 'route']],
+        insight: `${num(v.distance, 2)} ${unitName} is ${num(L, 1)} lengths of a ${poolLabel} pool, or ${num(laps, 1)} ${lapWord}.`,
+        note: L % 1 > 1e-9 ? `Not a whole number of lengths. Swim ${Math.ceil(L - 1e-9)} lengths to cover the full distance.` : '',
+      };
+    },
+
+    'ftp': v => {
+      const C = window.WSCore;
+      if (!(v.watts >= 50)) return { errors: { watts: 'Enter your 20-minute average power in watts.' } };
+      const ftp = C.ftpFrom20(v.watts, v.level || 'classic');
+      const rows = [['20-minute power', `${num(v.watts, 0)} W`, 'bolt'], ['Factor used', `${num(C.FTP_FACTORS[v.level || 'classic'] * 100, 0)}%`, 'gauge']];
+      let wkg;
+      if (v.weight > 0) { const kg = v.wunit === 'kg' ? v.weight : v.weight * C.LB; wkg = ftp / kg; rows.push(['FTP per kilogram', `${num(wkg, 2)} W/kg`, 'scale']); }
+      ['recreational', 'trained', 'classic', 'professional'].forEach(k => { if (k !== (v.level || 'classic')) rows.push([`At ${num(C.FTP_FACTORS[k] * 100, 0)}%`, `${num(C.ftpFrom20(v.watts, k), 0)} W`, 'chart-bar']); });
+      return {
+        hero: { icon: 'bolt', value: `${num(ftp, 0)} W`, label: 'estimated FTP' },
+        rows,
+        insight: `A 20-minute average of ${num(v.watts, 0)} W gives an estimated FTP of ${num(ftp, 0)} W${wkg ? `, or ${num(wkg, 2)} W/kg` : ''}. Use it to set your power zones.`,
+      };
+    },
+
+    'power-zones': v => {
+      const C = window.WSCore;
+      if (!(v.ftp >= 50)) return { errors: { ftp: 'Enter your FTP in watts.' } };
+      const w = p => Math.round(v.ftp * p / 100);
+      const rows = C.COGGAN_ZONES.map(([z, name, lo, hi]) => [`Zone ${z}: ${name}`, lo === null && hi === null ? 'Maximal sprints' : lo === null ? `Under ${w(hi)} W (≤${hi}%)` : hi === null ? `${w(lo)} W and up (≥${lo}%)` : `${w(lo)}–${w(hi)} W (${lo}–${hi}%)`, 'gauge']);
+      return {
+        hero: { icon: 'gauge', value: `${w(56)}–${w(75)} W`, label: 'Zone 2 endurance' },
+        rows,
+        insight: `With an FTP of ${num(v.ftp, 0)} W, endurance riding (zone 2) is ${w(56)}–${w(75)} W and threshold work (zone 4) is ${w(91)}–${w(105)} W.`,
+        note: 'Coggan lists zone 1 as up to 55% and zone 6 from 121%. Watts are rounded to the nearest whole number.',
+      };
+    },
+
+    'botox-cost': v => {
+      const C = window.WSCore;
+      const unit = v.pricing !== 'area';
+      if (unit && !(v.units > 0)) return { errors: { units: 'Enter the units in your quote.' } };
+      if (unit && !(v.perUnit > 0)) return { errors: { perUnit: 'Enter the price per unit.' } };
+      if (!unit && !(v.flat > 0)) return { errors: { flat: 'Enter the area price.' } };
+      const c = C.treatmentCost({ units: unit ? v.units : 0, perUnit: unit ? v.perUnit : 0, flat: unit ? 0 : v.flat, fees: v.fees || 0, taxPct: v.tax || 0 });
+      const n = v.perYear || 1;
+      const rows = [];
+      if (unit) rows.push(['Product', `${num(v.units, 0)} units × ${money(v.perUnit)} = ${money(v.units * v.perUnit)}`, 'receipt']);
+      else rows.push(['Area price', money(v.flat), 'receipt']);
+      rows.push(['Fees', money(v.fees || 0), 'plus'], ['Subtotal', money(c.subtotal), 'receipt'], ['Tax', money(c.tax), 'percentage'], [`Yearly, ${n} treatment${n === 1 ? '' : 's'}`, money(c.total * n), 'calendar']);
+      return {
+        hero: { icon: 'receipt', value: money(c.total), label: 'per treatment' },
+        rows,
+        insight: `Your quote comes to ${money(c.total)} per treatment, or ${money(c.total * n)} a year at ${n} treatment${n === 1 ? '' : 's'}.`,
+        note: 'Units are not interchangeable between Botox, Dysport, Xeomin and other brands, so compare quotes for the same product.',
       };
     },
 
