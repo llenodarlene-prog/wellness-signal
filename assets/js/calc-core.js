@@ -22,6 +22,8 @@
 // - USDA FoodData Central SR Legacy (2018), public domain CC0 1.0: nutrient values per 100 g
 // - CDC adult BMI categories; WHO Expert Consultation, Lancet 2004 (PMID 14726171) Asian action points
 // - CDC Yellow Book, Jet Lag Disorder: 1.5 h/day westward, 1 h/day eastward adaptation
+// - Reed & Sacco 2016 (PMID 26194727) sleep efficiency; NSF 2017 sleep quality indicators (PMID 28346153)
+// - Borszcz 2019/2020 and Sitko 2023 (FTP 20-min factors); Coggan power training levels
 // - FDA, Spilling the Beans: How Much Caffeine Is Too Much? (12 fl oz typical amounts)
 (function (root) {
   const LB = 0.45359237;
@@ -262,7 +264,42 @@
     return { rate, pre, remaining: h - pre, days: Math.ceil((h - pre) / rate - 1e-9) };
   };
 
-  const core = { LB, IN, toKg, toCm, mifflin, PAL, tdee, deficitTarget, KCAL_PER_G, macros, PROTEIN, protein, MI, cooper, pctChange, RACE, split, paceSec, acsmWalk, acsmRun, kcalPerMin, mphToMpm, leanMass, whr, WHR_CUT, navyBF, CAFFEINE_12OZ, caffeine, walkMinutes, addDays, daysBetween, periodDates, FIGO_CYCLE, FIBER_AI, fiberByKcal, remaining, YD, toMeters, per100, pandolf, wattsToKcalPerHour, netCarbs, metMinutes, metKcal, metBand, naismith, hrr, HRR_ABNORMAL, addClock, recipeTotals, OZ, BMI_US, bmi, bmiCategory, weightForBmi, WHO_ASIA_POINTS, tzOffset, zoneShift, jetDays };
+
+  // Sleep efficiency = total sleep time ÷ time in bed × 100 (Reed & Sacco 2016).
+  const sleepEfficiency = (tstMin, tibMin) => {
+    if (!(tibMin > 0)) throw new Error('time in bed must be above zero');
+    return tstMin / tibMin * 100;
+  };
+  // National Sleep Foundation good-sleep indicators (Ohayon et al. 2017).
+  const NSF_SLEEP = { efficiency: 85, latency: 30, waso: 20, awakenings: 1 };
+
+  // Swimming lengths: distance ÷ pool length (both in meters).
+  const poolLengths = (distM, poolM) => {
+    if (!(poolM > 0)) throw new Error('pool length must be above zero');
+    return distM / poolM;
+  };
+
+  // FTP from a 20-minute test. Classic Allen & Coggan factor 0.95; Sitko et al. 2023 level-specific factors.
+  const FTP_FACTORS = { classic: 0.95, professional: 0.96, wellTrained: 0.95, trained: 0.92, recreational: 0.88 };
+  const ftpFrom20 = (watts20, level = 'classic') => {
+    const f = FTP_FACTORS[level];
+    if (!f) throw new Error(`unknown level ${level}`);
+    return watts20 * f;
+  };
+  // Coggan power training levels, % of FTP (TrainingPeaks, A. Coggan). null = open-ended.
+  const COGGAN_ZONES = [
+    [1, 'Active recovery', null, 55], [2, 'Endurance', 56, 75], [3, 'Tempo', 76, 90],
+    [4, 'Lactate threshold', 91, 105], [5, 'VO2 max', 106, 120], [6, 'Anaerobic capacity', 121, null],
+    [7, 'Neuromuscular power', null, null],
+  ];
+
+  // Treatment cost: units × price per unit (or a flat price) + fees, then tax %.
+  const treatmentCost = ({ units = 0, perUnit = 0, flat = 0, fees = 0, taxPct = 0 }) => {
+    const sub = units * perUnit + flat + fees;
+    return { subtotal: sub, tax: sub * taxPct / 100, total: sub * (1 + taxPct / 100) };
+  };
+
+  const core = { LB, IN, toKg, toCm, mifflin, PAL, tdee, deficitTarget, KCAL_PER_G, macros, PROTEIN, protein, MI, cooper, pctChange, RACE, split, paceSec, acsmWalk, acsmRun, kcalPerMin, mphToMpm, leanMass, whr, WHR_CUT, navyBF, CAFFEINE_12OZ, caffeine, walkMinutes, addDays, daysBetween, periodDates, FIGO_CYCLE, FIBER_AI, fiberByKcal, remaining, YD, toMeters, per100, pandolf, wattsToKcalPerHour, netCarbs, metMinutes, metKcal, metBand, naismith, hrr, HRR_ABNORMAL, addClock, recipeTotals, OZ, BMI_US, bmi, bmiCategory, weightForBmi, WHO_ASIA_POINTS, tzOffset, zoneShift, jetDays, sleepEfficiency, NSF_SLEEP, poolLengths, FTP_FACTORS, ftpFrom20, COGGAN_ZONES, treatmentCost };
   root.WSCore = core;
   if (typeof module !== 'undefined' && module.exports) module.exports = core;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
