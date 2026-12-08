@@ -89,7 +89,7 @@ Average VO2 max is lower in older age groups, but that doesn't predict every per
 
 ### Are Apple Watch and Garmin VO2 Max Readings Accurate?
 
-They're estimates from a formula, not direct measurements of the oxygen you breathe. How useful they are depends on the device's validation, your recorded workouts and signal quality. A lab cardiopulmonary exercise test is the direct measure when you need precision.
+They're estimates from a formula, not direct measurements of the oxygen you breathe. How useful they are depends on the device's validation, your recorded workouts and signal quality. A lab cardiopulmonary exercise test is the direct measure when you need precision. Without a lab, a timed 12-minute run gives a field estimate, which the [VO2 Max Calculator](/vo2-max-calculator/) works out from your distance.
 
 ### Is a Higher VO2 Max Always Better?
 

@@ -31,7 +31,7 @@ Your sleep moves through stages in cycles all night. The goal isn't to maximize 
 
 **Six devices tested against a sleep lab.** A 2025 study in *Sleep Advances* had 62 adults spend a night in a sleep lab wearing Fitbit, Withings, Garmin, WHOOP and Apple devices. All devices detected more than 90% of sleep, but they were much worse at detecting wake, correctly identifying only 29% to 52% of it. Agreement with the lab was fair to moderate. Interestingly, the devices identified deep and REM sleep more accurately than light sleep or wake. The authors said they're best for tracking prolonged, significant changes, not single nights.
 
-**A meta-analysis of 24 studies.** A 2025 review in the *Journal of Clinical Sleep Medicine* pooled 798 people across 24 studies. Wrist trackers differed significantly from lab results for total sleep time, sleep efficiency, time to fall asleep and time awake after falling asleep. On average, they reported about 17 minutes less total sleep than the lab.
+**A meta-analysis of 24 studies.** A 2025 review in the *Journal of Clinical Sleep Medicine* pooled 798 people across 24 studies. Wrist trackers differed significantly from lab results for total sleep time, sleep efficiency, time to fall asleep and time awake after falling asleep. On average, they reported about 17 minutes less total sleep than the lab. A simple sleep diary is another way to watch trends, and the [Sleep Efficiency Calculator](/sleep-efficiency-calculator/) turns your bedtimes and wake-ups into a percentage.
 
 So treat one low deep-sleep reading as a device estimate, not a diagnosis.
 

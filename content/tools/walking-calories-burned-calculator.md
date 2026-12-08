@@ -35,7 +35,7 @@ A 160 lb (72.6 kg) person walking at 3.0 mph on flat ground moves at about 80.5 
 
 The incline term is 1.8 × speed × grade. At a 5% grade it adds 0.09 × speed, which nearly doubles the speed-related part of the equation (0.1 × speed). That is why even a modest slope raises the estimate sharply. On a treadmill, small grade changes are an easy way to raise intensity without walking faster.
 
-The calculator also shows your result on a MET scale. One MET is the energy you use at rest. The CDC classes activity that burns 3 to 5.9 METs as moderate intensity and 6 METs or more as vigorous. It lists walking briskly, at 2.5 mph or faster, as an example of moderate activity.
+The calculator also shows your result on a MET scale. One MET is the energy you use at rest. The CDC classes activity that burns 3 to 5.9 METs as moderate intensity and 6 METs or more as vigorous. It lists walking briskly, at 2.5 mph or faster, as an example of moderate activity. To add up MET-minutes from several activities across a week, use the [METs Calculator](/mets-calculator/).
 
 ## How Accurate Is the Estimate?
 
