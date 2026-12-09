@@ -37,7 +37,7 @@ You swim 1,000 yards in 20:00 in a 25-yard pool.
 
 ## Short Course vs Long Course
 
-A 25-yard or 25-meter pool is a short course, and a 50-meter pool is a long course. A short-course swim has twice as many turns as the same distance in a 50-meter pool, so compare paces from the same pool length when you can.
+A 25-yard or 25-meter pool is a short course, and a 50-meter pool is a long course. A short-course swim has twice as many turns as the same distance in a 50-meter pool, so compare paces from the same pool length when you can. To plan a set distance in lengths or laps, use the [Swimming Lap Calculator](/swimming-lap-calculator/).
 
 Runners can compare their pace with the [Running Pace Calculator](/running-pace-calculator/). To train at the right effort, try the [Heart Rate Zone Calculator](/heart-rate-zone-calculator/). For a look at how exercise habits compare, see our [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/).
 

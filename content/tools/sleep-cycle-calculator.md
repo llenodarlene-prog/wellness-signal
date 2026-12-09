@@ -45,6 +45,7 @@ In cycle terms, five cycles give 7.5 hours of sleep and six cycles give 9 hours.
 - **Keep a consistent schedule.** Going to bed and waking at similar times each day supports regular sleep.
 - **Use it to plan, not to worry.** If you wake mid-cycle, you can still feel fine; many factors affect how rested you feel.
 - **Track the week.** The [Sleep Debt Calculator](/sleep-debt-calculator/) shows how your nightly hours compare with your target over seven nights.
+- **Crossing time zones?** The [Jet Lag Calculator](/jet-lag-calculator/) estimates how many days your body clock may need to adjust.
 
 Wind-down routines can help too. Some people use guided audio before bed; the comparison of [meditation apps for sleep](/mind-sleep/meditation-apps-for-sleep-compared/) looks at options with free sleep content.
 

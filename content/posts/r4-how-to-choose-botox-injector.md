@@ -99,7 +99,7 @@ Ask whether the clinic offers follow-up evaluation and how it addresses concerns
 
 ### 8. Compare Pricing Without Using Cost as a Safety Proxy
 
-A low advertised price does not automatically indicate poor care, and a higher price does not prove superior skills. The important questions are what product is used, who administers it, whether the quote is clear, and what clinical services are included.
+A low advertised price does not automatically indicate poor care, and a higher price does not prove superior skills. The important questions are what product is used, who administers it, whether the quote is clear, and what clinical services are included. Once you have a written quote, the [Botox Cost Calculator](/botox-cost-calculator/) adds up units, fees and tax so you can compare clinics using the same product.
 
 Be cautious of pressure to purchase large packages before a proper assessment or to proceed because a discount expires soon. An informed medical decision should not depend on a countdown offer.
 

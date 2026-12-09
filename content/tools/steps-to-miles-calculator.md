@@ -10,7 +10,7 @@ updated: 2026-10-31
 related_tools: steps-to-calories-calculator, walking-calories-burned-calculator, running-pace-calculator
 ---
 
-Converting steps to miles comes down to one number: how long each of your steps is. Multiply your step count by your step length and you have your distance. This calculator does that conversion and shows the result as miles, kilometers and steps per mile.
+Converting steps to miles comes down to one number: how long each of your steps is. Multiply your step count by your step length and you have your distance. This calculator does that conversion and shows the result as miles, kilometers and steps per mile. Once you know the distance, the [Walking Time Calculator](/walking-time-calculator/) shows how long it takes at your pace.
 
 You can estimate step length from your height, or enter a step length you have measured yourself. The measured option is more accurate, and it takes only a few minutes to work out.
 

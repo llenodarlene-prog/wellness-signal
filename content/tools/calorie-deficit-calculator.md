@@ -10,7 +10,7 @@ updated: 2026-11-18
 related_tools: tdee-calculator, bmr-calculator, macro-calculator
 ---
 
-A calorie deficit means eating fewer calories than your body uses. This calorie deficit calculator subtracts the deficit you choose from your maintenance calories to show the daily intake that implies. It's simple arithmetic, not a prediction of how much weight you'll lose or how fast.
+A calorie deficit means eating fewer calories than your body uses. This calorie deficit calculator subtracts the deficit you choose from your maintenance calories to show the daily intake that implies. It's simple arithmetic, not a prediction of how much weight you'll lose or how fast. To track progress as a share of your starting weight, use the [Weight Loss Percentage Calculator](/weight-loss-percentage-calculator/).
 
 ## How to Use This Calculator
 

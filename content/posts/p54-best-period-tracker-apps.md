@@ -60,7 +60,7 @@ The core app is free, with a paid Flo Premium plan for more features.
 
 ## 4. Drip: Your Data Never Leaves Your Phone
 
-drip takes the strictest approach. Its website says everything you enter stays on your device. It's open source, so anyone can check how it works, and it shows how it calculates predictions instead of hiding them. You can track just your period or use the symptothermal method to track fertility signs. It's available on iPhone, Google Play and F-Droid.
+drip takes the strictest approach. Its website says everything you enter stays on your device. It's open source, so anyone can check how it works, and it shows how it calculates predictions instead of hiding them. Basic period predictions start from your average cycle length, and you can do that math yourself with the [Menstrual Cycle Calculator](/menstrual-cycle-calculator/). You can track just your period or use the symptothermal method to track fertility signs. It's available on iPhone, Google Play and F-Droid.
 
 The trade-off: with no cloud account, you're responsible for backups. Lose your phone without one and you lose your history.
 

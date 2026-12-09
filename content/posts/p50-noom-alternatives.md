@@ -52,7 +52,7 @@ Like Noom, WeightWatchers now offers clinical support. Weight Watchers Med+ give
 
 Lose It! sets a daily calorie budget from your profile and goal, then lets you log food, weight and exercise. Its free features include calorie tracking, a weight loss plan and community groups.
 
-Its listing puts several handy tools behind Premium: the barcode scanner, photo and voice logging, macro and nutrient tracking, intermittent fasting and meal planning. Lose It! doesn't offer coaching, so it suits people happy to manage their own routine.
+Its listing puts several handy tools behind Premium: the barcode scanner, photo and voice logging, macro and nutrient tracking, intermittent fasting and meal planning. If you only need fasting times, the free [Intermittent Fasting Calculator](/intermittent-fasting-calculator/) works out your eating window without an app. Lose It! doesn't offer coaching, so it suits people happy to manage their own routine.
 
 **Choose Lose It! if** you want a simple, self-directed calorie budget.
 

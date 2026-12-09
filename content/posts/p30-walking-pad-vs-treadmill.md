@@ -64,7 +64,7 @@ US guidelines still recommend at least 150 minutes of moderate activity or 75 mi
 
 ## 5. Walking Pads Win on Space
 
-This is the pad's clearest advantage. Many slide under a bed, a sofa or a standing desk. They skip the tall console, the handrails and the long deck of a running treadmill.
+This is the pad's clearest advantage. Many slide under a bed, a sofa or a standing desk. If you'll walk at a standing desk, measure your elbow height while standing on the pad, since the deck raises you, and enter it in the [Desk Height Calculator](/desk-height-calculator/). They skip the tall console, the handrails and the long deck of a running treadmill.
 
 The tradeoff is size and stability. A compact pad may have a shorter, narrower belt, a lower top speed and fewer settings. Check the real dimensions, both in use and in storage, before you buy.
 
