@@ -366,7 +366,7 @@ export const pages = [
       },
       {
         h2: 'Get in Touch', bg: 'desk-sea-view', bgStyle: 'light',
-        p: ['{{editorial_email_line}}', 'Please include a clear subject line and relevant details so we can review your enquiry.'],
+        p: ['{{editorial_email_line}}', '{{content_lead_email_line}}', 'Please include a clear subject line and relevant details so we can review your enquiry.'],
       },
     ],
   },
@@ -377,7 +377,7 @@ export const pages = [
     hero: {
       h1: 'Partner With Wellness Signal', image: 'desk-laptop-brighter',
       deck: 'Guest contributions, sponsored content, and research partnerships for organisations working across the wellness industry.',
-      cta: { label: 'Send a Proposal', href: 'mailto:wellnesssignal@gmail.com?subject=Partnership%20enquiry' },
+      cta: { label: 'Send a Proposal', href: 'mailto:wellnesssignal93@gmail.com?subject=Partnership%20enquiry' },
       p: [
         'Wellness Signal reaches readers who follow wellness research, consumer behaviour, and industry developments.',
         'We work with contributors, brands, and organisations whose expertise or data adds something useful to that coverage. Every partnership follows the same editorial standards as the rest of the publication.',

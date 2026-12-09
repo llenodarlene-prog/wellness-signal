@@ -65,6 +65,7 @@ const emailLine = (page, address, note) => address
 
 const paragraph = (page, text) => {
   if (text === '{{editorial_email_line}}') return `<p>${emailLine(page, site.editorial_email, 'editorial email address')}</p>`;
+  if (text === '{{content_lead_email_line}}') return site.content_lead_email ? `<p><strong>Content lead:</strong> <a href="mailto:${esc(site.content_lead_email)}">${esc(site.content_lead_email)}</a></p>` : '';
   if (text === '{{privacy_email_line}}') return `<p>${emailLine(page, site.privacy_email, 'privacy contact email')}</p>`;
   if (text.includes('{{site_link}}')) return `<p>${inline(text.replace('{{site_link}}', '')).trim()} <a href="${canonical}/">${canonical}/</a></p>`;
   return `<p>${inline(text)}</p>`;
