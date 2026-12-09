@@ -10,7 +10,7 @@ updated: 2026-11-07
 related_tools: walking-calories-burned-calculator, steps-to-miles-calculator, water-intake-calculator
 ---
 
-Hiking burns more than walking the same distance on a sidewalk. The difference comes mostly from two things: the climbing and the pack on your back. This calculator accounts for both.
+Hiking burns more than walking the same distance on a sidewalk. The difference comes mostly from two things: the climbing and the pack on your back. This calculator accounts for both. For how long the trail will take, the [Hiking Time Calculator](/hiking-time-calculator/) applies Naismith's rule to the same distance and climb. Training with a loaded pack on flat ground instead? The [Rucking Calorie Calculator](/rucking-calorie-calculator/) uses the Pandolf load-carriage equation.
 
 Enter your weight, your pack, the trail's distance and elevation gain, and your usual moving pace. It uses a published equation from the US Army Research Institute of Environmental Medicine, built from measured oxygen use while people walked with backpacks.
 

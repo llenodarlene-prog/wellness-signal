@@ -61,7 +61,7 @@ Talk to a clinician before starting vigorous exercise if you have a heart condit
 
 ## Using Zones in Training
 
-Zones are most helpful when paired with other measures. Runners often combine heart rate with pace; the [Running Pace Calculator](/running-pace-calculator/) converts any distance and time into pace and splits. Walkers can use the [Walking Calories Burned Calculator](/walking-calories-burned-calculator/) to see intensity in METs. Wearables also report heart rate during workouts; the comparison of [WHOOP vs Oura](/longevity-recovery/whoop-vs-oura/) looks at two popular trackers.
+Zones are most helpful when paired with other measures. Runners often combine heart rate with pace; the [Running Pace Calculator](/running-pace-calculator/) converts any distance and time into pace and splits. Walkers can use the [Walking Calories Burned Calculator](/walking-calories-burned-calculator/) to see intensity in METs. After a hard effort, the [Heart Rate Recovery Calculator](/heart-rate-recovery-calculator/) checks how quickly your heart rate falls. Wearables also report heart rate during workouts; the comparison of [WHOOP vs Oura](/longevity-recovery/whoop-vs-oura/) looks at two popular trackers.
 
 ## FAQs
 

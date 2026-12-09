@@ -56,7 +56,7 @@ If your debt is large most weeks, small changes often help more than one long sl
 
 ## When Short Sleep Needs Attention
 
-Tracking your sleep is useful, but it cannot diagnose anything. Talk with a clinician if you often struggle to fall or stay asleep, snore loudly, wake gasping, or feel very sleepy during the day even after enough time in bed.
+Tracking your sleep is useful, but it cannot diagnose anything. Talk with a clinician if you often struggle to fall or stay asleep, snore loudly, wake gasping, or feel very sleepy during the day even after enough time in bed. Hours aren't the whole story. The [Sleep Efficiency Calculator](/sleep-efficiency-calculator/) shows how much of your time in bed you actually spend asleep.
 
 Stress and mental load also affect sleep. Some people find guided relaxation helpful at bedtime; the comparison of [free meditation apps](/mind-sleep/free-meditation-apps-compared/) covers options that cost nothing.
 

@@ -49,7 +49,7 @@ Don't turn that into a fixed ratio. A hard cycling interval can burn more than a
 - **Recumbent bike:** a reclined seat with back support and pedals out in front, easier to get on and off.
 - **Indoor cycling or spin bike:** built for higher-cadence and standing efforts.
 
-Their fit, comfort and resistance differ, and in the 2024 study they didn't produce the same energy expenditure. Someone with balance concerns may prefer a recumbent. Someone training for road cycling may want a spin bike with cadence or power data.
+Their fit, comfort and resistance differ, and in the 2024 study they didn't produce the same energy expenditure. Someone with balance concerns may prefer a recumbent. Someone training for road cycling may want a spin bike with cadence or power data. With power data, a 20-minute test gives you a threshold to train from, and the [Cycling FTP Calculator](/ftp-calculator/) does the math.
 
 ## What About Your Knees?
 

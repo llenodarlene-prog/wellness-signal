@@ -20,7 +20,7 @@ Macros, short for macronutrients, are the protein, carbohydrate and fat that sup
 
 ## How the Calculator Works
 
-Each macro's calories are divided by its calories per gram. The FDA's food labeling rules use general factors of 4 calories per gram for protein, 4 for carbohydrate and 9 for fat.
+Each macro's calories are divided by its calories per gram. The FDA's food labeling rules use general factors of 4 calories per gram for protein, 4 for carbohydrate and 9 for fat. If you track net carbs, the [Net Carb Calculator](/net-carb-calculator/) subtracts fiber from a label's total carbohydrate. For a home-cooked dish, the [Recipe Nutrition Calculator](/recipe-nutrition-calculator/) totals protein, carbs and fat from the ingredients.
 
 | Macro | Calories per gram | Formula |
 |---|---|---|
