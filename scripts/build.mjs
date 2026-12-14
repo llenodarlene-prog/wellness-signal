@@ -4,6 +4,7 @@ import { categories, pages } from '../content/pages.mjs';
 import { inline as mdInline, plain, renderBlock, setImageRenderer } from './lib/markdown.mjs';
 import { renderCalculator } from './lib/calculators.mjs';
 import { tablerSprite, ti } from './lib/icons.mjs';
+import { localDate } from './lib/posts.mjs';
 import { loadPosts } from './lib/posts.mjs';
 import { charts } from '../content/charts.mjs';
 import { calculators } from '../content/calculators.mjs';
@@ -22,6 +23,28 @@ const canonical = site.url.replace(/\/$/, '');
 const year = new Date().getUTCFullYear();
 const buildDate = process.env.BUILD_DATE || new Date().toISOString().slice(0, 16);
 const posts = await loadPosts(buildDate);
+// The date shown on a post is the day it went live in the site's time zone.
+// GitHub can run the scheduled publish job hours late, so a post may first appear
+// the day after its scheduled date. Production builds check recent posts on the
+// live site: a post already live keeps the date readers saw, and a post going live
+// now shows today's date if its scheduled day has passed. Other builds, or a
+// failed check, use the scheduled date.
+const todayLocal = localDate(Date.parse(`${buildDate.length === 10 ? `${buildDate}T23:59` : buildDate}:00Z`));
+for (const post of posts) post.shownDate = post.published;
+if (production && !process.env.SKIP_LIVE_DATES) {
+  const live = (process.env.SITE_URL || site.url).replace(/\/$/, '');
+  const recent = new Date(Date.parse(`${todayLocal}T00:00:00Z`) - 14 * 86400000).toISOString().slice(0, 10);
+  await Promise.all(posts.filter(p => p.published >= recent).map(async post => {
+    try {
+      const res = await fetch(`${live}${post.url}`, { redirect: 'manual', signal: AbortSignal.timeout(10000) });
+      if (res.status === 404) { if (todayLocal > post.published) post.shownDate = todayLocal; return; }
+      if (!res.ok) return;
+      const seen = /class="post-byline"[\s\S]*?<time datetime="(\d{4}-\d{2}-\d{2})/.exec(await res.text());
+      if (seen && seen[1] >= post.published) post.shownDate = seen[1];
+    } catch { /* keep the scheduled date */ }
+  }));
+}
+for (const post of posts) if (post.updated < post.shownDate) post.updated = post.shownDate;
 // Links to scheduled posts render as plain text until the post goes live.
 const scheduledUrls = new Set((await loadPosts('9999-12-31')).map(p => p.url).filter(url => !posts.some(p => p.url === url)));
 const unlinkScheduled = html => html.replace(/<a href="(\/[^"]*)">([\s\S]*?)<\/a>/g, (link, href, text) => (scheduledUrls.has(href) ? text : link));
@@ -608,7 +631,7 @@ const renderPost = post => {
     headline: post.title,
     description: post.description,
     image: [imageUrl],
-    datePublished: post.published,
+    datePublished: post.shownDate,
     dateModified: post.updated,
     mainEntityOfPage: { '@id': pageId },
     isPartOf: { '@id': hubId(post.category) },
@@ -636,7 +659,7 @@ const renderPost = post => {
     });
   }
   const jsonLd = [{ '@context': 'https://schema.org', '@graph': graph }];
-  const extra = `<meta property="article:published_time" content="${post.published}">
+  const extra = `<meta property="article:published_time" content="${post.shownDate}">
   <meta property="article:modified_time" content="${post.updated}">
   <meta property="article:section" content="${esc(categoryName(post.category))}">`;
 
@@ -657,7 +680,7 @@ ${header({ slug: post.category })}
       <span class="eyebrow">${icon(categoryIcons[post.category], 16)} ${esc(categoryName(post.category))} &middot; ${esc(post.type || 'Article')}</span>
       <h1>${esc(post.title)}</h1>
       <p class="post-deck">${esc(post.description)}</p>
-      <p class="post-byline"><span>By <a href="${authorUrl(authorSlug(post))}">${esc(authors[authorSlug(post)].name)}</a>, ${esc(authors[authorSlug(post)].credential)}</span><span><time datetime="${post.published}">${longDate(post.published)}</time></span><span>${post.readingMinutes} min read</span></p>
+      <p class="post-byline"><span>By <a href="${authorUrl(authorSlug(post))}">${esc(authors[authorSlug(post)].name)}</a>, ${esc(authors[authorSlug(post)].credential)}</span><span><time datetime="${post.shownDate}">${longDate(post.shownDate)}</time></span><span>${post.readingMinutes} min read</span></p>
     </div>
     <figure class="wrap post-figure">${picture(post.image, { eager: true, sizes: '(max-width: 1240px) 100vw, 1200px', alt: post.image_alt || '' })}</figure>
   </header>

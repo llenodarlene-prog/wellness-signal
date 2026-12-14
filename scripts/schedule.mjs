@@ -1,5 +1,6 @@
 import { appendFile, readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
+import { publishMoment, SITE_TZ } from './lib/posts.mjs';
 
 const mode = process.argv[2] || 'list';
 if (!['list', 'due'].includes(mode)) {
@@ -13,7 +14,7 @@ const today = nowKey.slice(0, 10);
 // The hourly job deploys when a post's publish moment fell in the last 75 minutes,
 // so a delayed GitHub run still catches it. A second deploy is harmless.
 const windowStart = new Date(Date.parse(`${nowKey}:00Z`) - 75 * 60000).toISOString().slice(0, 16);
-const moment = m => `${String(m.published || '')}T${/^\d{2}:\d{2}$/.test(String(m.publish_time || '')) ? m.publish_time : '00:00'}`;
+const moment = publishMoment; // published + publish_time are site-time-zone values; this is UTC
 
 let names=[];
 try {
@@ -77,6 +78,6 @@ if(mode==='due') {
   console.log(due ? `${goingLive.length} post(s) due to publish as of ${nowKey} UTC: ${goingLive.map(row=>`${row.slug} (${row.at})`).join(', ')}` : `Nothing went live between ${windowStart} and ${nowKey} UTC.`);
   if(process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT,`due=${due}\n`);
 } else {
-  console.log(`Publishing schedule as of ${nowKey} UTC\n`);
+  console.log(`Publishing schedule as of ${nowKey} UTC (go-live times below are UTC; post dates are ${SITE_TZ})\n`);
   for(const row of rows) console.log(`${row.id}\t${row.at}\t${row.state}\t${row.slug}`);
 }

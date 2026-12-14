@@ -1,12 +1,25 @@
+import { readFileSync } from 'node:fs';
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { parsePost, plain, slugify, toBlocks } from './markdown.mjs';
 
 // Loads approved posts from content/posts. A post is included when it is not a
-// draft and its publish moment is on or before the cutoff. The publish moment is
-// `published` (YYYY-MM-DD) plus optional `publish_time` (HH:MM, UTC, default 00:00).
-// The cutoff is either a date (meaning the end of that day) or an ISO date-time.
-export const publishMoment = meta => `${String(meta.published || '')}T${/^\d{2}:\d{2}$/.test(String(meta.publish_time || '')) ? meta.publish_time : '00:00'}`;
+// draft and its publish moment is on or before the cutoff. `published` (YYYY-MM-DD)
+// and optional `publish_time` (HH:MM, default 00:00) are in the site's time zone
+// (data/site.json "timezone"), so the date readers see is the day it was scheduled.
+// publishMoment returns that moment in UTC as YYYY-MM-DDTHH:MM, the format of cutoffs.
+export const SITE_TZ = JSON.parse(readFileSync('data/site.json', 'utf8')).timezone || 'UTC';
+const offsetMinutes = (instant, tz) => {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(instant).map(x => [x.type, x.value]));
+  return (Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute) - Math.floor(instant / 60000) * 60000) / 60000;
+};
+export const localToUtcKey = (localKey, tz = SITE_TZ) => {
+  const guess = Date.parse(`${localKey}:00Z`);
+  if (Number.isNaN(guess)) return localKey;
+  return new Date(guess - offsetMinutes(guess - offsetMinutes(guess, tz) * 60000, tz) * 60000).toISOString().slice(0, 16);
+};
+export const localDate = (instant = Date.now(), tz = SITE_TZ) => new Date(instant + offsetMinutes(instant, tz) * 60000).toISOString().slice(0, 10);
+export const publishMoment = meta => localToUtcKey(`${String(meta.published || '')}T${/^\d{2}:\d{2}$/.test(String(meta.publish_time || '')) ? meta.publish_time : '00:00'}`);
 export const cutoffKey = cutoff => (String(cutoff).length === 10 ? `${cutoff}T23:59` : String(cutoff).slice(0, 16));
 export const loadPosts = async (today = new Date().toISOString().slice(0, 16)) => {
   const cutoff = cutoffKey(today);
@@ -22,7 +35,7 @@ export const loadPosts = async (today = new Date().toISOString().slice(0, 16)) =
     const { meta, body } = parsePost(await readFile(path.join('content/posts', name), 'utf8'));
     const published = String(meta.published || '');
     if (meta.draft === true || !/^\d{4}-\d{2}-\d{2}$/.test(published) || publishMoment(meta) > cutoff) continue;
-    if (meta.publish_time !== undefined && !/^\d{2}:\d{2}$/.test(String(meta.publish_time))) throw new Error(`${name}: publish_time must be HH:MM (UTC)`);
+    if (meta.publish_time !== undefined && !/^\d{2}:\d{2}$/.test(String(meta.publish_time))) throw new Error(`${name}: publish_time must be HH:MM (site time zone)`);
     for (const key of ['title', 'description', 'category', 'slug', 'image']) {
       if (!meta[key]) throw new Error(`${name}: missing front matter "${key}"`);
     }
