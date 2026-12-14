@@ -3,6 +3,7 @@
   "url": "https://wellsignal.org",
   "description": "Research-backed insights into wellness trends, fitness, sleep, longevity, beauty, workplace wellbeing, and wellness travel.",
   "locale": "en-US",
+  "timezone": "Asia/Manila",
   "launch_status": "ready",
   "editorial_email": "wellnesssignal93@gmail.com",
   "privacy_email": "wellnesssignal93@gmail.com",
