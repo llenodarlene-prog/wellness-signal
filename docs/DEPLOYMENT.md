@@ -16,7 +16,9 @@ Wellness Signal uses the same protected branch and deployment model as the other
 
 ## Scheduled publishing
 
-`.github/workflows/scheduled-publish.yml` runs at 00:07 UTC each day. It checks approved content on `main` and only calls the protected production workflow when a post's `published: YYYY-MM-DD` date matches that UTC day.
+`.github/workflows/scheduled-publish.yml` is set to run hourly, but GitHub often runs it hours late. It deploys when a post's publish moment has passed and the post is not yet on the live site.
+
+Post dates are in the site time zone, `timezone` in `data/site.json` (Asia/Manila). `published: YYYY-MM-DD` is the day the post is scheduled and `publish_time: "HH:MM"` is the time on that day in the same zone. The date printed on a post is the day it actually went live: usually the scheduled day, or the next day if GitHub's run slipped past midnight. Production builds check recent posts on the live site, so a post keeps the date readers first saw.
 
 The scheduler does not bypass the production release gate or environment approval.
 

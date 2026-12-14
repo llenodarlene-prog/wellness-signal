@@ -122,8 +122,9 @@ The author is the Organization unless a real, approved person is named.
 2. Pull request into `staging`; review the noindex preview.
 3. Final AI QA report sent (Step 3, Gate 4).
 4. Pull request from `staging` into `main`.
-5. Posts publish on their date via the nightly run at 00:07 UTC (usually
-   starting 30 to 40 minutes late). Default cadence is 2 posts per day.
+5. Posts publish on their `published` date at `publish_time`, both in the site
+   time zone (Asia/Manila). The scheduled job can run hours late, so choose
+   morning times. Default cadence is 2 posts per day.
 6. The morning after each publish date, confirm the run succeeded and the
    posts are live; re-run the deploy once if it failed.
 
