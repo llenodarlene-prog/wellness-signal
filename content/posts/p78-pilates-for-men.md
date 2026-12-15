@@ -61,6 +61,8 @@ The CDC recommends muscle strengthening on at least 2 days a week, plus at least
 
 ## Mat or Reformer?
 
+![A man in a gray T-shirt lies on a Pilates reformer with his feet in the straps during a group class, with other reformers and a balance trainer around him](photo-club-pilates-reformer-men "Photo: Club Pilates.")
+
 A mat is cheap and portable. A reformer adds adjustable spring resistance and assistance, but needs instruction and studio access. Springs can make one move easier and another harder, so neither is simply the beginner version. Our [reformer vs mat Pilates guide](/fitness/reformer-pilates-vs-mat-pilates/) compares them in detail.
 
 ## Common Beginner Mistakes
