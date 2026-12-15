@@ -45,7 +45,7 @@ CDC data describes adult aerobic activity, while fitness industry reports descri
 
 ### Why Participation Changes With Age
 
-The CDC figures show progressively lower rates across older age groups, but they do not explain the causes for every individual. Access, disability, competing commitments and health circumstances can all influence exercise participation.
+The CDC figures show progressively lower rates across older age groups, but they do not explain the causes for every individual. Access, disability, competing commitments and health circumstances can all influence exercise participation. Lower-impact options can help some people stay active, such as [weighted vest walking](/fitness/weighted-vest-walking-benefits/) for adding load to a regular walk, or beginner mat work like [Pilates for men](/fitness/pilates-for-men/) who have never tried a class.
 
 ### Differences by Sex
 
