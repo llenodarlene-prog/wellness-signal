@@ -120,7 +120,7 @@ These areas reflect business activity and consumer preferences, but they should 
 
 ### Functional Nutrition and Healthy Aging
 
-Functional nutrition includes food, beverages, and related products marketed for benefits beyond basic nutritional needs. Consumer interest has encouraged businesses to introduce products addressing specific health and lifestyle goals, although the evidence differs considerably across ingredients and claims.
+Functional nutrition includes food, beverages, and related products marketed for benefits beyond basic nutritional needs. Consumer interest has encouraged businesses to introduce products addressing specific health and lifestyle goals, although the evidence differs considerably across ingredients and claims. Before paying a premium for a fortified product, it helps to know [how to read nutrition labels](/wellness/how-to-read-nutrition-labels/), and many people can get the same nutrients from ordinary foods on a [high-fiber foods list](/wellness/high-fiber-foods-list/).
 
 Healthy aging has also attracted attention as consumers consider products and services associated with maintaining health over time. This market includes established practices alongside emerging technologies, so research quality is particularly important when evaluating advertised benefits.
 

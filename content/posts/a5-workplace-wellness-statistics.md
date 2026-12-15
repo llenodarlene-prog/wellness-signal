@@ -62,6 +62,8 @@ An employee completing a screening, attending a class or enrolling in coaching r
 
 A 2019 JAMA trial included 32,974 employees across 160 worksites. Researchers found changes in some self-reported behaviours after 18 months but no statistically significant effects on measured clinical markers, healthcare spending or employment outcomes.
 
+Environmental changes show a similar gap between engagement and outcomes. Reviews find that [standing desk benefits](/work-wellness/standing-desk-benefits/) are mostly about less sitting rather than more exercise, which is worth knowing before an employer buys [desk exercise equipment](/work-wellness/best-desk-exercise-equipment/) for every workstation.
+
 ## Measuring Programme Performance
 
 Employers can distinguish eligible employees, first-time users, ongoing participants and measurable outcomes. A programme's purpose should determine the appropriate success metric rather than relying exclusively on enrolment totals. Small employers can start with low-cost [employee wellness challenges](/work-wellness/employee-wellness-challenges-small-teams/) before comparing [employee wellness software](/work-wellness/employee-wellness-software-small-teams/) for small teams.
