@@ -50,7 +50,9 @@ An under-desk elliptical uses a shorter, gliding foot path instead of a bike's c
 
 ## 3. Walking Pad
 
-A walking pad adds the most movement, but typing and detailed work get harder while walking. Use it only at its rated speed, with clear space around the belt. Our [walking pad vs treadmill guide](/fitness/walking-pad-vs-treadmill/) explains which one fits your space and goals.
+![WalkingPad C2 foldable walking treadmill product page showing the $399 price](shot-walkingpad-c2 "Screenshot: WalkingPad, WalkingPad C2 Foldable Walking Treadmill product page, captured December 2026.")
+
+A walking pad adds the most movement, but typing and detailed work get harder while walking. Use it only at its rated speed, with clear space around the belt. Example: the **WalkingPad C2** was listed at **$399** (down from $599) in December 2026. Our [walking pad vs treadmill guide](/fitness/walking-pad-vs-treadmill/) explains which one fits your space and goals.
 
 ## 4. Resistance Bands
 
@@ -62,11 +64,15 @@ Check bands for tears, and only anchor them to something solid. A rolling office
 
 ## 5. Hand Weights
 
-A pair of light dumbbells makes a quick strength break easy to start. You'll need room to move and good technique. A short break helps interrupt sitting, but it doesn't replace a full strength program.
+![CAP neoprene coated dumbbell product page showing the $9.99 price for a 2-lb pair](shot-cap-neoprene-dumbbells "Screenshot: CAP Barbell, CAP Neoprene Coated Dumbbell product page, captured December 2026.")
+
+A pair of light dumbbells makes a quick strength break easy to start. Example: **CAP Neoprene Coated Dumbbells** ranged from **$9.99** for a 2-lb pair to $22.99 for a 9-lb pair. You'll need room to move and good technique. A short break helps interrupt sitting, but it doesn't replace a full strength program.
 
 ## 6. Sit-Stand Desk
 
-A sit-stand desk lets you change your working height. It isn't exercise equipment. A 2025 umbrella review in *The Lancet Public Health* found sit-to-stand workstations cut sedentary time but didn't significantly increase physical activity. Our guide to [standing desk benefits](/work-wellness/standing-desk-benefits/) covers what that means in practice.
+![FlexiSpot E7 standing desk product page showing the $429.99 price with a bamboo desktop selected](shot-flexispot-e7-standing-desk "Screenshot: FlexiSpot, Premium Standing Desk (E7) product page, captured December 2026.")
+
+A sit-stand desk lets you change your working height. Example: the **FlexiSpot E7** was listed at **$429.99** with the bamboo 48 x 24 inch top shown; the price changes with the frame, top and size you pick. It isn't exercise equipment. A 2025 umbrella review in *The Lancet Public Health* found sit-to-stand workstations cut sedentary time but didn't significantly increase physical activity. Our guide to [standing desk benefits](/work-wellness/standing-desk-benefits/) covers what that means in practice.
 
 ## What Research Says About Active Workstations
 
@@ -102,7 +108,7 @@ They do different jobs. Equipment adds movement at your desk. Walking breaks get
 
 ### How Much Does Desk Exercise Equipment Cost?
 
-In December 2026, our examples ranged from $20.99 for a resistance band to $159.99 for an under-desk bike.
+In December 2026, our examples ranged from $9.99 for a pair of 2-lb dumbbells to $429.99 for an electric standing desk.
 
 ## Sources
 
@@ -112,5 +118,8 @@ In December 2026, our examples ranged from $20.99 for a resistance band to $159.
 4. [VIVO, *DeskCycle by VIVO* product page](https://vivo-us.com/products/dsk-spo-deskcycle-2). Price checked December 2026.
 5. [Sunny Health & Fitness, *Magnetic Under Desk Elliptical Peddler Exerciser* product page](https://sunnyhealthfitness.com/products/magnetic-under-desk-elliptical-peddler-exerciser-sf-e3872). Price checked December 2026.
 6. [TheraBand, *High Resistance Band* product page](https://theraband.com/products/theraband-high-resistance-band). Price checked December 2026.
+7. [WalkingPad, *WalkingPad C2 Foldable Walking Treadmill* product page](https://www.walkingpad.com/products/walkingpad-c2-foldable-walking-machine). Price checked December 2026.
+8. [CAP Barbell, *CAP Neoprene Coated Dumbbell* product page](https://capbarbell.com/products/cap-barbell-neoprene-coated-dumbbell-black). Price checked December 2026.
+9. [FlexiSpot, *Premium Standing Desk (E7)* product page](https://www.flexispot.com/flexispot-pro-standing-desk-e7). Price checked December 2026.
 
 *Prices can change after publication. Check the seller before buying.*
