@@ -9,7 +9,7 @@ category: wellness
 slug: how-to-read-nutrition-labels
 image: how-to-read-nutrition-labels
 image_alt: A woman in a grocery aisle points to the dietary fiber line on the Nutrition Facts label of a bag of granola, with fruit and vegetables in her basket
-published: 2026-12-17
+published: 2026-12-18
 publish_time: "08:00"
 role: supporting
 draft: false

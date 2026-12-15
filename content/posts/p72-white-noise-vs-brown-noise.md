@@ -9,7 +9,7 @@ category: mind-sleep
 slug: white-noise-vs-brown-noise
 image: white-noise-vs-brown-noise
 image_alt: A glowing smart speaker on a bedside table next to a sleep mask, wireless earbuds and a mug, with a bed and night window behind it
-published: 2026-12-18
+published: 2026-12-19
 publish_time: "08:00"
 role: supporting
 draft: false
@@ -19,7 +19,7 @@ draft: false
 
 White noise and brown noise both play a steady wash of sound, but they spread that sound differently across frequencies. White noise has equal energy at every frequency, so it sounds like a bright hiss or radio static. Brown noise puts much more energy into low frequencies, so it sounds like a deep rumble, closer to heavy rain or a distant waterfall.
 
-**Quick answer:** No study shows brown noise is better for sleep than white noise. A 2021 systematic review rated the evidence that continuous noise improves sleep as very low quality. Later reviews found benefits mainly in hospital patients and infants. If either sound helps you, pick the one you find more comfortable and keep the volume low.
+**Quick answer:** On white noise vs brown noise, no study shows brown noise is better for sleep than white noise. A 2021 systematic review rated the evidence that continuous noise improves sleep as very low quality. Later reviews found benefits mainly in hospital patients and infants. If either sound helps you, pick the one you find more comfortable and keep the volume low.
 
 ## White Noise vs Brown Noise at a Glance
 

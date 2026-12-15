@@ -2,14 +2,14 @@
 type: Blog
 title: "Standing Desk Benefits: What Research Shows About Sitting Less at Work"
 seo_title: "Standing Desk Benefits: What Studies Show (and What They Don't)"
-description: The main standing desk benefit in research is less sitting, about an hour a day. What reviews found on sitting time, activity, calories and productivity, and how to set one up.
+description: The main standing desk benefit in studies is sitting less, about an hour a day. What reviews found on activity, calories and productivity, and how to set up.
 primary_keyword: standing desk benefits
 keywords: standing desk benefits, sit stand desk, are standing desks worth it, standing desk research, sitting less at work
 category: work-wellness
 slug: standing-desk-benefits
 image: standing-desk-benefits
 image_alt: A smiling woman types on a laptop at a raised standing desk in a bright home office with plants and an office chair beside her
-published: 2026-12-16
+published: 2026-12-17
 publish_time: "08:00"
 role: supporting
 draft: false
@@ -19,7 +19,7 @@ draft: false
 
 A standing desk changes the position you work in. It doesn't turn a workday into a workout. The most consistent standing desk benefit in research is simple: people sit less, often by about an hour a day, especially when they can switch between sitting and standing.
 
-**Quick answer:** A 2025 review of 12 studies found sit-stand desks cut office workers' full-day sitting by about 62 to 78 minutes a day compared with control groups. A 2025 umbrella review found the desks didn't increase physical activity at any intensity. Treat a standing desk as a way to sit less, not a way to exercise.
+**Quick answer:** The best-supported standing desk benefits are about sitting less. A 2025 review of 12 studies found sit-stand desks cut office workers' full-day sitting by about 62 to 78 minutes a day compared with control groups. A 2025 umbrella review found the desks didn't increase physical activity at any intensity. Treat a standing desk as a way to sit less, not a way to exercise.
 
 ## Standing Desk Benefits Measured in Studies
 
@@ -33,7 +33,7 @@ A 2025 systematic review in *Human Factors* pooled 12 studies of sit-stand desk 
 | 6 months | 77.7 min/day | 80.8 min/day |
 | 12 months | 62.1 min/day | 48.0 min/day |
 
-A 2025 umbrella review in *The Lancet Public Health* drew on 36 reviews of workplace programs. Sit-to-stand workstations produced the largest drops in sedentary time, up to 75 minutes a day when used alone. But they **didn't significantly increase physical activity at any intensity**.
+A 2025 umbrella review in *The Lancet Public Health* pooled reviews of workplace programs. Sit-to-stand workstations produced the largest drops in sedentary time, up to 75 minutes a day when used alone. But they **didn't significantly increase physical activity at any intensity**.
 
 That's the key point. Standing replaces sitting. It doesn't add walking or exercise.
 
@@ -92,7 +92,7 @@ Evidence is limited to small studies. In one, office workers reported feeling mo
 ## Sources
 
 1. [Silva H et al., *The Impact of Sit-Stand Desks on Full-Day and Work-Based Sedentary Behavior of Office Workers: A Systematic Review*, Hum Factors 2025](https://pubmed.ncbi.nlm.nih.gov/39626101/). 12 studies.
-2. [Rouyard T et al., *Effects of Workplace Interventions on Sedentary Behaviour and Physical Activity: An Umbrella Review*, Lancet Public Health 2025](https://pubmed.ncbi.nlm.nih.gov/40175011/). Up to 75 min/day less sedentary time; no significant activity increase.
-3. [MacDonald EE et al., *Sit-to-Stand Desk Converters Decrease Self-reported Workplace Sedentary Time*, J Occup Environ Med 2025](https://pubmed.ncbi.nlm.nih.gov/40165495/). 18 office workers, 15 students.
-4. [Leppe-Zamora J et al., *The Effect of Computer Prompts in Breaks of Sedentary Behaviour Among Office Workers*, Int J Behav Nutr Phys Act 2025](https://pubmed.ncbi.nlm.nih.gov/40514667/). 18 studies, 1,164 workers.
+2. [Rouyard T et al., *Effects of Workplace Interventions on Sedentary Behaviour and Physical Activity: An Umbrella Review With Meta-Analyses and Narrative Synthesis*, Lancet Public Health 2025](https://pubmed.ncbi.nlm.nih.gov/40175011/). Up to 75 min/day less sedentary time; no significant activity increase.
+3. [MacDonald EE et al., *Sit-to-Stand Desk Converters Decrease Self-Reported Workplace Sedentary Time and Improve Perceived Productivity in Office Workers*, J Occup Environ Med 2025](https://pubmed.ncbi.nlm.nih.gov/40165495/). 18 office workers, 15 students.
+4. [Leppe-Zamora J et al., *The Effect of Computer Prompt in Breaks of Sedentary Behaviour Among Office Workers: A Systematic Review and Meta-Analysis*, Int J Behav Nutr Phys Act 2025](https://pubmed.ncbi.nlm.nih.gov/40514667/). 18 studies, 1,164 workers.
 5. [CDC, *Adult Activity: An Overview*](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html). Move more, sit less; 150 minutes a week plus strengthening.

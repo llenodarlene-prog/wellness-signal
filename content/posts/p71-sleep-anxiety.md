@@ -9,7 +9,7 @@ category: mind-sleep
 slug: sleep-anxiety
 image: sleep-anxiety
 image_alt: A woman in pajamas sits on the edge of her bed late at night with her chin in her hand, a lamp and alarm clock glowing on the nightstand
-published: 2026-12-15
+published: 2026-12-16
 publish_time: "11:00"
 role: supporting
 draft: false
@@ -89,7 +89,7 @@ Yes. Some people feel fine all day and only get anxious as bedtime approaches. O
 
 Melatonin isn't a treatment for anxiety. Guidelines recommend CBT-I first for chronic insomnia. Ask a doctor or pharmacist before trying any sleep aid.
 
-### Should I Get Out of Bed if I Can't Sleep?
+### Should I Get Out of Bed If I Can't Sleep?
 
 Getting up when you can't sleep is part of stimulus control, one piece of CBT-I. It works best as part of a full plan, so ask a clinician how to apply it to you.
 

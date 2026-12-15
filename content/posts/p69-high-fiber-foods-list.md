@@ -2,14 +2,14 @@
 type: Blog
 title: "High-Fiber Foods List: 16 Everyday Foods With Serving Sizes"
 seo_title: "High-Fiber Foods List: 16 Foods With USDA Fiber per Serving"
-description: A high-fiber foods list with USDA fiber amounts per real serving, from split peas and lentils to chia seeds, raspberries and avocado, plus how to add fiber gradually.
-primary_keyword: high fiber foods list
+description: A high-fiber foods list with USDA fiber per real serving, from split peas and lentils to chia seeds and raspberries, plus how to add fiber gradually.
+primary_keyword: high-fiber foods list
 keywords: high fiber foods list, high fiber foods, foods high in fiber, fiber per serving, how much fiber per day
 category: wellness
 slug: high-fiber-foods-list
 image: high-fiber-foods-list
 image_alt: Bowls of oats, lentils, chickpeas, kidney beans, almonds, chia seeds and raspberries beside whole-grain bread, pears, broccoli and avocado on a kitchen counter
-published: 2026-12-15
+published: 2026-12-16
 publish_time: "08:00"
 role: supporting
 draft: false
