@@ -8,7 +8,7 @@ keywords: desk exercise equipment, best desk exercise equipment, under desk bike
 category: work-wellness
 slug: best-desk-exercise-equipment
 image: best-desk-exercise-equipment
-image_alt: A man pedals a compact under-desk bike while working at a laptop in a home office
+image_alt: A home office with an under-desk pedal exerciser below the desk, resistance bands on the wall and a foam roller in a basket
 published: 2026-12-20
 publish_time: "08:00"
 role: supporting

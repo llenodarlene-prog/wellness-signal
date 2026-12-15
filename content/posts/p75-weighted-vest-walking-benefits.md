@@ -8,7 +8,7 @@ keywords: weighted vest walking benefits, weighted vest walking, weighted vest c
 category: fitness
 slug: weighted-vest-walking-benefits
 image: weighted-vest-walking-benefits
-image_alt: A woman in a black weighted vest walks along a tree-lined park path on a sunny morning
+image_alt: A woman in a purple top and black weighted vest walks along a tree-lined park path
 published: 2026-12-18
 publish_time: "11:00"
 role: supporting

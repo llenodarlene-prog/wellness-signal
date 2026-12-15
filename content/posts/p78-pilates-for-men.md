@@ -8,7 +8,7 @@ keywords: pilates for men, is pilates good for men, pilates for beginners men, p
 category: fitness
 slug: pilates-for-men
 image: pilates-for-men
-image_alt: A man in a gray T-shirt holds a bridge position on a mat in a bright Pilates studio
+image_alt: A man in a black T-shirt holds a Pilates teaser position on a mat, with a reformer behind him in a bright studio
 published: 2026-12-20
 publish_time: "11:00"
 role: supporting

@@ -8,7 +8,7 @@ keywords: damaged skin barrier signs, damaged skin barrier, how to repair skin b
 category: beauty-aesthetics
 slug: damaged-skin-barrier-signs
 image: damaged-skin-barrier-signs
-image_alt: Close-up of a woman's cheek with dry, flaky and slightly red skin as she touches it with her fingertips
+image_alt: A woman looks in a bathroom mirror and touches a red, irritated patch on her cheek, with skincare bottles on the shelf behind her
 published: 2026-12-19
 publish_time: "11:00"
 role: supporting

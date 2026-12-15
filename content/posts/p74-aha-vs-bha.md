@@ -8,7 +8,7 @@ keywords: aha vs bha, glycolic acid vs salicylic acid, alpha hydroxy acid, beta 
 category: beauty-aesthetics
 slug: aha-vs-bha
 image: aha-vs-bha
-image_alt: Two amber dropper bottles of exfoliating serum on a bathroom counter beside a folded towel
+image_alt: Two dropper bottles of pink and green serum on a marble bathroom tray beside cotton pads and a jar of cotton rounds
 published: 2026-12-17
 publish_time: "11:00"
 role: supporting
