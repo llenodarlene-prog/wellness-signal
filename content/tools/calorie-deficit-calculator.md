@@ -1,6 +1,6 @@
 ---
 title: Calorie Deficit Calculator
-seo_title: "Calorie Deficit Calculator: Daily Calorie Target From Maintenance"
+seo_title: "Calorie Deficit Calculator: Your Daily Calorie Target"
 description: Subtract a chosen calorie deficit from your maintenance calories to see your daily target. Plain arithmetic, with CDC and NIDDK safety context.
 slug: calorie-deficit-calculator
 calc: calorie-deficit

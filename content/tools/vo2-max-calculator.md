@@ -1,6 +1,6 @@
 ---
 title: VO2 Max Calculator
-seo_title: "VO2 Max Calculator: Estimate VO2 Max From the Cooper 12-Minute Run"
+seo_title: "VO2 Max Calculator: Cooper 12-Minute Run Estimate"
 description: Estimate your VO2 max from how far you run in 12 minutes, using the Cooper test formula, with the limits of a field estimate explained.
 slug: vo2-max-calculator
 calc: vo2-max
@@ -33,7 +33,7 @@ Say you cover 1.5 miles in 12 minutes.
 
 ## How to Read Your Result
 
-A field estimate and a lab measurement aren't the same thing, so compare with care. For context, the FRIEND registry's measured treadmill averages for adults aged 40 to 49 are 38.8 mL/kg/min for men and 27.9 for women. Our [average VO2 max by age](/average-vo2-max-by-age/) breakdown has the full table. To train at the right effort, the [Heart Rate Zone Calculator](/heart-rate-zone-calculator/) and [Running Pace Calculator](/running-pace-calculator/) can help.
+A field estimate and a lab measurement aren't the same thing, so compare with care. For context, the FRIEND registry's measured treadmill averages for adults aged 40 to 49 are 38.8 mL/kg/min for men and 27.9 for women. Our [average VO2 max by age](/fitness/average-vo2-max-by-age/) breakdown has the full table. To train at the right effort, the [Heart Rate Zone Calculator](/heart-rate-zone-calculator/) and [Running Pace Calculator](/running-pace-calculator/) can help.
 
 ## Limitations
 

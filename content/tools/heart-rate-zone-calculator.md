@@ -1,6 +1,6 @@
 ---
 title: Heart Rate Zone Calculator
-seo_title: Heart Rate Zone Calculator: Max Heart Rate & 5 Training Zones
+seo_title: Heart Rate Zone Calculator: Your 5 Training Zones
 description: Estimate your maximum heart rate from your age and see five training zones in beats per minute, with an optional resting heart rate for personal zones.
 slug: heart-rate-zone-calculator
 calc: heart-rate-zones

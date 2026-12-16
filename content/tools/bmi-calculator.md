@@ -1,6 +1,6 @@
 ---
 title: BMI Calculator
-seo_title: "BMI Calculator: Body Mass Index for Adults With CDC Categories"
+seo_title: "BMI Calculator: Body Mass Index With CDC Categories"
 description: Calculate your BMI in feet and inches or metric, see your CDC adult category, your healthy weight range and how much to gain or lose to reach it.
 slug: bmi-calculator
 calc: bmi

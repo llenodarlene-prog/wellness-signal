@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Eight Sleep Alternatives: Chilipad, BedJet and Cheaper Ways to Sleep Cool"
-seo_title: "Eight Sleep Alternatives: Chilipad, BedJet and Cheaper Options"
+seo_title: "Eight Sleep Alternatives: Chilipad, BedJet and More"
 description: Compare Eight Sleep alternatives by cooling method, list price, subscription and warranty, from the water-based Chilipad to the air-based BedJet.
 primary_keyword: eight sleep alternatives
 keywords: eight sleep alternatives, eight sleep alternative, chilipad vs eight sleep, bedjet vs eight sleep, bed cooling system

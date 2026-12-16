@@ -21,7 +21,7 @@ const latest = (name, text, bg) => ({
 export const pages = [
   {
     slug: '',
-    title: 'Wellness Signal | Wellness Research, Trends & Industry Insights',
+    title: 'Wellness Signal | Wellness Research and Insights',
     description: 'Research-backed insights into wellness trends, fitness, sleep, longevity, beauty, workplace wellbeing, and wellness travel.',
     hero: {
       h1: 'Wellness Research Beyond the Headlines',
@@ -79,7 +79,7 @@ export const pages = [
   },
   {
     slug: 'about', nav: 'About',
-    title: 'About Wellness Signal | Research, Trends & Editorial Standards',
+    title: 'About Wellness Signal | Editorial Standards',
     description: "Discover Wellness Signal's mission, editorial approach, and commitment to reliable research across health and wellness industries.",
     hero: {
       h1: 'About Wellness Signal', image: 'sage-leaf',
@@ -372,7 +372,7 @@ export const pages = [
   },
   {
     slug: 'partner-with-us', footerOnly: 'Partner With Us',
-    title: 'Partner With Wellness Signal | Guest Posts & Sponsored Content',
+    title: 'Partner With Wellness Signal | Sponsored Content',
     description: 'Guest contributions, sponsored content, and research partnerships with Wellness Signal, published under clear editorial and disclosure standards.',
     hero: {
       h1: 'Partner With Wellness Signal', image: 'desk-laptop-brighter',

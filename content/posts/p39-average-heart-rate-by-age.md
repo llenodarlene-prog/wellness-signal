@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Average Heart Rate by Age: Resting Ranges, Max Heart Rate and What They Mean"
-seo_title: "Average Heart Rate by Age: Resting and Maximum Heart Rate Explained"
+seo_title: "Average Heart Rate by Age: Resting and Maximum"
 description: See normal resting heart rate ranges by age, how maximum heart rate is estimated, why charts mix up the two and when a reading needs attention.
 primary_keyword: average heart rate by age
 keywords: average heart rate by age, resting heart rate by age, normal heart rate by age, maximum heart rate by age, heart rate chart

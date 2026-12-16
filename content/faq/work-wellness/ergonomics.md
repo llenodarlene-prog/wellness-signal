@@ -1,7 +1,7 @@
 ---
 title: Ergonomics FAQ
 h1: "Ergonomics FAQ: Desk Height, Monitor Setup and Sitting Less at Work"
-seo_title: "Ergonomics FAQ: Desk, Chair and Monitor Setup for Desk Workers"
+seo_title: "Ergonomics FAQ: Desk, Chair and Monitor Setup"
 description: How should your desk be set up? Sourced answers on desk and keyboard height, monitor position, chairs, footrests, standing desks and sitting less at work.
 icon: desk
 category: work-wellness

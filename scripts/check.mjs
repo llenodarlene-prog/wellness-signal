@@ -25,7 +25,7 @@ for (const { slug } of manifest.pages) {
   for (const [, asset] of page.matchAll(/(?:src|href)="(\/assets\/[^"?]+)(?:\?[^"]*)?"/g)) {
     await access(`dist${asset}`).catch(() => { throw new Error(`${file}: missing asset ${asset}`); });
   }
-  for (const [, link] of page.matchAll(/href="(\/[a-z-]*\/?)(?:#[^"]*)?"/g)) {
+  for (const [, link] of page.matchAll(/href="(\/[a-z0-9\/-]*)(?:#[^"]*)?"/g)) {
     await access(`dist${link}${link.endsWith('/') ? '' : '/'}index.html`).catch(() => { throw new Error(`${file}: broken internal link ${link}`); });
   }
 }

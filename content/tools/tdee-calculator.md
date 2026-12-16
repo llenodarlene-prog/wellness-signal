@@ -1,6 +1,6 @@
 ---
 title: TDEE Calculator
-seo_title: "TDEE Calculator: Total Daily Energy Expenditure From BMR and Activity"
+seo_title: "TDEE Calculator: Total Daily Energy Expenditure"
 description: Estimate your total daily energy expenditure from your BMR and activity level, using FAO/WHO/UNU activity bands. See the range, method and limits.
 slug: tdee-calculator
 calc: tdee

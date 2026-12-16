@@ -1,6 +1,6 @@
 ---
 title: Cycling FTP Calculator
-seo_title: "FTP Calculator: Estimate Functional Threshold Power From a 20-Minute Test"
+seo_title: "FTP Calculator: Estimate FTP From a 20-Minute Test"
 description: Estimate cycling FTP from your 20-minute average power, with standard and level-specific correction factors and watts per kilogram.
 slug: ftp-calculator
 calc: ftp

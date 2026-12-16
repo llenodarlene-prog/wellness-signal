@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Red Light Therapy vs Infrared Sauna: 7 Differences in Light, Heat and Evidence"
-seo_title: "Red Light Therapy vs Infrared Sauna: They Are Not the Same Treatment"
+seo_title: "Red Light Therapy vs Infrared Sauna: Key Differences"
 description: Compare red light therapy and infrared saunas by wavelength, heat, skin and recovery evidence, FDA rules, device specs, safety and cost.
 primary_keyword: red light therapy vs infrared sauna
 keywords: red light therapy vs infrared sauna, infrared sauna vs red light therapy, photobiomodulation, red light therapy, infrared sauna benefits

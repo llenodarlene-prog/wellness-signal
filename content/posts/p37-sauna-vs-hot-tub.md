@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Sauna vs Hot Tub: 8 Differences in Heat, Recovery, Safety and Upkeep"
-seo_title: "Sauna vs Hot Tub: Heat, Recovery, Safety and Cost Differences"
+seo_title: "Sauna vs Hot Tub: Heat, Recovery, Safety and Cost"
 description: Compare saunas and hot tubs by how they heat you, recovery evidence, CDC water safety, Legionella, maintenance, running costs and who each suits.
 primary_keyword: sauna vs hot tub
 keywords: sauna vs hot tub, hot tub vs sauna, sauna or hot tub, hot tub safety, home sauna

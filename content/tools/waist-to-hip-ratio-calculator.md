@@ -1,6 +1,6 @@
 ---
 title: Waist-to-Hip Ratio Calculator
-seo_title: "Waist-to-Hip Ratio Calculator: WHO Cut-Offs for Men and Women"
+seo_title: "Waist-to-Hip Ratio Calculator: WHO Cut-Offs"
 description: Calculate your waist-to-hip ratio and compare it with the WHO cut-offs of 0.90 for men and 0.85 for women, with how to measure correctly.
 slug: waist-to-hip-ratio-calculator
 calc: waist-hip

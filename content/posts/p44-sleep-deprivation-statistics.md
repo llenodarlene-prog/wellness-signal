@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Sleep Deprivation Statistics: 2024 US Data on Short Sleep and Sleep Problems"
-seo_title: "Sleep Deprivation Statistics: The US Numbers Behind Short Sleep"
+seo_title: "Sleep Deprivation Statistics: US Data on Short Sleep"
 description: See 2024 US sleep deprivation statistics on short sleep, trouble falling and staying asleep, and feeling rested, by sex, age and race, from CDC data.
 primary_keyword: sleep deprivation statistics
 keywords: sleep deprivation statistics, sleep statistics, insomnia statistics, short sleep statistics, how many americans are sleep deprived

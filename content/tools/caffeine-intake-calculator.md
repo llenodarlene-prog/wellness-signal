@@ -1,6 +1,6 @@
 ---
 title: Caffeine Intake Calculator
-seo_title: "Caffeine Intake Calculator: How Much Caffeine Have You Had Today?"
+seo_title: "Caffeine Intake Calculator: How Much Have You Had?"
 description: Add up your daily caffeine from coffee, tea, soda and energy drinks using FDA typical amounts, and compare it with the 400 mg reference.
 slug: caffeine-intake-calculator
 calc: caffeine-intake

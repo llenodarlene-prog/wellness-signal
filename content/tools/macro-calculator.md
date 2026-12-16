@@ -1,6 +1,6 @@
 ---
 title: Macro Calculator
-seo_title: "Macro Calculator: Protein, Carbs and Fat in Grams From Your Calories"
+seo_title: "Macro Calculator: Protein, Carbs and Fat in Grams"
 description: Split your daily calories into grams of protein, carbs and fat with preset or custom percentages, using the FDA's 4-4-9 calories per gram.
 slug: macro-calculator
 calc: macro
