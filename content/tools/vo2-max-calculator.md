@@ -33,7 +33,7 @@ Say you cover 1.5 miles in 12 minutes.
 
 ## How to Read Your Result
 
-A field estimate and a lab measurement aren't the same thing, so compare with care. For context, the FRIEND registry's measured treadmill averages for adults aged 40 to 49 are 38.8 mL/kg/min for men and 27.9 for women. Our [average VO2 max by age](/average-vo2-max-by-age/) breakdown has the full table. To train at the right effort, the [Heart Rate Zone Calculator](/heart-rate-zone-calculator/) and [Running Pace Calculator](/running-pace-calculator/) can help.
+A field estimate and a lab measurement aren't the same thing, so compare with care. For context, the FRIEND registry's measured treadmill averages for adults aged 40 to 49 are 38.8 mL/kg/min for men and 27.9 for women. Our [average VO2 max by age](/fitness/average-vo2-max-by-age/) breakdown has the full table. To train at the right effort, the [Heart Rate Zone Calculator](/heart-rate-zone-calculator/) and [Running Pace Calculator](/running-pace-calculator/) can help.
 
 ## Limitations
 

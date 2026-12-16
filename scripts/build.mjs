@@ -150,7 +150,7 @@ const navItems = [
 const header = page => `<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/brand/logo-horizontal.png" width="1294" height="259" alt="${esc(site.name)}"></a>
+    <a class="brand" href="/"><img src="/assets/brand/logo-horizontal.webp" width="1294" height="259" alt="${esc(site.name)}"></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <ul>${navItems.map(item => `<li><a href="${item.href}"${item.href === path(page.slug) ? ' aria-current="page"' : ''}>${esc(item.label)}</a></li>`).join('')}</ul>
@@ -163,7 +163,7 @@ const footer = `<footer class="site-footer">
   ${sprig}
   <div class="wrap">
     <div>
-      <img src="/assets/brand/logo-horizontal-light.png" width="1294" height="259" alt="${esc(site.name)}" loading="lazy">
+      <img src="/assets/brand/logo-horizontal-light.webp" width="1294" height="259" alt="${esc(site.name)}" loading="lazy">
       <p>Independent coverage of wellness research, consumer behaviour, and industry developments.</p>
       ${site.editorial_email ? `<p><a class="foot-mail" href="mailto:${esc(site.editorial_email)}">${icon('mail', 18)} ${esc(site.editorial_email)}</a></p>` : ''}
     </div>
@@ -487,9 +487,7 @@ const docHead = ({ title, description, url, image, imageAlt: ogAlt, type = 'webs
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/mark-192.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   ${preload ? `<link rel="preload" as="image" type="image/webp" href="/assets/images/${preload}.webp" imagesrcset="/assets/images/${preload}-800.webp 800w, /assets/images/${preload}.webp 1672w" imagesizes="(max-width: 860px) 100vw, 50vw" fetchpriority="high">` : ''}
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;500;600&display=swap">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3.woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v=${assetVersion}">
   ${jsonLd.map(data => `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`).join('\n  ')}
   <script>document.documentElement.classList.add('js')</script>
@@ -527,6 +525,14 @@ const person = slug => {
     hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: a.credential },
     knowsAbout: a.knowsAbout, worksFor: { '@id': organization['@id'] },
   };
+};
+// The external sources a post lists under its "Sources" heading, as schema.org citations.
+// Only links the reader can see on the page are included.
+const sourcesOf = post => {
+  const m = /^##\s+(?:Primary\s+)?Sources\b[^\n]*\n([\s\S]*?)(?=^##\s|(?![\s\S]))/m.exec(post.body);
+  if (!m) return [];
+  return [...m[1].matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)]
+    .map(([, name, url]) => ({ '@type': 'CreativeWork', name: name.replace(/[*_]/g, '').trim(), url }));
 };
 const crumbs = (url, trail) => ({
   '@type': 'BreadcrumbList',
@@ -633,7 +639,8 @@ const renderPost = post => {
     headline: post.title,
     description: post.description,
     image: [imageUrl],
-    datePublished: post.shownDate,
+    // Exact go-live moment (UTC) when the post went live on its scheduled day; date only otherwise.
+    datePublished: post.shownDate === post.published && post.publish_time ? `${post.publishAt}:00Z` : post.shownDate,
     dateModified: post.updated,
     mainEntityOfPage: { '@id': pageId },
     isPartOf: { '@id': hubId(post.category) },
@@ -643,6 +650,7 @@ const renderPost = post => {
     author: { '@id': personId(authorSlug(post)) },
     publisher: { '@id': organization['@id'] },
     inLanguage: site.locale,
+    ...(sourcesOf(post).length ? { citation: sourcesOf(post) } : {}),
   };
   const breadcrumb = crumbs(url, [
     { name: categoryName(post.category), item: `${canonical}/${post.category}/` },

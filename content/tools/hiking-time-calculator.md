@@ -42,7 +42,7 @@ A 6-mile hike with 1,500 feet of climbing, at Naismith's pace, with 30 minutes o
 
 Naismith's rule adds no time for going downhill. The 2023 Edinburgh paper calls this a well-known limitation: it doesn't change the predicted speed on descents, however steep. On steep, rocky trails, plan extra time for the way down.
 
-To estimate energy use on the same trail, try the [Hiking Calories Burned Calculator](/hiking-calories-burned-calculator/). Our guide to the [best hiking apps](/fitness/best-hiking-apps/) covers tools for finding distance and elevation gain.
+To estimate energy use on the same trail, try the [Hiking Calories Burned Calculator](/hiking-calories-burned-calculator/). Our guide to the [best hiking apps](/travel-retreats/best-hiking-apps/) covers tools for finding distance and elevation gain.
 
 ## Limitations
 
