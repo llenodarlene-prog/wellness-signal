@@ -1,6 +1,6 @@
 ---
 title: Rucking Calorie Calculator
-seo_title: "Rucking Calorie Calculator: Calories Burned With a Weighted Pack"
+seo_title: "Rucking Calorie Calculator: Calories With a Weighted Pack"
 description: Estimate calories burned rucking from your weight, pack weight, speed, grade and time, using the Pandolf load-carriage equation.
 slug: rucking-calorie-calculator
 calc: rucking-calories

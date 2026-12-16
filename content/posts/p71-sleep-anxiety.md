@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Sleep Anxiety: Why Worrying About Sleep Keeps You Awake"
-seo_title: "Sleep Anxiety: Why Bedtime Worry Keeps You Awake and What Helps"
+seo_title: "Sleep Anxiety: Why Bedtime Worry Keeps You Awake"
 description: Sleep anxiety turns bedtime into a test you're afraid to fail. Why worrying about sleep and clock watching make insomnia worse, and what guidelines recommend.
 primary_keyword: sleep anxiety
 keywords: sleep anxiety, anxiety about sleep, worrying about sleep, can't sleep anxiety, CBT-I, clock watching insomnia

@@ -1,6 +1,6 @@
 ---
 title: VO2 Max Calculator
-seo_title: "VO2 Max Calculator: Estimate VO2 Max From the Cooper 12-Minute Run"
+seo_title: "VO2 Max Calculator: Cooper 12-Minute Run Estimate"
 description: Estimate your VO2 max from how far you run in 12 minutes, using the Cooper test formula, with the limits of a field estimate explained.
 slug: vo2-max-calculator
 calc: vo2-max

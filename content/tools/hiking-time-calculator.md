@@ -1,6 +1,6 @@
 ---
 title: Hiking Time Calculator
-seo_title: "Hiking Time Calculator: Naismith's Rule for Distance and Climb"
+seo_title: "Hiking Time Calculator: Naismith's Rule for Any Trail"
 description: Estimate how long a hike will take from its distance and elevation gain using Naismith's rule, with a slower pace option and breaks.
 slug: hiking-time-calculator
 calc: hiking-time

@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Sauna Before Bed: What We Know About Heat, Timing and Sleep"
-seo_title: "Sauna Before Bed: Does It Help You Sleep? What Research Shows"
+seo_title: "Sauna Before Bed: Does It Help You Sleep?"
 description: Does a sauna before bed help you sleep? What warm-bath research actually found, how timing may matter, and safety tips for evening sauna use.
 primary_keyword: sauna before bed
 keywords: sauna before bed, sauna and sleep, does sauna help you sleep, infrared sauna before bed, how long before bed sauna

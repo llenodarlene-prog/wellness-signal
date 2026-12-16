@@ -1,6 +1,6 @@
 ---
 title: Desk Height Calculator
-seo_title: "Desk Height Calculator: Ideal Desk and Monitor Height for Your Body"
+seo_title: "Desk Height Calculator: Ideal Desk and Monitor Height"
 description: Find the right desk, keyboard and monitor height for sitting or standing from your own elbow and eye height, following OSHA workstation guidance.
 slug: desk-height-calculator
 calc: desk-height

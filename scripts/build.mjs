@@ -522,8 +522,12 @@ const person = slug => {
   return {
     '@type': 'Person', '@id': personId(slug), name: a.name, url: `${canonical}${authorUrl(slug)}`,
     jobTitle: a.jobTitle, description: a.short, image: `${canonical}/assets/images/${a.image}.webp`,
-    hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: a.credential },
+    hasCredential: {
+      '@type': 'EducationalOccupationalCredential', credentialCategory: a.credential,
+      ...(a.credentialIssuer ? { recognizedBy: { '@type': 'Organization', name: a.credentialIssuer.name, url: a.credentialIssuer.url } } : {}),
+    },
     knowsAbout: a.knowsAbout, worksFor: { '@id': organization['@id'] },
+    ...(a.sameAs?.length ? { sameAs: a.sameAs } : {}),
   };
 };
 // The external sources a post lists under its "Sources" heading, as schema.org citations.
@@ -739,6 +743,7 @@ ${header({ slug: 'about' })}
       <h1>${esc(a.name)}</h1>
       ${a.bio.map(p => `<p>${esc(p)}</p>`).join('\n      ')}
       <p>For writing opportunities or editorial collaborations, contact <a href="mailto:${a.email}">${a.email}</a>.</p>
+      ${(a.sameAs || []).filter(u => u.includes('linkedin.com')).map(u => `<p>Connect on <a href="${esc(u)}" rel="me noopener" target="_blank">LinkedIn</a>.</p>`).join('')}
     </div>
   </div></section>
   ${own.length ? `<section class="section tone-cream"><div class="wrap"><div class="section-head"><span class="eyebrow">Latest coverage</span><h2>Articles by ${esc(a.name)}</h2></div>${postGrid(own.slice(0, 6))}</div></section>` : ''}

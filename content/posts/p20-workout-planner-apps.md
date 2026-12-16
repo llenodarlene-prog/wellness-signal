@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: 9 Workout Planner Apps Compared for Gym, Home and Strength Training
-seo_title: 9 Workout Planner Apps Compared for Gym and Strength Training
+seo_title: 9 Workout Planner Apps Compared for the Gym
 description: Compare 9 workout planner apps by routine building, free limits, progression, logging, wearables and price, including Hevy, Strong, Boostcamp and Fitbod.
 primary_keyword: workout planner apps
 keywords: workout planner apps, workout planner app, gym workout planner, strength training planner, workout tracker app

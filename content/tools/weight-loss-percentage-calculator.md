@@ -1,6 +1,6 @@
 ---
 title: Weight Loss Percentage Calculator
-seo_title: "Weight Loss Percentage Calculator: Percent of Body Weight Lost"
+seo_title: "Weight Loss Percentage Calculator: % of Body Weight"
 description: Work out what percentage of your starting weight you have lost or gained, in pounds or kilograms, with the simple formula shown.
 slug: weight-loss-percentage-calculator
 calc: weight-loss-percentage
