@@ -505,6 +505,7 @@ const organization = {
   slogan: site.tagline,
   description: site.description,
   ...(site.sameAs?.length ? { sameAs: site.sameAs } : {}),
+  ...(site.address ? { address: { '@type': 'PostalAddress', ...site.address } } : {}),
 };
 const websiteId = `${canonical}/#website`;
 const website = {

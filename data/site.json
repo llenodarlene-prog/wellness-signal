@@ -11,5 +11,9 @@
   "tagline": "Health Insights for Healthier Tomorrow.",
   "sameAs": [
     "https://www.linkedin.com/company/wellness-signal/"
-  ]
+  ],
+  "address": {
+    "addressRegion": "Albay",
+    "addressCountry": "PH"
+  }
 }
