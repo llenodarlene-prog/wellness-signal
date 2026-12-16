@@ -55,7 +55,7 @@ If two sounds both cover the noise that wakes you and both feel pleasant, the re
 
 ![WHO safe listening page explaining that volume, duration and frequency of exposure to loud sounds affect hearing](shot-who-safe-listening "Screenshot: World Health Organization, Deafness and hearing loss: Safe listening, captured December 2026.")
 
-The World Health Organization says the volume, length and frequency of listening all affect hearing risk. It suggests keeping device volume at no more than 60% of maximum and staying below an 80 dB average.
+The World Health Organization says the volume, length and frequency of listening all affect hearing risk. It suggests keeping device volume at no more than 60% of maximum and staying below an 80 dB average. If your phone shows headphone levels in decibels, the [Safe Listening Time Calculator](/safe-listening-calculator/) shows how many hours a week that level allows.
 
 - **Keep it low.** Use the lowest volume that covers the noise that bothers you.
 - **Compare at equal loudness.** Bass-heavy brown noise can seem quieter than white noise at the same setting.

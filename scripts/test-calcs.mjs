@@ -195,5 +195,12 @@ throws(() => C.ftpFrom20(250, 'elite'), 'ftp level');
 near(C.COGGAN_ZONES[3][2], 91, 0, 'z4 low'); near(C.COGGAN_ZONES[3][3], 105, 0, 'z4 high');
 // Cost: 20 units x $15 + $25 fee = $325; 8% tax -> $351
 let tc = C.treatmentCost({ units: 20, perUnit: 15, fees: 25, taxPct: 8 }); near(tc.subtotal, 325, 1e-12, 'cost sub'); near(tc.total, 351, 1e-9, 'cost total');
+// Safe listening: 80 dB adult -> 40 h; 90 dB -> 3.97 h (WHO says about 4); 83 dB -> 20 h; child 75 dB -> 40 h
+near(C.safeListenHours(80), 40, 1e-12, 'listen 80'); near(C.safeListenHours(83), 20, 1e-9, 'listen 83'); near(C.safeListenHours(90), 3.969, 1e-3, 'listen 90');
+near(C.safeListenHours(75, 'child'), 40, 1e-12, 'listen child'); throws(() => C.safeListenHours(80, 'teen'), 'listen mode');
+// Microneedling: 3 sessions x ($300 + $0) + $40 aftercare = $940; 0% tax
+tc = C.treatmentCost({ units: 3, perUnit: 300, flat: 40 }); near(tc.total, 940, 1e-12, 'mn course');
+// Vest: Pandolf at 2.5 mph (1.1176 m/s), 70 kg, 10.5 kg vest -> about 10% over no vest
+{ const V = 2.5 * 1609.344 / 3600; const a = C.pandolf({ W: 70, L: 0, V }), b = C.pandolf({ W: 70, L: 10.5, V }); near(b / a - 1, 0.101, 0.005, 'vest pct'); }
 
 console.log(`Calculator core tests passed (${n} assertions).`);
