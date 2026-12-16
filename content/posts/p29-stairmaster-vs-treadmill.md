@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "StairMaster vs Treadmill: 8 Differences in Cardio, Muscles and Calories"
-seo_title: "StairMaster vs Treadmill: 8 Differences That Change the Workout"
+seo_title: "StairMaster vs Treadmill: 8 Key Workout Differences"
 description: Compare StairMaster and treadmill workouts by cardio fitness, muscles used, calories, joints, beginner fit, running goals and home use.
 primary_keyword: stairmaster vs treadmill
 keywords: stairmaster vs treadmill, stair climber vs treadmill, stairmaster or treadmill, stair climbing workout, treadmill workout

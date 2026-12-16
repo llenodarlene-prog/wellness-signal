@@ -1,6 +1,6 @@
 ---
 title: Marathon Pace Calculator
-seo_title: "Marathon Pace Calculator: Pace per Mile and Splits for Your Goal Time"
+seo_title: "Marathon Pace Calculator: Pace and Splits for Your Goal"
 description: Turn a goal marathon time into pace per mile and per kilometer, plus even-pace split times from 5K to the finish.
 slug: marathon-pace-calculator
 calc: marathon-pace

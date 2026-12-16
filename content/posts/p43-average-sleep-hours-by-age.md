@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Average Sleep Hours by Age: How Much Americans Sleep vs How Much They Need"
-seo_title: "Average Sleep Hours by Age: What US Surveys Show vs Recommendations"
+seo_title: "Average Sleep Hours by Age: US Data vs Recommendations"
 description: Compare recommended sleep hours by age with what US adults report, using CDC 2024 survey data, and see why short-sleep rates aren't average hours.
 primary_keyword: average sleep hours by age
 keywords: average sleep hours by age, how much sleep do adults get, recommended sleep by age, short sleep by age, sleep statistics by age

@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Retinol vs Retinal: What the Chemistry and Human Studies Show"
-seo_title: "Retinol vs Retinal: Strength, Studies and Irritation Compared"
+seo_title: "Retinol vs Retinal: Strength and Irritation Compared"
 description: Retinol vs retinal compared by chemistry, clinical studies and irritation, with dermatologist advice on starting a retinoid slowly and safely.
 primary_keyword: retinol vs retinal
 keywords: retinol vs retinal, retinal vs retinol, retinaldehyde vs retinol, is retinal stronger than retinol

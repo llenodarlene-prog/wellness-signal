@@ -1,6 +1,6 @@
 ---
 title: Heart Rate Recovery Calculator
-seo_title: "Heart Rate Recovery Calculator: 1-Minute Recovery After Exercise"
+seo_title: "Heart Rate Recovery Calculator: 1-Minute Recovery"
 description: Calculate your one-minute heart rate recovery after exercise and compare it with the 12 bpm cut-off from a landmark NEJM study.
 slug: heart-rate-recovery-calculator
 calc: heart-rate-recovery

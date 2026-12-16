@@ -1,6 +1,6 @@
 ---
 title: Recipe Nutrition Calculator
-seo_title: "Recipe Nutrition Calculator: Calories and Nutrients per Serving"
+seo_title: "Recipe Nutrition Calculator: Calories per Serving"
 description: Add ingredients from the USDA food database to get calories, protein, carbs, fat, fiber and sodium for a whole recipe and per serving.
 slug: recipe-nutrition-calculator
 calc: recipe-nutrition

@@ -1,6 +1,6 @@
 ---
 title: Navy Body Fat Calculator
-seo_title: "Navy Body Fat Calculator: US Navy Tape Method for Men and Women"
+seo_title: "Navy Body Fat Calculator: US Navy Tape Method"
 description: Estimate body fat percentage with the US Navy circumference equations from your height, neck, waist and hip measurements, with formulas shown.
 slug: navy-body-fat-calculator
 calc: navy-body-fat

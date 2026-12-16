@@ -1,6 +1,6 @@
 ---
 title: Swimming Lap Calculator
-seo_title: "Swimming Lap Calculator: Laps in a Mile, Kilometer or Any Distance"
+seo_title: "Swimming Lap Calculator: Laps in a Mile or Any Distance"
 description: Find how many lengths or laps a swim distance takes in a 25-yard, 25-meter, 50-meter or custom pool, or turn lengths into distance.
 slug: swimming-lap-calculator
 calc: swimming-laps

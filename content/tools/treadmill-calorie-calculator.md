@@ -1,6 +1,6 @@
 ---
 title: Treadmill Calorie Calculator
-seo_title: "Treadmill Calorie Calculator: Calories by Speed, Incline and Time"
+seo_title: "Treadmill Calorie Calculator: Speed, Incline and Time"
 description: Estimate calories burned on a treadmill from your weight, speed, incline and time with the ACSM walking and running equations.
 slug: treadmill-calorie-calculator
 calc: treadmill-calories

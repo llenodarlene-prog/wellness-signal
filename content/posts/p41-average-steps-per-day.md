@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Average Steps per Day: What US Walking Data Actually Shows"
-seo_title: "Average Steps per Day: What US Walking Studies Actually Measure"
+seo_title: "Average Steps per Day: What US Studies Measure"
 description: See what US step studies measured, why there's no single average steps per day, and how devices, samples and medians change the numbers.
 primary_keyword: average steps per day
 keywords: average steps per day, average steps per day for adults, how many steps does the average person walk, daily steps, step count
