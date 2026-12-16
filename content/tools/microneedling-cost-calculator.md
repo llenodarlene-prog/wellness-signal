@@ -6,7 +6,9 @@ slug: microneedling-cost-calculator
 calc: microneedling-cost
 category: beauty-aesthetics
 image: microneedling-facial-spa
-updated: 2026-12-16
+updated: 2026-12-17
+published: 2026-12-17
+publish_time: "09:30"
 related_tools: botox-cost-calculator, sunscreen-amount-calculator, pilates-class-cost-calculator
 ---
 

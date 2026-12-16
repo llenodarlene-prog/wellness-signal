@@ -6,7 +6,9 @@ slug: safe-listening-calculator
 calc: safe-listening
 category: mind-sleep
 image: white-noise-vs-brown-noise
-updated: 2026-12-16
+updated: 2026-12-19
+published: 2026-12-19
+publish_time: "09:30"
 related_tools: sleep-efficiency-calculator, sleep-cycle-calculator, sleep-debt-calculator
 ---
 

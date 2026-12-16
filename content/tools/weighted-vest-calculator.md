@@ -6,7 +6,9 @@ slug: weighted-vest-calculator
 calc: weighted-vest
 category: fitness
 image: weighted-vest-walking-benefits
-updated: 2026-12-16
+updated: 2026-12-18
+published: 2026-12-18
+publish_time: "09:30"
 related_tools: rucking-calorie-calculator, walking-calories-burned-calculator, treadmill-calorie-calculator
 ---
 

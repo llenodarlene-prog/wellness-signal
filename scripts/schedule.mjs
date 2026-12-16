@@ -50,8 +50,19 @@ for(const name of names) {
     at:approved ? moment(metadata) : '-',
     state:metadata.draft === true ? 'draft' : (!approved ? 'unscheduled' : moment(metadata) > nowKey ? 'scheduled' : 'live'),
     slug:String(metadata.slug || ''),
-    category:String(metadata.category || '')
+    category:String(metadata.category || ''),
+    url:metadata.category && metadata.slug ? `/${metadata.category}/${metadata.slug}/` : ''
   });
+}
+// Calculator pages can be scheduled too (optional published/publish_time; served at /<slug>/).
+let toolNames=[];
+try { toolNames=(await readdir('content/tools')).filter(name=>name.endsWith('.md')).sort(); } catch(error) { if (error.code !== 'ENOENT') throw error; }
+for(const name of toolNames) {
+  const metadata=frontMatter(await readFile(path.join('content/tools',name),'utf8'));
+  const published=String(metadata.published || '').trim();
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(published)) continue;
+  const at=moment(metadata);
+  rows.push({ id:`tool:${name}`, published, at, state:at > nowKey ? 'scheduled' : 'live', slug:String(metadata.slug || ''), category:'', url:`/${metadata.slug}/` });
 }
 
 const goingLive=rows.filter(row=>row.state==='live' && row.at>windowStart && row.at<=nowKey);
@@ -63,9 +74,9 @@ if(mode==='due') {
   const recentStart=new Date(Date.parse(`${nowKey}:00Z`) - 14 * 86400000).toISOString().slice(0, 16);
   const missing=[];
   if(site && !process.env.SKIP_LIVE_CHECK) {
-    for(const row of rows.filter(r=>r.state==='live' && r.at>recentStart && r.at<=nowKey && r.category && r.slug)) {
+    for(const row of rows.filter(r=>r.state==='live' && r.at>recentStart && r.at<=nowKey && r.url)) {
       try {
-        const res=await fetch(`${site}/${row.category}/${row.slug}/`,{method:'HEAD',redirect:'manual'});
+        const res=await fetch(`${site}${row.url}`,{method:'HEAD',redirect:'manual'});
         if(res.status===404) missing.push(row);
       } catch(error) {
         console.log(`Could not check ${row.slug}: ${error.message}`);
