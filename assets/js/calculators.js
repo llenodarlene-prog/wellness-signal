@@ -1129,6 +1129,78 @@
       };
     },
 
+    'microneedling-cost': v => {
+      const C = window.WSCore;
+      if (!(v.sessions > 0)) return { errors: { sessions: 'Enter the number of sessions.' } };
+      if (!(v.price > 0)) return { errors: { price: 'Enter the price per session.' } };
+      const per = v.price + (v.addon || 0);
+      const c = C.treatmentCost({ units: v.sessions, perUnit: per, flat: v.aftercare || 0, taxPct: v.tax || 0 });
+      const up = (v.upkeep || 0) * per * (1 + (v.tax || 0) / 100);
+      const rows = [
+        ['Sessions', `${num(v.sessions, 0)} × ${money(per)} = ${money(v.sessions * per)}`, 'calendar'],
+        ['Aftercare', money(v.aftercare || 0), 'bottle'],
+        ['Subtotal', money(c.subtotal), 'receipt'],
+        ['Tax', money(c.tax), 'percentage'],
+        ['Average per session', money(c.total / v.sessions), 'currency-dollar'],
+      ];
+      if (v.upkeep > 0) rows.push([`Maintenance, ${v.upkeep} a year`, money(up), 'calendar-week']);
+      return {
+        hero: { icon: 'sparkles', value: money(c.total), label: `for ${num(v.sessions, 0)} session${v.sessions === 1 ? '' : 's'}` },
+        rows,
+        insight: `Your plan comes to ${money(c.total)}${v.upkeep > 0 ? `, plus ${money(up)} a year for maintenance` : ''}. Ask whether the quote includes numbing, aftercare and follow-up visits.`,
+        note: 'The FDA advises asking whether a new needle cartridge is used for each patient and each session.',
+      };
+    },
+
+    'safe-listening': v => {
+      const C = window.WSCore;
+      if (!(v.db >= 60 && v.db <= 110)) return { errors: { db: 'Enter a sound level from 60 to 110 dB.' } };
+      const mode = v.mode === 'child' ? 'child' : 'adult';
+      const safe = C.safeListenHours(v.db, mode);
+      const fmtH = h => h >= 20 ? `${num(h, 0)} h` : h >= 1 ? `${num(h, 1)} h` : `${num(h * 60, 0)} min`;
+      const rows = [['Safe listening per week', fmtH(safe), 'clock'], ['Per day, spread over 7 days', fmtH(safe / 7), 'calendar']];
+      let dose;
+      if (v.hours > 0) { dose = v.hours / safe * 100; rows.push(['Your weekly dose', `${num(dose, 0)}%`, 'percentage']); }
+      const ref = C.WHO_LISTEN[mode];
+      [ref, ref + 3, ref + 6, ref + 10].forEach(L => { if (L !== v.db) rows.push([`At ${L} dB`, fmtH(C.safeListenHours(L, mode)), 'gauge']); });
+      return {
+        hero: { icon: 'clock', value: fmtH(safe), label: 'safe listening per week' },
+        rows,
+        insight: `At ${num(v.db, 0)} dB, the WHO ${mode === 'child' ? 'children' : 'adult'} limit allows about ${fmtH(safe)} a week.${dose !== undefined ? ` Listening ${num(v.hours, 1)} hours uses ${num(dose, 0)}% of that${dose > 100 ? ', so turning it down by 3 dB halves your dose' : ''}.` : ''}`,
+        note: 'Every 3 dB increase halves the safe time. WHO also advises keeping device volume below 60%.',
+      };
+    },
+
+    'weighted-vest': v => {
+      const C = window.WSCore;
+      const errors = {};
+      if (!(v.weight > 0)) errors.weight = 'Enter your body weight.';
+      if (!(v.pct >= 1 && v.pct <= 20)) errors.pct = 'Enter a vest share from 1% to 20%.';
+      if (!(v.mph >= 1 && v.mph <= 4.5)) errors.mph = 'Enter a walking speed from 1 to 4.5 mph.';
+      if (!(v.grade >= 0 && v.grade <= 15)) errors.grade = 'Enter an incline from 0% to 15%.';
+      if (!(v.minutes > 0)) errors.minutes = 'Enter a duration.';
+      if (Object.keys(errors).length) return { errors };
+      const vest = v.weight * v.pct / 100;
+      const W = C.toKg(v.weight, v.wunit), L = W * v.pct / 100;
+      const V = C.mphToMpm(v.mph) / 60;
+      const kcal = C.wattsToKcalPerHour(C.pandolf({ W, L, V, G: v.grade || 0 })) * v.minutes / 60;
+      const kcal0 = C.wattsToKcalPerHour(C.pandolf({ W, L: 0, V, G: v.grade || 0 })) * v.minutes / 60;
+      const u = v.wunit;
+      return {
+        hero: { icon: 'weight', value: `${num(vest, 1)} ${u}`, label: `vest at ${num(v.pct, 0)}% of body weight` },
+        rows: [
+          ['5% of body weight', `${num(v.weight * 0.05, 1)} ${u}`, 'scale'],
+          ['10% of body weight', `${num(v.weight * 0.10, 1)} ${u}`, 'scale'],
+          ['15% of body weight', `${num(v.weight * 0.15, 1)} ${u}`, 'scale'],
+          ['Calories with the vest', `${num(kcal, 0)} kcal`, 'flame'],
+          ['Same walk without it', `${num(kcal0, 0)} kcal`, 'walk'],
+          ['Extra from the vest', `${num(kcal - kcal0, 0)} kcal (${num((kcal / kcal0 - 1) * 100, 0)}%)`, 'trending-up'],
+        ],
+        insight: `A ${num(v.pct, 0)}% vest is ${num(vest, 1)} ${u}. Over ${num(v.minutes, 0)} minutes at ${num(v.mph, 1)} mph it adds an estimated ${num(kcal - kcal0, 0)} calories. In the ACE study, a vest of about 15% raised energy cost by about 12% at 2.5 mph on flat ground.`,
+        note: 'A 2021 field study found the Pandolf equation overpredicted loaded outdoor walking by about 13%, so treat totals as estimates.',
+      };
+    },
+
     'botox-cost': v => {
       const C = window.WSCore;
       const unit = v.pricing !== 'area';

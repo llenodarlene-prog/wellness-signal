@@ -299,7 +299,15 @@
     return { subtotal: sub, tax: sub * taxPct / 100, total: sub * (1 + taxPct / 100) };
   };
 
-  const core = { LB, IN, toKg, toCm, mifflin, PAL, tdee, deficitTarget, KCAL_PER_G, macros, PROTEIN, protein, MI, cooper, pctChange, RACE, split, paceSec, acsmWalk, acsmRun, kcalPerMin, mphToMpm, leanMass, whr, WHR_CUT, navyBF, CAFFEINE_12OZ, caffeine, walkMinutes, addDays, daysBetween, periodDates, FIGO_CYCLE, FIBER_AI, fiberByKcal, remaining, YD, toMeters, per100, pandolf, wattsToKcalPerHour, netCarbs, metMinutes, metKcal, metBand, naismith, hrr, HRR_ABNORMAL, addClock, recipeTotals, OZ, BMI_US, bmi, bmiCategory, weightForBmi, WHO_ASIA_POINTS, tzOffset, zoneShift, jetDays, sleepEfficiency, NSF_SLEEP, poolLengths, FTP_FACTORS, ftpFrom20, COGGAN_ZONES, treatmentCost };
+  // Safe listening (WHO-ITU H.870 via WHO): 80 dB for 40 h/week (adults), 75 dB (children);
+  // 3 dB exchange rate (WHO: 90 dB -> about 4 h/week; NIOSH uses the same 3 dB halving).
+  const WHO_LISTEN = { adult: 80, child: 75 };
+  const safeListenHours = (db, mode = 'adult') => {
+    if (!(mode in WHO_LISTEN)) throw new Error('mode');
+    return 40 / Math.pow(2, (db - WHO_LISTEN[mode]) / 3);
+  };
+
+  const core = { LB, IN, toKg, toCm, mifflin, PAL, tdee, deficitTarget, KCAL_PER_G, macros, PROTEIN, protein, MI, cooper, pctChange, RACE, split, paceSec, acsmWalk, acsmRun, kcalPerMin, mphToMpm, leanMass, whr, WHR_CUT, navyBF, CAFFEINE_12OZ, caffeine, walkMinutes, addDays, daysBetween, periodDates, FIGO_CYCLE, FIBER_AI, fiberByKcal, remaining, YD, toMeters, per100, pandolf, wattsToKcalPerHour, netCarbs, metMinutes, metKcal, metBand, naismith, hrr, HRR_ABNORMAL, addClock, recipeTotals, OZ, BMI_US, bmi, bmiCategory, weightForBmi, WHO_ASIA_POINTS, tzOffset, zoneShift, jetDays, sleepEfficiency, NSF_SLEEP, poolLengths, FTP_FACTORS, ftpFrom20, COGGAN_ZONES, treatmentCost, WHO_LISTEN, safeListenHours };
   root.WSCore = core;
   if (typeof module !== 'undefined' && module.exports) module.exports = core;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

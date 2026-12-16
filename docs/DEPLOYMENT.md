@@ -20,6 +20,8 @@ Wellness Signal uses the same protected branch and deployment model as the other
 
 Post dates are in the site time zone, `timezone` in `data/site.json` (Asia/Manila). `published: YYYY-MM-DD` is the day the post is scheduled and `publish_time: "HH:MM"` is the time on that day in the same zone. The date printed on a post is the day it actually went live: usually the scheduled day, or the next day if GitHub's run slipped past midnight. Production builds check recent posts on the live site, so a post keeps the date readers first saw.
 
+Calculator pages in `content/tools` can be scheduled the same way: add `published` and `publish_time` to the front matter. A tool without them is live as soon as it deploys. Until a scheduled tool goes live, links to it render as plain text and it stays out of the calculators index, sitemap and llms.txt. The scheduled publish job deploys tools when they come due, just like posts.
+
 The scheduler does not bypass the production release gate or environment approval.
 
 ## Required environment secrets
