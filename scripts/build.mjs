@@ -166,6 +166,7 @@ const footer = `<footer class="site-footer">
       <img src="/assets/brand/logo-horizontal-light.webp" width="1294" height="259" alt="${esc(site.name)}" loading="lazy">
       <p>Independent coverage of wellness research, consumer behaviour, and industry developments.</p>
       ${site.editorial_email ? `<p><a class="foot-mail" href="mailto:${esc(site.editorial_email)}">${icon('mail', 18)} ${esc(site.editorial_email)}</a></p>` : ''}
+      ${(site.sameAs || []).filter(u => u.includes('linkedin.com')).map(u => `<p><a class="foot-mail" href="${esc(u)}" rel="me noopener" target="_blank">${icon('brand-linkedin', 18)} LinkedIn</a></p>`).join('')}
     </div>
     <div>
       <h2>Coverage</h2>
@@ -503,6 +504,7 @@ const organization = {
   email: site.editorial_email || undefined,
   slogan: site.tagline,
   description: site.description,
+  ...(site.sameAs?.length ? { sameAs: site.sameAs } : {}),
 };
 const websiteId = `${canonical}/#website`;
 const website = {
