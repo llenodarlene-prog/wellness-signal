@@ -78,7 +78,7 @@ For melasma or stubborn pigmentation, start with a dermatologist rather than a c
 
 ## 7. Cost Varies Too Much to Name a Winner
 
-Prices vary by city, device, provider and treatment depth. Microneedling may be sold per session or as a package. Peel prices change a lot between light peels and deeper medical peels, and combined treatments can cost more than either alone.
+Prices vary by city, device, provider and treatment depth. Microneedling may be sold per session or as a package. Peel prices change a lot between light peels and deeper medical peels, and combined treatments can cost more than either alone. Once you have a quote, the [Microneedling Cost Calculator](/microneedling-cost-calculator/) adds up sessions, add-ons and aftercare so you can see the full plan price.
 
 The better question is how many sessions you'll need, what follow-up is included and whether you'll need maintenance.
 

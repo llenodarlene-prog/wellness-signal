@@ -46,7 +46,9 @@ if (production && !process.env.SKIP_LIVE_DATES) {
 }
 for (const post of posts) if (post.updated < post.shownDate) post.updated = post.shownDate;
 // Links to scheduled posts render as plain text until the post goes live.
-const scheduledUrls = new Set((await loadPosts('9999-12-31')).map(p => p.url).filter(url => !posts.some(p => p.url === url)));
+const liveToolUrls = new Set((await loadTools(buildDate)).map(t => t.url));
+const allTools = await loadTools('9999-12-31');
+const scheduledUrls = new Set([...(await loadPosts('9999-12-31')).map(p => p.url).filter(url => !posts.some(p => p.url === url)), ...allTools.map(t => t.url).filter(url => !liveToolUrls.has(url))]);
 const unlinkScheduled = html => html.replace(/<a href="(\/[^"]*)">([\s\S]*?)<\/a>/g, (link, href, text) => (scheduledUrls.has(href) ? text : link));
 const sprite = await tablerSprite();
 const assetVersion = createHash('sha256')
@@ -739,7 +741,7 @@ ${footer}
 `;
 };
 
-const tools = await loadTools();
+const tools = await loadTools(buildDate);
 const renderTool = tool => {
   const url = `${canonical}${tool.url}`;
   const breadcrumb = crumbs(url, [{ name: 'Calculators', item: `${canonical}/calculators/` }, { name: tool.title, item: url }]);
@@ -917,7 +919,7 @@ const toolsPage = {
 };
 const toolEntries = () => [
   ...tools.map(tool => ({ title: tool.title, url: tool.url, summary: tool.description, icon: calculators[tool.calc].icon, category: tool.category })),
-  ...Object.entries(calculators).filter(([id]) => !tools.some(tool => tool.calc === id)).flatMap(([id, calc]) => {
+  ...Object.entries(calculators).filter(([id]) => !allTools.some(tool => tool.calc === id)).flatMap(([id, calc]) => {
     const hosts = posts.filter(post => post.body.includes(`{{calc:${id}}}`));
     return hosts.length ? [{ title: calc.title, url: `${hosts[0].url}#${id}-title`, summary: calc.intro, where: hosts.map(post => post.title), icon: calc.icon, category: hosts[0].category }] : [];
   }),

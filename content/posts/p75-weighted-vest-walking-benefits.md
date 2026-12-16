@@ -53,6 +53,8 @@ There's no single right number. In the ACE study, vests of 10% to 15% of body we
 | 160 lb | 8 lb | 16 lb | 24 lb |
 | 190 lb | 9.5 lb | 19 lb | 28.5 lb |
 
+The [Weighted Vest Calculator](/weighted-vest-calculator/) turns any percentage into a vest weight and estimates the extra calories for your walk.
+
 Start at the low end, walk on flat ground first and increase only if your back, hips, knees and feet stay comfortable.
 
 ## Who Should Be Careful
