@@ -465,6 +465,7 @@ const docHead = ({ title, description, url, image, imageAlt: ogAlt, type = 'webs
   <meta name="description" content="${esc(description)}">
   <meta name="robots" content="${robots}">
   <link rel="canonical" href="${url}">
+  ${production && (url === `${canonical}/` || posts.some(p => `${canonical}${p.url}` === url) || tools.some(t => `${canonical}${t.url}` === url)) ? `<link rel="alternate" type="text/markdown" href="${url}index.md">` : ''}
   <meta property="og:type" content="${type}">
   <meta property="og:site_name" content="${esc(site.name)}">
   <meta property="og:title" content="${esc(title)}">
@@ -1043,13 +1044,36 @@ if (production && pending.length) {
 
 await writeFile('dist/404.html', `<!doctype html><html lang="${site.locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page Not Found | ${esc(site.name)}</title><script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Page Not Found', isPartOf: { '@id': websiteId } })}</script><link rel="stylesheet" href="/assets/css/site.css?v=${assetVersion}"></head><body><main class="hero no-image"><div class="wrap"><div class="hero-text"><h1>Page Not Found</h1><p>The page you were looking for has moved or no longer exists.</p><a class="btn" href="/">Back to Wellness Signal</a></div></div></main></body></html>`);
 await writeFile('dist/robots.txt', production
-  ? `User-agent: *\nAllow: /\nSitemap: ${canonical}/sitemap.xml\n`
+  ? `User-agent: *\n# Content Signals (contentsignals.org): search and AI answers may use and cite our pages; no AI model training.\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\nSitemap: ${canonical}/sitemap.xml\n`
   : 'User-agent: *\nDisallow: /\n'
 );
 await writeFile('dist/sitemap.xml', production
   ? `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages.map(page => `<url><loc>${canonical}${path(page.slug)}</loc></url>`).join('')}<url><loc>${canonical}/articles/</loc></url><url><loc>${canonical}/calculators/</loc></url>${faqs.map(f => `<url><loc>${canonical}${f.url}</loc><lastmod>${f.updated}</lastmod></url>`).join('')}${Object.keys(authors).map(slug => `<url><loc>${canonical}${authorUrl(slug)}</loc></url>`).join('')}${tools.map(tool => `<url><loc>${canonical}${tool.url}</loc><lastmod>${tool.updated}</lastmod></url>`).join('')}${posts.map(post => `<url><loc>${canonical}${post.url}</loc><lastmod>${post.updated}</lastmod></url>`).join('')}</urlset>`
   : '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>'
 );
+// Markdown copies of posts and calculator pages (index.md beside index.html), served to
+// agents that send Accept: text/markdown (see static/.htaccess). Links become absolute,
+// scheduled pages stay plain text, and calculator embeds point to the interactive page.
+const absMd = (text, pageUrl) => text
+  .replace(/\{\{calc:([a-z0-9-]+)\}\}/g, (_, id) => `*Interactive calculator: ${calculators[id]?.title || id}. Use it at ${canonical}${pageUrl}*`)
+  .replace(/\{\{[^}]+\}\}/g, '')
+  .replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (m, text, href) => (scheduledUrls.has(href.split('#')[0]) ? text : `[${text}](${canonical}${href})`))
+  .replace(/!\[([^\]]*)\]\(([a-z0-9-]+)(?: "([^"]*)")?\)/g, (m, alt, name, cap) => `![${alt}](${canonical}/assets/images/${name}.webp)${cap ? `\n*${cap}*` : ''}`);
+const stripH1 = body => body.replace(/^#\s+[^\n]*\n+/m, '');
+if (production) {
+  for (const post of posts) {
+    const a = authors[authorSlug(post)];
+    await writeFile(`dist${post.url}index.md`, [`# ${post.title}`, '', `> ${plain(post.description)}`, '',
+      `By ${a.name}, ${a.credential}. Published ${post.shownDate}. Updated ${post.updated}. Source: ${canonical}${post.url}`, '',
+      absMd(stripH1(post.body), post.url).trim(), '',
+      `---`, `${site.name} · ${canonical}/ · General information, not medical advice.`, ''].join('\n'));
+  }
+  for (const tool of tools) {
+    await writeFile(`dist${tool.url}index.md`, [`# ${tool.title}`, '', `> ${plain(tool.description)}`, '',
+      `Interactive calculator: ${canonical}${tool.url}`, '', absMd(stripH1(tool.body), tool.url).trim(), '',
+      `---`, `${site.name} · ${canonical}/`, ''].join('\n'));
+  }
+}
 // llms.txt: live posts grouped by silo, from the same set as the sitemap.
 const silo = slug => posts.filter(post => post.category === slug)
   .sort((a, b) => (a.role === 'hub' ? -1 : b.role === 'hub' ? 1 : a.title.localeCompare(b.title)));
@@ -1065,6 +1089,8 @@ await writeFile('dist/llms.txt', production
   ].join('\n')
   : `# ${site.name}\n\n> Staging preview. Not for indexing.\n`);
 
+// The homepage's Markdown version is the llms.txt site guide.
+if (production) await cp('dist/llms.txt', 'dist/index.md');
 await writeFile('dist/build-manifest.json', JSON.stringify({
   environment,
   indexable: production,
