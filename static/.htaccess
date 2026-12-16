@@ -22,13 +22,13 @@ DirectoryIndex index.html
   <FilesMatch "\.md$">
     Header set Cache-Control "no-cache, must-revalidate"
     Header set X-Robots-Tag "noindex"
-    Header append Vary "Accept"
+    Header merge Vary "Accept"
   </FilesMatch>
   # HTML may be swapped for Markdown by Accept, so caches must key on it.
   # Every page points agents at the site guide (RFC 8288 Link header).
   <FilesMatch "\.html$">
-    Header append Vary "Accept"
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header merge Vary "Accept"
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain"'
   </FilesMatch>
   # Images and icons: cache for 30 days.
   <FilesMatch "\.(webp|png|jpe?g|svg|ico|woff2)$">
