@@ -18,6 +18,18 @@ DirectoryIndex index.html
   <FilesMatch "\.(css|js)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
+  # Markdown copies: not indexed as duplicates; canonical is the HTML page.
+  <FilesMatch "\.md$">
+    Header set Cache-Control "no-cache, must-revalidate"
+    Header set X-Robots-Tag "noindex"
+    Header append Vary "Accept"
+  </FilesMatch>
+  # HTML may be swapped for Markdown by Accept, so caches must key on it.
+  # Every page points agents at the site guide (RFC 8288 Link header).
+  <FilesMatch "\.html$">
+    Header append Vary "Accept"
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  </FilesMatch>
   # Images and icons: cache for 30 days.
   <FilesMatch "\.(webp|png|jpe?g|svg|ico|woff2)$">
     Header set Cache-Control "public, max-age=2592000"
@@ -31,6 +43,14 @@ DirectoryIndex index.html
   RewriteRule ^(.*)$ https://wellsignal.org/$1 [R=301,L]
 </IfModule>
 
+# Agents that ask for Markdown (Accept: text/markdown) get the page's index.md when one
+# exists (posts, calculators, homepage). Browsers still get HTML.
+<IfModule mod_rewrite.c>
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}index.md -f
+  RewriteRule ^(.*/)?$ /$1index.md [L]
+</IfModule>
+
 # Posts moved into their topic silo keep their links and rankings.
 <IfModule mod_alias.c>
   Redirect 301 /wellness/corporate-wellness-market-size-employer-spending/ /work-wellness/corporate-wellness-market-size-employer-spending/
@@ -39,5 +59,6 @@ DirectoryIndex index.html
 </IfModule>
 
 AddType font/woff2 .woff2
+AddType "text/markdown; charset=utf-8" .md
 
 ErrorDocument 404 /404.html

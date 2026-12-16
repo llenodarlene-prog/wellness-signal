@@ -8,5 +8,12 @@
   "editorial_email": "wellnesssignal93@gmail.com",
   "privacy_email": "wellnesssignal93@gmail.com",
   "content_lead_email": "darleneaberin@gmail.com",
-  "tagline": "Health Insights for Healthier Tomorrow."
+  "tagline": "Health Insights for Healthier Tomorrow.",
+  "sameAs": [
+    "https://www.linkedin.com/company/wellness-signal/"
+  ],
+  "address": {
+    "addressRegion": "Albay",
+    "addressCountry": "PH"
+  }
 }
