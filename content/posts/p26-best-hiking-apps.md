@@ -39,7 +39,7 @@ This table shows each app's main job and how it handles offline maps.
 
 ## 1. AllTrails: Best for Finding and Comparing Local Trails
 
-![AllTrails App Store artwork reading Discover 500,000 plus trails](shot-alltrails-app-store "Screenshot: AllTrails listing on the Apple App Store, retrieved November 2026.")
+![AllTrails explore screen with nearby trail cards and a map button](shot-alltrails-app-store "Screenshot: AllTrails listing on the Apple App Store, captured December 2026.")
 
 AllTrails works like a search engine for trails. It combines a huge catalog of hiking, walking, running and cycling routes with community photos, reviews, filters and recorded activities.
 
@@ -53,7 +53,7 @@ AllTrails is best when your question is "where should I hike?" It's less suited 
 
 ## 2. Gaia GPS: Best for Layered Topographic Maps
 
-![Gaia GPS App Store artwork of hikers on a ridge headlined One tap to your next adventure](shot-gaia-gps-app-store "Screenshot: Gaia GPS listing on the Apple App Store, retrieved November 2026.")
+![Gaia GPS map screen with a weather forecast for the selected spot](shot-gaia-gps-app-store "Screenshot: Gaia GPS listing on the Apple App Store, captured December 2026.")
 
 Gaia GPS is built around map depth. You can stack topographic, satellite, public land, weather and other layers. You can also plan routes and download maps for offline use.
 
@@ -81,7 +81,7 @@ The 3D and slope tools help when elevation and steepness drive your route choice
 
 ## 4. komoot: Best for Route Planning and Turn-by-Turn Directions
 
-![komoot App Store artwork headlined Explore 7M plus routes to hike, ride and run](shot-komoot-app-store "Screenshot: komoot listing on the Apple App Store, retrieved November 2026.")
+![komoot offline navigation screen showing route distance and elevation](shot-komoot-app-store "Screenshot: komoot listing on the Apple App Store, captured December 2026.")
 
 komoot is built for planning your own hiking, running and cycling routes. It shows distance, elevation, surface and difficulty, then gives you turn-by-turn voice directions.
 

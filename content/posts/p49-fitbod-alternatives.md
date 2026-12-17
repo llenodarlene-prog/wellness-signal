@@ -65,7 +65,7 @@ Boostcamp takes a different approach from Fitbod. Instead of composing a fresh w
 
 **Choose Boostcamp if** you'd rather run a proven plan than get a new session every visit.
 
-![Boostcamp app screen listing science-based programs by named strength coaches](shot-boostcamp-app-store "Screenshot: Boostcamp listing on the Apple App Store, retrieved November 2026.")
+![Boostcamp program builder screen editing a custom plan](shot-boostcamp-app-store "Screenshot: Boostcamp listing on the Apple App Store, captured December 2026.")
 
 ## 4. Alpha Progression: Best for Planned Progression
 

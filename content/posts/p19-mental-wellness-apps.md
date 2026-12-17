@@ -82,7 +82,7 @@ The App Store listing mentions research done with the app. Read those figures as
 
 ## 2. Headspace: Meditation, Sleep and Optional Human Support
 
-![Headspace App Store artwork with an orange sun character and Award Winning text](shot-headspace-app-store "Screenshot: Headspace listing on the Apple App Store, retrieved November 2026.")
+![Headspace course screen for Calming an Anxious Mind](shot-headspace-app-store "Screenshot: Headspace listing on the Apple App Store, captured December 2026.")
 
 Headspace is now much more than a meditation timer. The app includes over 500 guided meditations, sleep content, breathing exercises, movement and progress tracking. It also has Ebb, an AI companion. Coaching and therapy are available too, but they're separate services with their own pricing and eligibility rules.
 
@@ -98,7 +98,7 @@ Keep one distinction in mind. A meditation subscription isn't therapy. Privacy r
 
 ## 3. Calm: Sleep Stories and Relaxation Audio
 
-![Calm App Store artwork over a mountain lake calling it the number one app for sleep and meditation](shot-calm-app-store "Screenshot: Calm listing on the Apple App Store, retrieved November 2026.")
+![Calm Daily Practice screen listing Daily Calm, Daily Jay, Daily Move and Daily Trip](shot-calm-app-store "Screenshot: Calm listing on the Apple App Store, captured December 2026.")
 
 Calm has one of the best-known sleep and relaxation libraries around. You'll find guided meditation, breathing exercises, music, soundscapes, Sleep Stories and mindfulness programs. Winding down and sleeping sit at the center of it.
 
@@ -114,7 +114,7 @@ It's a weaker choice for tracking emotional triggers or keeping a detailed writt
 
 ## 4. Finch: Self-Care That Feels Less Like a Task List
 
-![Finch App Store artwork of two cartoon birds hugging under the headline Self-care is better together](shot-finch-app-store "Screenshot: Finch listing on the Apple App Store, retrieved November 2026.")
+![Finch self-care progress screen with nutrition and movement bars](shot-finch-app-store "Screenshot: Finch listing on the Apple App Store, captured December 2026.")
 
 Finch takes a playful route. You look after a small virtual bird, and it grows as you complete self-care activities. Those include goals, quick check-ins, short reflections, breathing exercises and mood tracking.
 
@@ -164,7 +164,7 @@ That doesn't mean no data at all leaves the app, so read the full privacy policy
 
 ## 7. MindDoc: Structured Mood Monitoring and Self-Help Lessons
 
-![MindDoc App Store artwork headlined Take Charge of Your Mental Health, developed by psychologists](shot-minddoc-app-store "Screenshot: MindDoc listing on the Apple App Store, retrieved November 2026.")
+![MindDoc chart of mood patterns over a month](shot-minddoc-app-store "Screenshot: MindDoc listing on the Apple App Store, captured December 2026.")
 
 MindDoc sits closer to structured mental health self-management than a general mindfulness app. It combines mood check-ins, journaling, feedback and courses based on cognitive behavioral therapy (CBT). The company says clinical psychologists and researchers developed it.
 
@@ -182,7 +182,7 @@ Read its intended-use information carefully. The US listing describes its Europe
 
 ## 8. Bearable: Mood Data Alongside the Rest of Your Health
 
-![Bearable App Store artwork with a bear mascot and user quote about a chronic illness](shot-bearable-app-store "Screenshot: Bearable listing on the Apple App Store, retrieved November 2026.")
+![Bearable daily entries logging mood and symptoms](shot-bearable-app-store "Screenshot: Bearable listing on the Apple App Store, captured December 2026.")
 
 Bearable is broader than a mood tracker. You can log symptoms, mood, energy, sleep, stress, medication, treatments and lifestyle factors. Then the app looks for links between them. That's useful when mental well-being is one part of a bigger picture.
 
@@ -200,7 +200,7 @@ Remember that correlation isn't causation. Two things moving together is a reaso
 
 ## 9. stoic.: Private Reflection and Guided Journaling
 
-![stoic. App Store artwork headlined Your Journal for Better Mental Health with Editors Choice badges](shot-stoic-app-store "Screenshot: stoic. listing on the Apple App Store, retrieved November 2026.")
+![stoic. gratitude journal writing screen](shot-stoic-app-store "Screenshot: stoic. listing on the Apple App Store, captured December 2026.")
 
 stoic. combines morning planning, evening reflection, mood tracking, habit review and journaling prompts. It also has breathing, meditation, therapy-note templates and a distraction blocker. Journaling is still the heart of it.
 

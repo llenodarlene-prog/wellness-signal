@@ -44,7 +44,7 @@ A third-party app earns its keep when you want something Apple doesn't stress. T
 
 ## 1. AutoSleep: Best One-Time Purchase for Detailed Data
 
-![AutoSleep App Store artwork with an illustrated sleeper and a five-star rating](shot-autosleep-app-store "Screenshot: AutoSleep listing on the Apple App Store, retrieved November 2026.")
+![AutoSleep iPhone screen with sleep rings and a sleep rating](shot-autosleep-app-store "Screenshot: AutoSleep listing on the Apple App Store, captured December 2026.")
 
 AutoSleep is built specifically for Apple Watch and costs **$9.99 as a one-time purchase**. The developer says there are no subscriptions, no ad plugins, no third-party analytics code and no data upload from the app.
 
@@ -70,7 +70,7 @@ Audio features can record snoring and sleep talking, which the developer says is
 
 ## 3. SleepWatch: Best for Coaching and Trend Reports
 
-![SleepWatch App Store artwork listing sleep tracking, sound recording and smart alarm features](shot-sleepwatch-app-store "Screenshot: SleepWatch listing on the Apple App Store, retrieved November 2026.")
+![SleepWatch smart alarm and bedtime reminder settings on iPhone and Apple Watch](shot-sleepwatch-app-store "Screenshot: SleepWatch listing on the Apple App Store, captured December 2026.")
 
 SleepWatch pairs automatic Watch tracking with reports, trends and optional coaching. Depending on your hardware and permissions, it can show sleep time, heart rate, disruptions, rhythm and other data from Apple Health.
 
@@ -98,7 +98,7 @@ It's ideal if you just want to wear the watch, sleep and check a report in the m
 
 ## 5. Sleep Cycle: Best for Smart Alarms and Sound Analysis
 
-![Sleep Cycle App Store artwork headlined Sleep Better Tonight with a smart alarm feature list](shot-sleep-cycle-app-store "Screenshot: Sleep Cycle listing on the Apple App Store, retrieved November 2026.")
+![Sleep Cycle night summary with duration, quality and a sleep stages graph](shot-sleep-cycle-app-store "Screenshot: Sleep Cycle listing on the Apple App Store, captured December 2026.")
 
 Sleep Cycle is better known for its smart alarm and sound-based analysis than for Watch tracking. It analyzes sleep from your phone, records sounds such as snoring or coughing and connects with Apple Health.
 

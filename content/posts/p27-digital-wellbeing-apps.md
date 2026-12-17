@@ -75,7 +75,7 @@ This suits people who don't want to quit social media entirely. The pause interr
 
 ## 3. ScreenZen: Best Free Customizable Option
 
-![ScreenZen App Store artwork asking Is this important? before opening social apps](shot-screenzen-app-store "Screenshot: ScreenZen listing on the Apple App Store, retrieved November 2026.")
+![ScreenZen rules screen with a bedtime app block](shot-screenzen-app-store "Screenshot: ScreenZen listing on the Apple App Store, captured December 2026.")
 
 ScreenZen gives you several ways to cut back. You can add delays before opening, short access windows, daily goals, open limits, strict blocks and locked settings. Rules can differ by app, day and time.
 
@@ -103,7 +103,7 @@ Freedom beats an iPhone-only tool when distraction jumps to your laptop the mome
 
 ## 5. Roots: Best for Goals, Downtime and Challenges
 
-![Roots App Store artwork of a forest at sunrise with the slogan Scroll less, live more](shot-roots-app-store "Screenshot: Roots listing on the Apple App Store, retrieved November 2026.")
+![Roots home screen with a daily score and intentions](shot-roots-app-store "Screenshot: Roots listing on the Apple App Store, captured December 2026.")
 
 Roots combines app blocking with daily goals, screen time trends, streaks and scheduled downtime. It also has a Monk Mode that makes your chosen blocks hard to undo until the time runs out.
 
@@ -137,7 +137,7 @@ There's a free tier. App Store options for Premium include **$6.99 a month and $
 
 ## 8. AppBlock: Best for Strict Schedules and Allowlists
 
-![AppBlock App Store artwork showing social media apps locked under the headline Block Apps and Websites](shot-appblock-app-store "Screenshot: AppBlock listing on the Apple App Store, retrieved November 2026.")
+![AppBlock insights screen with daily screen time and most-used apps](shot-appblock-app-store "Screenshot: AppBlock listing on the Apple App Store, captured December 2026.")
 
 AppBlock offers app and website blocking, scheduled restrictions, usage limits, an allowlist and Strict Mode. The allowlist keeps maps, banking, messaging and work tools available while entertainment apps stay blocked.
 

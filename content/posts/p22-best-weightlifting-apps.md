@@ -56,7 +56,7 @@ We didn't score "ease of use," because that would imply hands-on testing we didn
 
 ## 1. Hevy: Best All-Round Lifting Log With Social Features
 
-![Hevy App Store artwork reading Log Workouts, Get Stronger, Stay Motivated](shot-hevy-app-store "Screenshot: Hevy listing on the Apple App Store, retrieved November 2026.")
+![Hevy workout screen with a list of saved routines](shot-hevy-app-store "Screenshot: Hevy listing on the Apple App Store, captured December 2026.")
 
 Hevy records weight, reps, RPE and several set types. Your previous numbers stay visible during each workout, which makes it easy to beat last week. It also tracks personal records, volume and exercise progress, and it works on Apple Watch and Wear OS.
 
@@ -80,7 +80,7 @@ Free accounts save unlimited workouts but only three custom routines. PRO lifts 
 
 ## 3. Boostcamp: Best for Following Established Programs
 
-![Boostcamp app screen listing science-based programs by named strength coaches](shot-boostcamp-app-store "Screenshot: Boostcamp listing on the Apple App Store, retrieved November 2026.")
+![Boostcamp program builder screen editing a custom plan](shot-boostcamp-app-store "Screenshot: Boostcamp listing on the Apple App Store, captured December 2026.")
 
 Boostcamp pairs a lifting log with a very large library of strength and muscle-building programs. It supports RPE and RIR, estimated 1RM, rest timers, plate math, exercise swaps and program-specific progression.
 
@@ -116,7 +116,7 @@ It also tracks estimated 1RM, volume, body measurements and personal records.
 
 ## 6. Caliber: Best Free Option for Unlimited Custom Workouts
 
-![Caliber App Store artwork headlined Level up your workouts with science-based strength training](shot-caliber-app-store "Screenshot: Caliber listing on the Apple App Store, retrieved November 2026.")
+![Caliber workout logging screen with sets, reps and weights](shot-caliber-app-store "Screenshot: Caliber listing on the Apple App Store, captured December 2026.")
 
 Caliber's free tier allows unlimited custom workouts and hundreds of exercise demos. It adds workout groups and Apple Health integration.
 
@@ -138,7 +138,7 @@ That simplicity helps beginners who don't want to design their own progression. 
 
 ## 8. Liftin': Best for Apple Watch and Custom Progression Rules
 
-![Liftin App Store artwork calling it the number one gym tracker with automatic progression](shot-liftin-app-store "Screenshot: Liftin' listing on the Apple App Store, retrieved November 2026.")
+![Liftin programs list including Push Pull Legs, 5x5, 5/3/1, nSuns, GZCLP and PHUL](shot-liftin-app-store "Screenshot: Liftin' listing on the Apple App Store, captured December 2026.")
 
 Liftin' is built around Apple devices. It supports custom programs, built-in templates, Apple Watch logging, Apple Health, Strava and CSV export. Progression rules include linear progression, double progression, deloads and 5/3/1-style training max cycles.
 

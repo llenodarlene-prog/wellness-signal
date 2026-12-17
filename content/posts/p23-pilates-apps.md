@@ -41,7 +41,7 @@ Here's how the eight apps compare on reformer content, free access and published
 
 ## 1. Pilates Anytime: Best for a Deep Specialist Library
 
-![Pilates Anytime App Store artwork of an instructor stretching on a mat](shot-pilates-anytime-app-store "Screenshot: Pilates Anytime listing on the Apple App Store, retrieved November 2026.")
+![Pilates Anytime home screen with Picks of the Day](shot-pilates-anytime-app-store "Screenshot: Pilates Anytime listing on the Apple App Store, captured December 2026.")
 
 Pilates Anytime is one of the most Pilates-focused services here. Its library spans mat, reformer and other apparatus work. There are classes for students plus teaching material that instructors may find useful.
 
@@ -55,7 +55,7 @@ The price makes most sense if Pilates is your main training, especially with a r
 
 ## 2. Pilatesology: Best for Classical Pilates
 
-![Pilatesology app menu with beginner quick start and classical workout sections](shot-pilatesology-app-store "Screenshot: Pilatesology listing on the Apple App Store, retrieved November 2026.")
+![Pilatesology class video screen with an up-next list](shot-pilatesology-app-store "Screenshot: Pilatesology listing on the Apple App Store, captured December 2026.")
 
 Pilatesology positions itself around classical Pilates rather than a fitness hybrid. The library includes mat and reformer work, structured progressions and material for students and teachers.
 
@@ -69,7 +69,7 @@ It's strongest for people who want the classical method specifically, without pa
 
 ## 3. Glo: Best for Pilates Mixed With Yoga and Meditation
 
-![Glo App Store artwork of a woman in a yoga stretch under the words Feel good inside and out](shot-glo-app-store "Screenshot: Glo listing on the Apple App Store, retrieved November 2026.")
+![Glo My Practice screen with practice stats and a calendar](shot-glo-app-store "Screenshot: Glo listing on the Apple App Store, captured December 2026.")
 
 Glo puts Pilates next to a large yoga, meditation and fitness library. You'll find it alongside barre, conditioning, breathwork and several yoga styles.
 
@@ -83,7 +83,7 @@ Glo is easier to justify when Pilates is one part of a wider movement routine. I
 
 ## 4. Lindywell: Best for Short Mat Sessions and Habit Building
 
-![Lindywell App Store artwork of a woman doing mat Pilates on a beach, 500 plus on-demand workouts](shot-lindywell-app-store "Screenshot: Lindywell listing on the Apple App Store, retrieved November 2026.")
+![Lindywell weekly workout calendar list](shot-lindywell-app-store "Screenshot: Lindywell listing on the Apple App Store, captured December 2026.")
 
 Lindywell is built around mat Pilates and balanced-living content. Many workouts take about 15 minutes. It combines movement with recipes, breathing exercises and other wellness material.
 
@@ -97,7 +97,7 @@ It's a practical choice if consistency and short home workouts matter more to yo
 
 ## 5. The Pilates Class: Best for Contemporary Pilates and Fusion
 
-![The Pilates Class app screen with an instructor standing in a bright studio](shot-the-pilates-class-app-store "Screenshot: The Pilates Class listing on the Apple App Store, retrieved November 2026.")
+![The Pilates Class home screen featuring this week's new class](shot-the-pilates-class-app-store "Screenshot: The Pilates Class listing on the Apple App Store, captured December 2026.")
 
 The Pilates Class blends traditional Pilates ideas with dance, yoga, barre, strength, HIIT and other formats. Its library includes reformer Pilates, pre- and postnatal classes, stretching and breathwork.
 
@@ -111,7 +111,7 @@ Its annual price is lower than several specialist rivals. That makes it attracti
 
 ## 6. FitOn: Best Free Option for Casual Mat Pilates
 
-![FitOn App Store artwork of a smiling trainer headlined Get in your best shape](shot-fiton-app-store "Screenshot: FitOn listing on the Apple App Store, retrieved November 2026.")
+![FitOn workout filters for target area, time and intensity](shot-fiton-app-store "Screenshot: FitOn listing on the Apple App Store, captured December 2026.")
 
 FitOn isn't a Pilates specialist. It's a broad fitness platform with Pilates, yoga, cardio, strength, HIIT and meditation.
 
@@ -125,7 +125,7 @@ It's a sensible place to try Pilates at home before paying for a specialist serv
 
 ## 7. ALO Wellness Club: Best Free Broad Wellness Library
 
-![ALO Wellness Club App Store artwork of a woman exercising with a weighted ball](shot-alo-wellness-club-app-store "Screenshot: ALO Wellness Club listing on the Apple App Store, retrieved November 2026.")
+![ALO Wellness Club home screen with short classes and newest classes](shot-alo-wellness-club-app-store "Screenshot: ALO Wellness Club listing on the Apple App Store, captured December 2026.")
 
 The service once called Alo Moves is now ALO Wellness Club. Its 2026 App Store listing says you can create an account and use the on-demand library without a subscription or credit card. Some specialist programs are sold separately as one-off purchases.
 
@@ -139,7 +139,7 @@ Older comparisons may still describe Alo Moves as a standard paid subscription. 
 
 ## 8. BetterMe: Best for Pilates Inside a Wider Habit Plan
 
-![BetterMe app screen with Pilates, calisthenics and chair yoga workout tiles](shot-betterme-app-store "Screenshot: BetterMe listing on the Apple App Store, retrieved November 2026.")
+![BetterMe personalized plan day grid with a legs workout](shot-betterme-app-store "Screenshot: BetterMe listing on the Apple App Store, captured December 2026.")
 
 BetterMe mixes Pilates with strength, yoga, walking, calisthenics, meal logging and other habit tools. It's closer to an all-in-one wellness plan than a Pilates teaching library.
 
