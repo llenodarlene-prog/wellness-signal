@@ -10,6 +10,13 @@ $mifflin = fn(array $o): float => 10 * $o['weight_kg'] + 6.25 * $o['height_cm'] 
 $PAL = ['sedentary' => [1.4, 1.69, 1.53], 'active' => [1.7, 1.99, 1.76], 'vigorous' => [2.0, 2.4, 2.25]];
 $sex = ['choices' => ['female', 'male']];
 
+$pandolf = fn(float $W, float $L, float $V, float $G, float $eta): float => 1.5 * $W + 2.0 * ($W + $L) * ($L / $W) ** 2 + $eta * ($W + $L) * (1.5 * $V * $V + 0.35 * $V * $G);
+$race = function (float $fin, float $D): array {
+  $at = $D > 30000 ? [5000, 10000, 15000, 20000, 21097.5, 25000, 30000, 35000, 40000] : [5000, 10000, 15000, 20000];
+  $splits = []; foreach ($at as $m) $splits[$m == 21097.5 ? 'halfway' : ($m / 1000) . 'k'] = $fin * $m / $D;
+  return ['seconds_per_mile' => $fin / ($D / 1609.344), 'seconds_per_km' => $fin / ($D / 1000), 'speed_mph' => $D / 1609.344 / ($fin / 3600), 'split_seconds' => $splits];
+};
+
 return [
   'bmi' => [
     'name' => 'BMI Calculator', 'url' => '/bmi-calculator/',
@@ -243,6 +250,127 @@ return [
     'run' => function (array $o): array {
       $L = $o['distance_m'] / ['25yd' => 25 * 0.9144, '25m' => 25, '50m' => 50][$o['pool']];
       return ['lengths' => $L, 'round_trips' => $L / 2];
+    },
+  ],
+  'marathon-pace' => [
+    'name' => 'Marathon Pace Calculator', 'url' => '/marathon-pace-calculator/',
+    'summary' => 'even pace per mile and per km and 5K splits for a marathon goal time',
+    'inputs' => ['finish_seconds' => [7200, 36000, 'goal time in seconds (2:00:00 to 10:00:00)']],
+    'run' => fn(array $o): array => $race($o['finish_seconds'], 42195),
+  ],
+  'half-marathon-pace' => [
+    'name' => 'Half Marathon Pace Calculator', 'url' => '/half-marathon-pace-calculator/',
+    'summary' => 'even pace per mile and per km and 5K splits for a half marathon goal time',
+    'inputs' => ['finish_seconds' => [3420, 18000, 'goal time in seconds (0:57:00 to 5:00:00)']],
+    'run' => fn(array $o): array => $race($o['finish_seconds'], 21097.5),
+  ],
+  'running-pace' => [
+    'name' => 'Running Pace Calculator', 'url' => '/running-pace-calculator/',
+    'summary' => 'pace per km and per mile, speed, and 5K, 10K, half and full marathon times at that pace',
+    'inputs' => ['distance_km' => [0.01, 1000, 'distance km'], 'time_seconds' => [1, 864000, 'time seconds']],
+    'run' => function (array $o): array {
+      $mi = $o['distance_km'] / 1.609344; $perMi = $o['time_seconds'] / $mi; $perKm = $perMi / 1.609344;
+      return ['seconds_per_km' => $perKm, 'seconds_per_mile' => $perMi, 'speed_kmh' => 3600 / $perKm,
+        'projected_seconds' => ['5k' => $perMi * 5 / 1.609344, '10k' => $perMi * 10 / 1.609344, 'half_marathon' => $perMi * 13.1094, 'marathon' => $perMi * 26.2188]];
+    },
+  ],
+  'one-rep-max' => [
+    'name' => '1 Rep Max Calculator', 'url' => '/one-rep-max-calculator/',
+    'summary' => 'estimated one-rep max from a set of 1 to 15 reps (Epley, Brzycki, or their average); any weight unit',
+    'inputs' => ['lift' => [0.1, 2000, 'weight lifted (any unit)'], 'reps' => [1, 15, 'reps', 'integer' => true], 'formula' => [0, 0, 'formula', 'choices' => ['average', 'epley', 'brzycki'], 'default' => 'average']],
+    'run' => function (array $o): array {
+      $w = $o['lift']; $r = $o['reps'];
+      $e = $r == 1 ? $w : $w * (1 + $r / 30); $b = $r == 1 ? $w : $w * 36 / (37 - $r); $f = ['epley' => $e, 'brzycki' => $b, 'average' => ($e + $b) / 2];
+      return ['one_rep_max' => $f[$o['formula']], 'epley' => $e, 'brzycki' => $b];
+    },
+  ],
+  'heart-rate-zones' => [
+    'name' => 'Heart Rate Zone Calculator', 'url' => '/heart-rate-zone-calculator/',
+    'summary' => 'max heart rate (Tanaka 208 - 0.7 x age or 220 - age) and five zones; uses heart rate reserve when resting HR is given',
+    'inputs' => ['age' => [15, 90, 'age years'], 'formula' => [0, 0, 'formula', 'choices' => ['tanaka', 'classic'], 'default' => 'tanaka'], 'resting_bpm' => [0, 110, 'resting bpm (optional, 30-110)', 'default' => 0]],
+    'run' => function (array $o) use ($bad): array {
+      $rest = $o['resting_bpm']; if ($rest > 0 && $rest < 30) $bad('Enter a resting heart rate from 30 to 110 bpm, or leave it out.');
+      $max = $o['formula'] === 'tanaka' ? 208 - 0.7 * $o['age'] : 220 - $o['age'];
+      $bpm = fn($p) => (int) round($rest ? $rest + ($max - $rest) * $p : $max * $p);
+      $zones = []; foreach ([[1, 0.5, 0.6], [2, 0.6, 0.7], [3, 0.7, 0.8], [4, 0.8, 0.9], [5, 0.9, 1]] as [$z, $a, $b]) $zones["zone_$z"] = [$bpm($a), $bpm($b)];
+      return ['max_hr_bpm' => $max, 'method' => $rest ? 'heart rate reserve' : 'percent of max', 'zones_bpm' => $zones];
+    },
+  ],
+  'power-zones' => [
+    'name' => 'Cycling Power Zone Calculator', 'url' => '/power-zone-calculator/',
+    'summary' => 'Coggan seven power zones in watts from FTP',
+    'inputs' => ['ftp_watts' => [50, 2500, 'FTP watts']],
+    'run' => function (array $o): array {
+      $w = fn($p) => (int) round($o['ftp_watts'] * $p / 100); $z = [];
+      foreach ([[1, 'Active recovery', null, 55], [2, 'Endurance', 56, 75], [3, 'Tempo', 76, 90], [4, 'Lactate threshold', 91, 105], [5, 'VO2 max', 106, 120], [6, 'Anaerobic capacity', 121, null], [7, 'Neuromuscular power', null, null]] as [$n, $name, $lo, $hi])
+        $z[] = ['zone' => $n, 'name' => $name, 'low_watts' => $lo === null ? null : $w($lo), 'high_watts' => $hi === null ? null : $w($hi)];
+      return ['zones' => $z];
+    },
+  ],
+  'steps-to-miles' => [
+    'name' => 'Steps to Miles Calculator', 'url' => '/steps-to-miles-calculator/',
+    'summary' => 'distance from steps using a measured step length, or about 41.4% of height',
+    'inputs' => ['steps' => [1, 1000000, 'steps'], 'height_cm' => [0, 250, 'height cm (if no step length)', 'default' => 0], 'step_length_cm' => [0, 200, 'measured step length cm (optional)', 'default' => 0]],
+    'run' => function (array $o) use ($bad): array {
+      $in = $o['step_length_cm'] > 0 ? $o['step_length_cm'] / 2.54 : $o['height_cm'] / 2.54 * 0.414;
+      if (!($in > 0)) $bad('Give height_cm or step_length_cm.');
+      $mi = $o['steps'] * $in / 63360;
+      return ['miles' => $mi, 'km' => $mi * 1.609344, 'step_length_cm' => $in * 2.54, 'steps_per_mile' => 63360 / $in, 'steps_per_km' => 100000 / ($in * 2.54)];
+    },
+  ],
+  'net-carb' => [
+    'name' => 'Net Carb Calculator', 'url' => '/net-carb-calculator/',
+    'summary' => 'net carbs from a US label (total minus fiber) or EU/UK label (fiber already excluded), optionally minus sugar alcohols',
+    'inputs' => ['label' => [0, 0, 'us or eu', 'choices' => ['us', 'eu'], 'default' => 'us'], 'carbs_g' => [0, 1000, 'carbohydrate g'], 'fiber_g' => [0, 1000, 'fiber g (US labels)', 'default' => 0],
+      'polyols_g' => [0, 1000, 'sugar alcohols g', 'default' => 0], 'subtract_polyols' => [0, 0, 'yes or no', 'choices' => ['yes', 'no'], 'default' => 'yes']],
+    'run' => function (array $o) use ($bad): array {
+      $us = $o['label'] === 'us'; $fib = $us ? $o['fiber_g'] : 0; $sub = $o['subtract_polyols'] === 'yes';
+      if ($us && $fib + ($sub ? $o['polyols_g'] : 0) > $o['carbs_g'] + 0.5) $bad('On a US label, fiber and sugar alcohols are part of total carbohydrate, so they cannot exceed it.');
+      return ['net_carbs_g' => max(0, $o['carbs_g'] - $fib - ($sub ? $o['polyols_g'] : 0))];
+    },
+  ],
+  'water-intake' => [
+    'name' => 'Water Intake Calculator', 'url' => '/water-intake-calculator/',
+    'summary' => 'National Academies total water Adequate Intake for adults 19+ (drinks and food), with the typical 80/20 split',
+    'inputs' => ['group' => [0, 0, 'women or men', 'choices' => ['women', 'men']]],
+    'run' => function (array $o): array {
+      $t = ['women' => 2.7, 'men' => 3.7][$o['group']];
+      return ['total_liters' => $t, 'from_drinks_liters' => $t * 0.8, 'from_food_liters' => $t * 0.2, 'from_drinks_oz' => $t * 0.8 * 33.814,
+        'exercise_and_heat' => 'Needs rise with sweating; no fixed amount is added.'];
+    },
+  ],
+  'weighted-vest' => [
+    'name' => 'Weighted Vest Calculator', 'url' => '/weighted-vest-calculator/',
+    'summary' => 'vest weight as a share of body weight and walking calories with and without it (Pandolf equation)',
+    'inputs' => ['weight_kg' => [20, 400, 'body weight kg'], 'vest_pct' => [1, 20, 'vest % of body weight', 'default' => 10], 'speed_kmh' => [1.6, 7.24, 'speed km/h', 'default' => 4.8],
+      'grade_pct' => [0, 15, 'incline %', 'default' => 0], 'minutes' => [1, 1440, 'minutes']],
+    'run' => function (array $o) use ($pandolf): array {
+      $W = $o['weight_kg']; $L = $W * $o['vest_pct'] / 100; $V = $o['speed_kmh'] / 3.6;
+      $k = $pandolf($W, $L, $V, $o['grade_pct'], 1) * 3600 / 4184 * $o['minutes'] / 60; $k0 = $pandolf($W, 0, $V, $o['grade_pct'], 1) * 3600 / 4184 * $o['minutes'] / 60;
+      return ['vest_kg' => $L, 'kcal_with_vest' => $k, 'kcal_without' => $k0, 'extra_kcal' => $k - $k0];
+    },
+  ],
+  'rucking-calories' => [
+    'name' => 'Rucking Calorie Calculator', 'url' => '/rucking-calorie-calculator/',
+    'summary' => 'calories for walking with a pack (Pandolf equation), with and without the load; surface pavement (1.0) or grass (1.08)',
+    'inputs' => ['weight_kg' => [20, 400, 'body weight kg'], 'load_kg' => [0, 240, 'pack kg'], 'speed_kmh' => [1.6, 7.24, 'speed km/h'], 'grade_pct' => [0, 20, 'uphill %', 'default' => 0],
+      'surface' => [0, 0, 'pavement or grass', 'choices' => ['pavement', 'grass'], 'default' => 'pavement'], 'minutes' => [1, 1440, 'minutes']],
+    'run' => function (array $o) use ($pandolf, $bad): array {
+      $W = $o['weight_kg']; $L = $o['load_kg']; if ($L > $W * 0.6) $bad('That pack is over 60% of body weight. Check the numbers.');
+      $V = $o['speed_kmh'] / 3.6; $eta = $o['surface'] === 'grass' ? 1.08 : 1;
+      $h = $pandolf($W, $L, $V, $o['grade_pct'], $eta) * 3600 / 4184; $h0 = $pandolf($W, 0, $V, $o['grade_pct'], $eta) * 3600 / 4184;
+      return ['kcal' => $h * $o['minutes'] / 60, 'kcal_without_pack' => $h0 * $o['minutes'] / 60, 'kcal_per_hour' => $h, 'pack_pct_of_body_weight' => $L / $W * 100];
+    },
+  ],
+  'sleep-debt' => [
+    'name' => 'Sleep Debt Calculator', 'url' => '/sleep-debt-calculator/',
+    'summary' => 'weekly sleep debt: hours short of a nightly target, summed over seven nights',
+    'inputs' => ['target_hours' => [4, 12, 'nightly target hours', 'default' => 8], 'mon' => [0, 16, 'hours Mon'], 'tue' => [0, 16, 'hours Tue'], 'wed' => [0, 16, 'hours Wed'],
+      'thu' => [0, 16, 'hours Thu'], 'fri' => [0, 16, 'hours Fri'], 'sat' => [0, 16, 'hours Sat'], 'sun' => [0, 16, 'hours Sun']],
+    'run' => function (array $o): array {
+      $n = array_map(fn($d) => $o[$d], ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']); $t = $o['target_hours'];
+      return ['sleep_debt_hours' => array_sum(array_map(fn($h) => max(0, $t - $h), $n)), 'net_hours_short' => 7 * $t - array_sum($n),
+        'average_hours' => array_sum($n) / 7, 'nights_under_target' => count(array_filter($n, fn($h) => $h < $t))];
     },
   ],
 ];

@@ -72,6 +72,41 @@ const cases = {
   ftp: [[{ watts_20min: 250, level: 'classic', weight_kg: 75 }, { watts_20min: 300, level: 'recreational', weight_kg: 0 }], (o, r) => near(r.ftp_watts, C.ftpFrom20(o.watts_20min, o.level), 'ftp')],
   'safe-listening': [[{ db: 85, mode: 'adult', hours_per_week: 10 }, { db: 75, mode: 'child', hours_per_week: 0 }], (o, r) => near(r.safe_hours_per_week, C.safeListenHours(o.db, o.mode), 'safe')],
   'swimming-laps': [[{ distance_m: 1609.344, pool: '25yd' }, { distance_m: 1500, pool: '50m' }], (o, r) => near(r.lengths, C.poolLengths(o.distance_m, { '25yd': 25 * C.YD, '25m': 25, '50m': 50 }[o.pool]), 'L')],
+  'marathon-pace': [[{ finish_seconds: 14400 }], (o, r) => {
+    near(r.seconds_per_mile, C.paceSec(o.finish_seconds, C.RACE.marathon, C.MI), 'mi'); near(r.split_seconds.halfway, C.split(o.finish_seconds, C.RACE.marathon, C.RACE.half), 'half');
+  }],
+  'half-marathon-pace': [[{ finish_seconds: 7200 }], (o, r) => {
+    near(r.seconds_per_km, C.paceSec(o.finish_seconds, C.RACE.half, 1000), 'km'); near(r.split_seconds['10k'], C.split(o.finish_seconds, C.RACE.half, 10000), '10k');
+  }],
+  'running-pace': [[{ distance_km: 10, time_seconds: 3000 }], (o, r) => { near(r.seconds_per_km, 300, 'km'); near(r.seconds_per_mile, 300 * 1.609344, 'mi'); }],
+  'one-rep-max': [[{ lift: 100, reps: 5 }, { lift: 225, reps: 1, formula: 'epley' }], (o, r) => {
+    const e = o.reps === 1 ? o.lift : o.lift * (1 + o.reps / 30), b = o.reps === 1 ? o.lift : o.lift * 36 / (37 - o.reps);
+    near(r.one_rep_max, { epley: e, brzycki: b, average: (e + b) / 2 }[o.formula || 'average'], '1rm');
+  }],
+  'heart-rate-zones': [[{ age: 40 }, { age: 30, formula: 'classic', resting_bpm: 60 }], (o, r) => {
+    const max = o.formula === 'classic' ? 220 - o.age : 208 - 0.7 * o.age, rest = o.resting_bpm || 0, bpm = p => Math.round(rest ? rest + (max - rest) * p : max * p);
+    near(r.max_hr_bpm, max, 'max'); same(r.zones_bpm.zone_2[0], bpm(0.6), 'z2'); same(r.zones_bpm.zone_5[1], bpm(1), 'z5');
+  }],
+  'power-zones': [[{ ftp_watts: 250 }], (o, r) => C.COGGAN_ZONES.forEach(([z, , lo, hi], i) => {
+    same(r.zones[i].low_watts, lo === null ? null : Math.round(o.ftp_watts * lo / 100), `z${z}lo`); same(r.zones[i].high_watts, hi === null ? null : Math.round(o.ftp_watts * hi / 100), `z${z}hi`);
+  })],
+  'steps-to-miles': [[{ steps: 10000, height_cm: 170 }, { steps: 8000, step_length_cm: 76.2 }], (o, r) => {
+    const inch = o.step_length_cm ? o.step_length_cm / 2.54 : o.height_cm / 2.54 * 0.414; near(r.miles, o.steps * inch / 63360, 'mi');
+  }],
+  'net-carb': [[{ carbs_g: 30, fiber_g: 10, polyols_g: 8 }, { label: 'eu', carbs_g: 20, polyols_g: 5, subtract_polyols: 'no' }], (o, r) => {
+    const us = (o.label || 'us') === 'us';
+    near(r.net_carbs_g, C.netCarbs({ total: o.carbs_g, fiber: us ? o.fiber_g || 0 : 0, polyols: o.polyols_g || 0, label: us ? 'us' : 'eu', subtractPolyols: o.subtract_polyols !== 'no' }).net, 'net');
+  }],
+  'water-intake': [[{ group: 'women' }, { group: 'men' }], (o, r) => near(r.total_liters, { women: 2.7, men: 3.7 }[o.group], 'L')],
+  'weighted-vest': [[{ weight_kg: 80, vest_pct: 10, speed_kmh: 5, grade_pct: 3, minutes: 45 }], (o, r) => {
+    const W = o.weight_kg, L = W * o.vest_pct / 100, V = o.speed_kmh / 3.6, k = l => C.wattsToKcalPerHour(C.pandolf({ W, L: l, V, G: o.grade_pct })) * o.minutes / 60;
+    near(r.kcal_with_vest, k(L), 'vest'); near(r.kcal_without, k(0), 'none');
+  }],
+  'rucking-calories': [[{ weight_kg: 180 * C.LB, load_kg: 30 * C.LB, speed_kmh: 3 * 1.609344, minutes: 60 }, { weight_kg: 70, load_kg: 15, speed_kmh: 5, grade_pct: 5, surface: 'grass', minutes: 30 }], (o, r) => {
+    const W = o.weight_kg, V = o.speed_kmh / 3.6, eta = o.surface === 'grass' ? 1.08 : 1, k = l => C.wattsToKcalPerHour(C.pandolf({ W, L: l, V, G: o.grade_pct || 0, eta })) * o.minutes / 60;
+    near(r.kcal, k(o.load_kg), 'kcal'); near(r.kcal_without_pack, k(0), 'none');
+  }],
+  'sleep-debt': [[{ target_hours: 8, mon: 6, tue: 7, wed: 8, thu: 5, fri: 9, sat: 10, sun: 7 }], (o, r) => { near(r.sleep_debt_hours, 2 + 1 + 3 + 1, 'debt'); near(r.net_hours_short, 56 - 52, 'net'); same(r.nights_under_target, 4, 'n'); }],
 };
 for (const [id, [inputs, check]] of Object.entries(cases)) for (const o of inputs) {
   const r = php(id, o); if (r.error) throw new Error(`${id} failed: ${r.error}`); check(o, r);
@@ -86,6 +121,12 @@ rejects('heart-rate-recovery', { peak_bpm: 120, after_bpm: 130 });
 rejects('sleep-efficiency', { time_in_bed_min: 60, latency_min: 60 });
 rejects('swim-pace', { distance_m: 100, time_seconds: 10 });
 rejects('caffeine-intake', { coffee: 0, black_tea: 0, green_tea: 0, soda: 0, energy: 0, extra_mg: 0 });
+// The rucking page's worked example: 180 lb, 30 lb pack, 3 mph, flat = about 331 kcal an hour, about 36 more than no pack.
+{ const r = php('rucking-calories', { weight_kg: 180 * C.LB, load_kg: 30 * C.LB, speed_kmh: 3 * 1.609344, grade_pct: 0, surface: 'pavement', minutes: 60 }); same(Math.round(r.kcal), 331, 'ruck331'); same(Math.round(r.kcal - r.kcal_without_pack), 36, 'ruck36'); }
+rejects('rucking-calories', { weight_kg: 60, load_kg: 40, speed_kmh: 5, minutes: 30 });
+rejects('net-carb', { carbs_g: 10, fiber_g: 12 });
+rejects('heart-rate-zones', { age: 40, resting_bpm: 20 });
+rejects('steps-to-miles', { steps: 5000 });
 // Every calculator id in calculators.php is a real calculator on the site.
 const ids = JSON.parse(execFileSync('php', ['-r', `echo json_encode(array_keys(require 'mcp/calculators.php'));`], { encoding: 'utf8' }));
 const { readdirSync } = await import('node:fs');
