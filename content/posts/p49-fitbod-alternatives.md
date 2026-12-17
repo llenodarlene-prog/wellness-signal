@@ -75,7 +75,7 @@ Pro adds the parts that overlap most with Fitbod: a plan and workout generator, 
 
 **Choose Alpha Progression if** you care about planned increases in load and volume more than daily variety.
 
-![Alpha Progression push-day program listing exercises with sets and reps](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on the Apple App Store, captured December 2026.")
+![Alpha Progression push-day program listing exercises with sets and reps](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on Google Play, captured December 2026.")
 
 ## Three-Year Cost: Fitbod vs Hevy
 
