@@ -1066,9 +1066,12 @@ const absMd = (text, pageUrl) => text
   .replace(/\{\{calc:([a-z0-9-]+)\}\}/g, (_, id) => `*Interactive calculator: ${calculators[id]?.title || id}. Use it at ${canonical}${pageUrl}*`)
   .replace(/\{\{[^}]+\}\}/g, '')
   .replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (m, text, href) => (scheduledUrls.has(href.split('#')[0]) ? text : `[${text}](${canonical}${href})`))
-  .replace(/!\[([^\]]*)\]\(([a-z0-9-]+)(?: "([^"]*)")?\)/g, (m, alt, name, cap) => `![${alt}](${canonical}/assets/images/${name}.webp)${cap ? `\n*${cap}*` : ''}`);
+  .replace(/!video\[([^\]]*)\]\(([a-z0-9-]+)(?: "([^"]*)")?\)/g, (m, alt, name, cap) => `[Video: ${alt}](${canonical}/assets/video/${name}.mp4)${cap ? `\n*${cap}*` : ''}`)
+  .replace(/!\[([^\]]*)\]\(([a-z0-9-]+)(?: "([^"]*)")?\)/g, (m, alt, name, cap) => `![${alt}](${canonical}/assets/images/${name}.webp)${cap ? `\n*${cap}*` : ''}`)
+  .replace(/\]\((https?:\/\/[^)\s]+)\)\{sponsored\}/g, ']($1) (sponsored link)');
 const stripH1 = body => body.replace(/^#\s+[^\n]*\n+/m, '');
-if (production) {
+// Written in every environment so the MCP server's get_article works on staging too (.md is noindex).
+{
   for (const post of posts) {
     const a = authors[authorSlug(post)];
     await writeFile(`dist${post.url}index.md`, [`# ${post.title}`, '', `> ${plain(post.description)}`, '',
@@ -1096,6 +1099,32 @@ await writeFile('dist/llms.txt', production
     ]),
   ].join('\n')
   : `# ${site.name}\n\n> Staging preview. Not for indexing.\n`);
+
+// MCP server (read-only): the shared PHP kit (mcp/server.php, same as Fin Loom's), this
+// site's search data (live posts and calculators only), and its Server Card and AI catalog.
+{
+  const mcpConfig = JSON.parse(await readFile('data/mcp.json', 'utf8'));
+  const terms = body => [...new Set(String(body).toLowerCase().replace(/\]\([^)]*\)/g, ' ').split(/[^a-z0-9]+/).filter(w => w.length > 2))].join(' ');
+  const catName = slug => categories.find(c => c.slug === slug)?.name || 'General';
+  const articles = [
+    ...posts.map(post => ({ title: post.title, url: `${canonical}${post.url}`, path: post.url, section: catName(post.category), type: 'article',
+      author: authors[authorSlug(post)].name, published: post.shownDate, modified: post.updated,
+      description: plain(post.description), keywords: [post.primary_keyword, post.keywords].filter(Boolean).join('; '), terms: terms(post.body) })),
+    ...tools.map(tool => ({ title: tool.title, url: `${canonical}${tool.url}`, path: tool.url, section: 'Calculators', type: 'calculator',
+      modified: tool.updated, description: plain(tool.description), keywords: '', terms: terms(tool.body) })),
+  ];
+  const calcList = tools.map(tool => ({ id: tool.calc, name: tool.title, url: `${canonical}${tool.url}`, category: catName(tool.category), description: plain(tool.description) }));
+  await mkdir('dist/mcp', { recursive: true });
+  await mkdir('dist/.well-known/mcp', { recursive: true });
+  await cp('mcp/server.php', 'dist/mcp/index.php');
+  await writeFile('dist/mcp/data.json', JSON.stringify({ site: { name: site.name, url: canonical, disclaimer: 'General information, not medical advice.' }, server: mcpConfig, articles, calculators: calcList }) + '\n');
+  const card = JSON.stringify({ $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json', name: mcpConfig.name, title: mcpConfig.title, version: mcpConfig.version,
+    description: mcpConfig.description, websiteUrl: `${canonical}/`,
+    remotes: [{ type: 'streamable-http', url: `${canonical}/mcp/`, supportedProtocolVersions: ['2025-11-25', '2025-06-18', '2025-03-26'] }] }, null, 2) + '\n';
+  await writeFile('dist/mcp/server-card.json', card);
+  await writeFile('dist/.well-known/mcp/server-card.json', card);
+  await writeFile('dist/.well-known/ai-catalog.json', JSON.stringify({ entries: [{ type: 'application/mcp-server-card+json', url: `${canonical}/mcp/server-card` }] }, null, 2) + '\n');
+}
 
 // The homepage's Markdown version is the llms.txt site guide.
 if (production) await cp('dist/llms.txt', 'dist/index.md');
