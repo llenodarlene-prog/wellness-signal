@@ -138,7 +138,7 @@ That simplicity helps beginners who don't want to design their own progression. 
 
 ## 8. Liftin': Best for Apple Watch and Custom Progression Rules
 
-![Liftin programs list including Push Pull Legs, 5x5, 5/3/1, nSuns, GZCLP and PHUL](shot-liftin-app-store "Screenshot: Liftin' listing on the Apple App Store, captured December 2026.")
+![Liftin quick start screen listing saved workouts](shot-liftin-app-store "Screenshot: Liftin listing on Google Play, captured December 2026.")
 
 Liftin' is built around Apple devices. It supports custom programs, built-in templates, Apple Watch logging, Apple Health, Strava and CSV export. Progression rules include linear progression, double progression, deloads and 5/3/1-style training max cycles.
 

@@ -41,7 +41,7 @@ Here's how the eight apps compare on reformer content, free access and published
 
 ## 1. Pilates Anytime: Best for a Deep Specialist Library
 
-![Pilates Anytime home screen with Picks of the Day](shot-pilates-anytime-app-store "Screenshot: Pilates Anytime listing on the Apple App Store, captured December 2026.")
+![Pilates Anytime home screen with personalized class picks](shot-pilates-anytime-app-store "Screenshot: Pilates Anytime listing on Google Play, captured December 2026.")
 
 Pilates Anytime is one of the most Pilates-focused services here. Its library spans mat, reformer and other apparatus work. There are classes for students plus teaching material that instructors may find useful.
 
@@ -69,7 +69,7 @@ It's strongest for people who want the classical method specifically, without pa
 
 ## 3. Glo: Best for Pilates Mixed With Yoga and Meditation
 
-![Glo search results for morning yoga classes with level and length](shot-glo-app-store "Screenshot: Glo listing on the Apple App Store, captured December 2026.")
+![Glo yoga classes showing level, intensity and duration](shot-glo-app-store "Screenshot: Glo listing on Google Play, captured December 2026.")
 
 Glo puts Pilates next to a large yoga, meditation and fitness library. You'll find it alongside barre, conditioning, breathwork and several yoga styles.
 
@@ -83,7 +83,7 @@ Glo is easier to justify when Pilates is one part of a wider movement routine. I
 
 ## 4. Lindywell: Best for Short Mat Sessions and Habit Building
 
-![Lindywell weekly workout calendar list](shot-lindywell-app-store "Screenshot: Lindywell listing on the Apple App Store, captured December 2026.")
+![Lindywell weekday workout calendar with Pilates sessions](shot-lindywell-app-store "Screenshot: Lindywell listing on Google Play, captured December 2026.")
 
 Lindywell is built around mat Pilates and balanced-living content. Many workouts take about 15 minutes. It combines movement with recipes, breathing exercises and other wellness material.
 
@@ -97,7 +97,7 @@ It's a practical choice if consistency and short home workouts matter more to yo
 
 ## 5. The Pilates Class: Best for Contemporary Pilates and Fusion
 
-![The Pilates Class home screen featuring this week's new class](shot-the-pilates-class-app-store "Screenshot: The Pilates Class listing on the Apple App Store, captured December 2026.")
+![The Pilates Class app showing this week's new classes](shot-the-pilates-class-app-store "Screenshot: The Pilates Class listing on Google Play, captured December 2026.")
 
 The Pilates Class blends traditional Pilates ideas with dance, yoga, barre, strength, HIIT and other formats. Its library includes reformer Pilates, pre- and postnatal classes, stretching and breathwork.
 
