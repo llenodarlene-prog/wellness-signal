@@ -80,7 +80,7 @@ Free accounts save unlimited workouts but only three custom routines. PRO lifts 
 
 ## 3. Boostcamp: Best for Following Established Programs
 
-![Boostcamp Apple Watch app logging a bench press set with weight and reps](shot-boostcamp-app-store "Screenshot: Boostcamp Apple Watch app, from the Boostcamp listing on the Apple App Store, captured December 2026.")
+![Boostcamp program library listing coach-made programs such as GZCLP](shot-boostcamp-app-store "Image: Boostcamp program library, from Boostcamp, captured December 2026.")
 
 Boostcamp pairs a lifting log with a very large library of strength and muscle-building programs. It supports RPE and RIR, estimated 1RM, rest timers, plate math, exercise swaps and program-specific progression.
 
@@ -92,7 +92,7 @@ The library is what sets it apart from blank-template loggers. You can follow kn
 
 ## 4. JEFIT: Best for a Large Exercise Database
 
-![JEFIT on Apple Watch logging a barbell deadlift set of 15 lbs for 8 reps](shot-jefit-app-store "Screenshot: JEFIT Apple Watch app, from the JEFIT listing on the Apple App Store, captured December 2026.")
+![JEFIT My Plans screen showing a day 1 upper body strength workout](shot-jefit-app-store "Image: JEFIT workout plan screen, from JEFIT, captured December 2026.")
 
 JEFIT combines a large exercise library with custom routines, set logging, notes, photos, supersets and detailed progress charts. It also offers adaptive planning and progressive overload suggestions.
 
