@@ -53,7 +53,7 @@ Search results often mix free trackers, paid coaching services and device compan
 
 ## 1. Nike Run Club: Guided Runs Without a Subscription
 
-![Nike Run Club activity screen with a weekly mileage bar chart](shot-nike-run-club-app-store "Screenshot: Nike Run Club listing on the Apple App Store, captured December 2026.")
+![Nike Run Club watch app timing a run](shot-nike-run-club-app-store "Screenshot: Nike Run Club Wear OS watch app, from the Nike Run Club listing on Google Play, captured December 2026.")
 
 Nike Run Club stands out because its core experience isn't built around a paid tier. It combines GPS tracking with Guided Runs, coaching prompts and plans for goals from getting started to 5K, 10K, half marathon and marathon.
 
@@ -103,7 +103,7 @@ The free tier is less compelling if you mainly want a detailed race plan, becaus
 
 ## 4. adidas Running: For Runners Who Track Other Sports Too
 
-![adidas Running app showing a 01:25:12 run with a route map](shot-adidas-running-app-store "Screenshot: adidas Running listing on the Apple App Store, retrieved November 2026.")
+![adidas Running watch app showing duration, distance and heart rate during a run](shot-adidas-running-app-store "Screenshot: adidas Running Wear OS watch app, from the adidas Running listing on Google Play, captured December 2026.")
 
 adidas Running tracks running, walking, cycling and many other sports. You get GPS, live stats, activity summaries and community challenges. The current listing presents it as a broad fitness tracker rather than a running-only tool.
 
@@ -119,7 +119,7 @@ If you want an explicit free marathon plan, Nike Run Club is easier to judge, be
 
 ## 5. Map My Run: Route and Workout Tracking
 
-![Map My Run app showing a 3.02 mile route on a map with a pause button](shot-map-my-run-app-store "Screenshot: Map My Run listing on the Apple App Store, retrieved November 2026.")
+![Map My Run tracking a run on a map with distance and duration](shot-map-my-run-app-store "Screenshot: Map My Run listing on Google Play, captured December 2026.")
 
 Map My Run records distance, pace, elevation, calories and routes. It also logs a wide range of other workouts. You get audio feedback during runs, and it connects with supported wearables and heart rate devices.
 

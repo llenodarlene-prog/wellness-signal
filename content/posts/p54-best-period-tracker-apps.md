@@ -46,7 +46,7 @@ Clue is one of the best-known cycle trackers. Its App Store listing says the com
 
 **Choose Clue if** you want detailed tracking with symptom logging and strong legal privacy protections.
 
-![Clue App Store listing showing period prediction and symptom tracking screens](shot-clue-app-store "Screenshot: Clue listing on the Apple App Store, retrieved November 2026.")
+![Clue cycle insights showing cycle length and period length history](shot-clue-app-store "Screenshot: Clue listing on Google Play, captured December 2026.")
 
 ## 3. Flo: Insights With an Anonymous Mode
 
@@ -56,7 +56,7 @@ The core app is free, with a paid Flo Premium plan for more features.
 
 **Choose Flo if** you want reminders and insights, and you'll turn on Anonymous Mode.
 
-![Flo App Store listing showing period prediction, fertile days and symptom logging](shot-flo-app-store "Screenshot: Flo listing on the Apple App Store, retrieved November 2026.")
+![Flo watch app showing days until next period](shot-flo-app-store "Screenshot: Flo Wear OS watch app, from the Flo listing on Google Play, captured December 2026.")
 
 ## 4. Drip: Your Data Never Leaves Your Phone
 

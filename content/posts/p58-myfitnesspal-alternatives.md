@@ -50,7 +50,7 @@ FatSecret says its free version "includes all the features you need." That inclu
 
 **Choose FatSecret if** you want a straightforward, free food log.
 
-![FatSecret App Store listing for its calorie counter](shot-fatsecret-app-store "Screenshot: FatSecret listing on the Apple App Store, retrieved November 2026.")
+![fatsecret achievements screen showing starter badges for logging food](shot-fatsecret-app-store "Screenshot: fatsecret listing on Google Play, captured December 2026.")
 
 ## 3. Cronometer: Best for Nutrient Detail
 
@@ -58,7 +58,7 @@ Cronometer goes beyond calories and macros. Its listing says it tracks more than
 
 **Choose Cronometer if** you care about micronutrients, such as iron, vitamin D or fiber.
 
-![Cronometer App Store listing showing macro and micronutrient tracking](shot-cronometer-app-store "Screenshot: Cronometer listing on the Apple App Store, retrieved November 2026.")
+![Cronometer daily report showing calories and macro breakdown](shot-cronometer-app-store "Screenshot: Cronometer app screen, cropped from the Cronometer listing on Google Play, captured December 2026.")
 
 ## 4. MacroFactor: Targets That Adjust to You
 
@@ -68,7 +68,7 @@ It's a paid app: $11.99 a month, $47.99 for six months or $71.99 a year.
 
 **Choose MacroFactor if** you log consistently and want targets that adapt as your weight changes.
 
-![MacroFactor App Store listing for its macro tracker](shot-macrofactor-app-store "Screenshot: MacroFactor listing on the Apple App Store, retrieved November 2026.")
+![MacroFactor program update showing adjusted weekly macro targets](shot-macrofactor-app-store "Screenshot: MacroFactor listing on Google Play, captured December 2026.")
 
 ## Database Quality Matters More Than Size
 
