@@ -1,7 +1,7 @@
 # Wellness Signal: server settings (Apache / LiteSpeed on Hostinger)
 
-# Serve the static homepage, never a leftover index.php.
-DirectoryIndex index.html
+# Serve index.html first; index.php only exists in /mcp/ (the read-only MCP server).
+DirectoryIndex index.html index.php
 
 # Don't serve pages from LiteSpeed's server-side page cache.
 <IfModule LiteSpeed>
@@ -50,6 +50,19 @@ DirectoryIndex index.html
   RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}index.md -f
   RewriteRule ^(.*/)?$ /$1index.md [L]
 </IfModule>
+
+# Read-only MCP server and its discovery files (Server Card, AI catalog).
+<IfModule mod_rewrite.c>
+  RewriteRule ^mcp$ mcp/index.php [L]
+  RewriteRule ^mcp/server-card$ mcp/server-card.json [L]
+  RewriteRule ^mcp/calculators\.php$ - [F,L]
+</IfModule>
+<FilesMatch "^(server-card\.json|ai-catalog\.json)$">
+  <IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=3600"
+  </IfModule>
+</FilesMatch>
 
 # Posts moved into their topic silo keep their links and rankings.
 <IfModule mod_alias.c>
