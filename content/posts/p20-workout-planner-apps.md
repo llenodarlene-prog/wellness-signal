@@ -57,7 +57,7 @@ The useful comparison isn't free versus paid. It's who builds the plan, how prog
 
 ## 1. Hevy: Flexible Planning and a Strong Free Logger
 
-![Hevy Apple Watch app logging a bench press set with weight and reps](shot-hevy-app-store "Screenshot: Hevy Apple Watch app, from the Hevy listing on the Apple App Store, captured December 2026.")
+![Hevy workout analytics showing a heaviest-weight progress chart for barbell squat](shot-hevy-app-store "Screenshot: Hevy listing on Google Play, captured December 2026.")
 
 Hevy began as a straightforward lifting log. It has since added routine planning, social features and adaptive programming. The free version logs sets, reps, weight and RPE. It also handles supersets and special set types, tracks personal records, works offline and syncs across devices.
 
@@ -149,7 +149,7 @@ It costs more than several logging-first apps. And if a coach already writes you
 
 ## 6. Alpha Progression: Progression Tips for Muscle Building
 
-![Alpha Progression push-day program listing exercises with sets and reps](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on the Apple App Store, captured December 2026.")
+![Alpha Progression push-day program listing exercises with sets and reps](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on Google Play, captured December 2026.")
 
 Alpha Progression draws a clear line between free and paid. The free version gives you unlimited logging, custom plans, a large exercise library, body measurements and data export, with no ads. Pro adds a plan generator, workout generator, progression recommendations, more charts and periodization features.
 
@@ -167,7 +167,7 @@ If owning your data matters to you, the free export option is a plus.
 
 ## 7. Caliber: A Generous Free Planner With Optional Coaching
 
-![Caliber coach-designed Beginner's 4 Day Upper/Lower Strength workout](shot-caliber-app-store "Screenshot: Caliber listing on the Apple App Store, captured December 2026.")
+![Caliber home screen showing a 93% strength balance score and this week's workouts](shot-caliber-app-store "Image: Caliber app home screen, from Caliber, captured December 2026.")
 
 Caliber's free tier is unusually broad. You can create and track unlimited workouts, use more than 800 exercises and build personalized routines without paying. Apple Health integration and private workout groups are included.
 
@@ -181,7 +181,7 @@ The free version suits people who want to build their own training without hitti
 
 ## 8. StrongLifts: The Program Decided for You
 
-![StrongLifts on Apple Watch showing today's squat, bench press and barbell row workout](shot-stronglifts-app-store "Screenshot: StrongLifts Apple Watch app, from the StrongLifts listing on the Apple App Store, captured December 2026.")
+![StrongLifts workout summary after a completed 5x5 workout with squat and bench press sets](shot-stronglifts-app-store "Image: StrongLifts workout summary screen, from StrongLifts, captured December 2026.")
 
 StrongLifts is the least general-purpose app here, which is exactly why some beginners like it. It's built around the 5x5 barbell system and its variations. The exercises, sets and progression are mostly decided for you.
 
