@@ -31,7 +31,7 @@ This makes the WHOOP business model different from a company selling a smartwatc
 
 ## Subscription Tiers
 
-![WHOOP App Store listing showing sleep, recovery and strain screens](shot-whoop-app-store "Screenshot: WHOOP listing on the Apple App Store, captured November 2026.")
+![WHOOP sleep performance of 75% with hours, consistency and efficiency](shot-whoop-app-store "Screenshot: WHOOP app screen, cropped from the WHOOP listing on the Apple App Store, captured December 2026.")
 
 | Plan | Annual US list price | Hardware |
 |---|---:|---|

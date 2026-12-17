@@ -64,7 +64,7 @@ So this comparison looks at design and verified features. It doesn't claim an ap
 
 ## 1. Healthy Minds Program: Structured Skills Without a Subscription
 
-![Healthy Minds Program app home screen with a Foundations course and the tagline Strengthen the qualities of a healthy mind](shot-healthy-minds-program-app-store "Screenshot: Healthy Minds Program listing on the Apple App Store, retrieved November 2026.")
+![Healthy Minds Program Awareness skill screen in a guided path](shot-healthy-minds-program-app-store "Screenshot: Healthy Minds Program listing on the Apple App Store, captured December 2026.")
 
 Healthy Minds Program is the clearest pick here for a structured meditation course you don't pay for. Donations keep it running. It grew out of research at the Center for Healthy Minds at the University of Wisconsin-Madison. The nonprofit behind it is now called Humin, formerly Healthy Minds Innovations.
 
@@ -82,7 +82,7 @@ The App Store listing mentions research done with the app. Read those figures as
 
 ## 2. Headspace: Meditation, Sleep and Optional Human Support
 
-![Headspace course screen for Calming an Anxious Mind](shot-headspace-app-store "Screenshot: Headspace listing on the Apple App Store, captured December 2026.")
+![Headspace breathing exercise on Apple Watch](shot-headspace-app-store "Screenshot: Headspace Apple Watch app, from the Headspace listing on the Apple App Store, captured December 2026.")
 
 Headspace is now much more than a meditation timer. The app includes over 500 guided meditations, sleep content, breathing exercises, movement and progress tracking. It also has Ebb, an AI companion. Coaching and therapy are available too, but they're separate services with their own pricing and eligibility rules.
 
@@ -98,7 +98,7 @@ Keep one distinction in mind. A meditation subscription isn't therapy. Privacy r
 
 ## 3. Calm: Sleep Stories and Relaxation Audio
 
-![Calm Daily Practice screen listing Daily Calm, Daily Jay, Daily Move and Daily Trip](shot-calm-app-store "Screenshot: Calm listing on the Apple App Store, captured December 2026.")
+![Calm meditation library on iPad](shot-calm-app-store "Screenshot: Calm iPad app, from the Calm listing on the Apple App Store, captured December 2026.")
 
 Calm has one of the best-known sleep and relaxation libraries around. You'll find guided meditation, breathing exercises, music, soundscapes, Sleep Stories and mindfulness programs. Winding down and sleeping sit at the center of it.
 
@@ -114,7 +114,7 @@ It's a weaker choice for tracking emotional triggers or keeping a detailed writt
 
 ## 4. Finch: Self-Care That Feels Less Like a Task List
 
-![Finch self-care progress screen with nutrition and movement bars](shot-finch-app-store "Screenshot: Finch listing on the Apple App Store, captured December 2026.")
+![Finch self-care progress screen with nutrition, movement and productivity](shot-finch-app-store "Screenshot: Finch app screen, cropped from the Finch listing on the Apple App Store, captured December 2026.")
 
 Finch takes a playful route. You look after a small virtual bird, and it grows as you complete self-care activities. Those include goals, quick check-ins, short reflections, breathing exercises and mood tracking.
 
@@ -130,7 +130,7 @@ The same design can put others off. If you like a quiet, minimal interface, the 
 
 ## 5. How We Feel: Learning to Name Emotions
 
-![How We Feel app screen with a colour grid of emotion words for daily check-ins](shot-how-we-feel-app-store "Screenshot: How We Feel listing on the Apple App Store, retrieved November 2026.")
+![How We Feel monthly calendar of logged emotions](shot-how-we-feel-app-store "Screenshot: How We Feel app screen, cropped from the How We Feel listing on the Apple App Store, captured December 2026.")
 
 How We Feel is deliberately narrow, and that's part of its appeal. You pick an emotion, log a check-in and watch for patterns over time. The project was created with the Yale Center for Emotional Intelligence and runs as a nonprofit.
 
@@ -148,7 +148,7 @@ It's also free. The trade-off is scope. This isn't a meditation catalog, a thera
 
 ## 6. Daylio: Mood Tracking With Very Little Typing
 
-![Daylio app calendar of daily mood faces under an App of the Day badge](shot-daylio-app-store "Screenshot: Daylio listing on the Apple App Store, retrieved November 2026.")
+![Daylio mood picker on Apple Watch asking How are you?](shot-daylio-app-store "Screenshot: Daylio Apple Watch app, from the Daylio listing on the Apple App Store, captured December 2026.")
 
 Daylio keeps things simple. You pick a mood, tap the activities that shaped your day and add a note if you want. Over time, the app turns those entries into charts and calendars that show patterns.
 
@@ -200,7 +200,7 @@ Remember that correlation isn't causation. Two things moving together is a reaso
 
 ## 9. stoic.: Private Reflection and Guided Journaling
 
-![stoic. gratitude journal writing screen](shot-stoic-app-store "Screenshot: stoic. listing on the Apple App Store, captured December 2026.")
+![stoic. journal screen with guided journaling categories on iPad](shot-stoic-app-store "Screenshot: stoic. iPad app, from the stoic. listing on the Apple App Store, captured December 2026.")
 
 stoic. combines morning planning, evening reflection, mood tracking, habit review and journaling prompts. It also has breathing, meditation, therapy-note templates and a distraction blocker. Journaling is still the heart of it.
 

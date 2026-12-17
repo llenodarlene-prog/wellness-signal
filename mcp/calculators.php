@@ -17,6 +17,13 @@ $race = function (float $fin, float $D): array {
   return ['seconds_per_mile' => $fin / ($D / 1609.344), 'seconds_per_km' => $fin / ($D / 1000), 'speed_mph' => $D / 1609.344 / ($fin / 3600), 'split_seconds' => $splits];
 };
 
+// ACSM walking/running VO2 (mL/kg/min) from mph and grade as a decimal; about 5 kcal per litre of oxygen.
+$acsm = function (string $mode, float $mph, float $g): float {
+  $s = $mph * 1609.344 / 60;
+  return $mode === 'run' ? 0.2 * $s + 0.9 * $s * $g + 3.5 : 0.1 * $s + 1.8 * $s * $g + 3.5;
+};
+$clock = fn(float $m): string => sprintf('%02d:%02d', intdiv(($t = ((int) round($m) % 1440 + 1440) % 1440), 60), $t % 60);
+
 return [
   'bmi' => [
     'name' => 'BMI Calculator', 'url' => '/bmi-calculator/',
@@ -371,6 +378,200 @@ return [
       $n = array_map(fn($d) => $o[$d], ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']); $t = $o['target_hours'];
       return ['sleep_debt_hours' => array_sum(array_map(fn($h) => max(0, $t - $h), $n)), 'net_hours_short' => 7 * $t - array_sum($n),
         'average_hours' => array_sum($n) / 7, 'nights_under_target' => count(array_filter($n, fn($h) => $h < $t))];
+    },
+  ],
+  'pilates-cost' => [
+    'name' => 'Pilates Class Cost Calculator', 'url' => '/pilates-class-cost-calculator/',
+    'summary' => 'monthly and annual Pilates cost for drop-in, a class package and a membership, with the cheapest option; prices in any currency',
+    'inputs' => ['classes_per_week' => [0.1, 21, 'classes a week'], 'drop_in' => [0, 1000, 'drop-in price'], 'package_price' => [0, 20000, 'package price (optional)', 'default' => 0],
+      'package_classes' => [0, 500, 'classes in package', 'default' => 0], 'membership_price' => [0, 5000, 'monthly membership (optional)', 'default' => 0],
+      'membership_included' => [0, 100, 'classes included a month (0 = unlimited)', 'default' => 0], 'extras' => [0, 5000, 'monthly extras', 'default' => 0]],
+    'run' => function (array $o) use ($bad): array {
+      if ($o['package_price'] > 0 && !($o['package_classes'] > 0)) $bad('package_classes is required with package_price.');
+      $mc = $o['classes_per_week'] * 52 / 12; $opt = ['drop_in' => $mc * $o['drop_in'] + $o['extras']];
+      if ($o['package_price'] > 0) $opt['package'] = $mc * ($o['package_price'] / $o['package_classes']) + $o['extras'];
+      if ($o['membership_price'] > 0) $opt['membership'] = $o['membership_price'] + ($o['membership_included'] ? max(0, $mc - $o['membership_included']) : 0) * $o['drop_in'] + $o['extras'];
+      $out = []; foreach ($opt as $k => $m) $out[$k] = ['monthly' => $m, 'annual' => $m * 12, 'per_class' => $m / $mc];
+      $best = array_keys($opt, min($opt))[0];
+      return ['classes_per_month' => $mc, 'options' => $out, 'lowest' => $best] + ($o['membership_price'] > 0 && $o['drop_in'] > 0 ? ['membership_break_even_classes' => $o['membership_price'] / $o['drop_in']] : []);
+    },
+  ],
+  'classpass-cost' => [
+    'name' => 'ClassPass Cost and Credit Calculator', 'url' => '/classpass-cost-calculator/',
+    'summary' => 'ClassPass cost per credit and per class, classes a month, and comparison with a direct drop-in price',
+    'inputs' => ['membership' => [0, 2000, 'monthly plan price'], 'credits' => [1, 1000, 'credits a month'], 'credits_per_class' => [1, 100, 'credits per class'],
+      'extra_credits' => [0, 1000, 'extra credits bought', 'default' => 0], 'extra_cost' => [0, 2000, 'cost of extra credits', 'default' => 0], 'direct_price' => [0, 1000, 'direct drop-in price (optional)', 'default' => 0]],
+    'run' => function (array $o): array {
+      $pc = $o['membership'] / $o['credits']; $cls = $o['credits_per_class'] * $pc; $tot = $o['credits'] + $o['extra_credits']; $n = floor($tot / $o['credits_per_class']);
+      $r = ['cost_per_class' => $cls, 'cost_per_credit' => $pc, 'classes_per_month' => $n, 'credits_left' => $tot - $n * $o['credits_per_class'], 'monthly_spend' => $o['membership'] + $o['extra_cost']];
+      if ($o['direct_price'] > 0) $r += ['saving_per_class_vs_direct' => $o['direct_price'] - $cls, 'break_even_credits_per_class' => $o['direct_price'] / $pc];
+      return $r;
+    },
+  ],
+  'walking-calories' => [
+    'name' => 'Walking Calories Burned Calculator', 'url' => '/walking-calories-burned-calculator/',
+    'summary' => 'walking calories from the ACSM walking equation at 2 to 3.5 mph and an incline',
+    'inputs' => ['weight_kg' => [20, 400, 'weight kg'], 'minutes' => [1, 1440, 'minutes'], 'pace_mph' => [0, 0, 'pace mph', 'choices' => ['2', '2.5', '3', '3.5'], 'default' => '3'], 'grade_pct' => [0, 25, 'incline %', 'default' => 0]],
+    'run' => function (array $o) use ($acsm): array {
+      $mph = (float) $o['pace_mph']; $vo2 = $acsm('walk', $mph, $o['grade_pct'] / 100); $km = $vo2 * $o['weight_kg'] / 1000 * 5;
+      return ['kcal' => $km * $o['minutes'], 'kcal_per_hour' => $km * 60, 'distance_km' => $mph * 1.609344 * $o['minutes'] / 60, 'mets' => $vo2 / 3.5];
+    },
+  ],
+  'hiking-calories' => [
+    'name' => 'Hiking Calories Burned Calculator', 'url' => '/hiking-calories-burned-calculator/',
+    'summary' => 'hiking calories from the Pandolf-Santee load-carriage model, averaging the climb up and the descent, with pack weight',
+    'inputs' => ['weight_kg' => [20, 400, 'body weight kg'], 'pack_kg' => [0, 280, 'pack kg', 'default' => 0], 'distance_km' => [0.1, 200, 'distance km'], 'gain_m' => [0, 10000, 'elevation gain m', 'default' => 0],
+      'pace_mph' => [0, 0, 'moving pace mph', 'choices' => ['1.5', '2', '2.5', '3'], 'default' => '2']],
+    'run' => function (array $o) use ($bad): array {
+      $kg = $o['weight_kg']; if ($o['pack_kg'] > $kg * 0.7) $bad('Enter a pack under 70% of body weight.');
+      $mph = (float) $o['pace_mph']; $s = $mph * 0.44704; $m = $o['distance_km'] * 1000; $g = $o['gain_m'] ? $o['gain_m'] / ($m / 2) : 0;
+      if ($g > 0.4) $bad('That gain is steeper than a 40% average grade for this distance.');
+      $REST = 3.5 * 20.1 / 60; $lm = 1 + 1.96 * ($o['pack_kg'] / $kg) ** 1.36;
+      $gc = fn($x) => 34 * $s * $x * (1 - 1.05 ** (1 - 1.1 ** (100 * $x + 32)));
+      $cost = fn($x) => max($REST, $REST + (0.19 + 1.78 * $s ** 0.58 + 0.27 * $s ** 4 + $gc($x)) * $lm);
+      $secs = $o['distance_km'] / 1.609344 / $mph * 3600; $avg = ($cost($g) + $cost(-$g)) / 2; $tot = $avg * $kg * $secs / 4184;
+      return ['kcal' => $tot, 'moving_minutes' => $secs / 60, 'average_grade_pct' => $g * 100, 'kcal_per_hour' => $tot / ($secs / 3600), 'mets' => $avg / $REST,
+        'flat_no_pack_kcal' => ($REST + 0.19 + 1.78 * $s ** 0.58 + 0.27 * $s ** 4) * $kg * $secs / 4184];
+    },
+  ],
+  'treadmill-calories' => [
+    'name' => 'Treadmill Calorie Calculator', 'url' => '/treadmill-calorie-calculator/',
+    'summary' => 'treadmill calories (gross and net) from the ACSM walking or running equation',
+    'inputs' => ['weight_kg' => [20, 400, 'weight kg'], 'speed_kmh' => [0.8, 24.14, 'speed km/h'], 'grade_pct' => [0, 15, 'incline %', 'default' => 0], 'minutes' => [1, 1440, 'minutes'],
+      'mode' => [0, 0, 'walk or run', 'choices' => ['walk', 'run'], 'default' => 'walk']],
+    'run' => function (array $o) use ($acsm): array {
+      $vo2 = $acsm($o['mode'], $o['speed_kmh'] / 1.609344, $o['grade_pct'] / 100); $k = fn($v) => $v * $o['weight_kg'] / 1000 * 5 * $o['minutes'];
+      return ['gross_kcal' => $k($vo2), 'net_kcal' => $k($vo2 - 3.5), 'kcal_per_hour' => $k($vo2) / $o['minutes'] * 60, 'mets' => $vo2 / 3.5];
+    },
+  ],
+  'steps-to-calories' => [
+    'name' => 'Steps to Calories Calculator', 'url' => '/steps-to-calories-calculator/',
+    'summary' => 'calories from a step count: distance from step length (or 41.4% of height), then the ACSM walking equation at a chosen pace',
+    'inputs' => ['steps' => [1, 1000000, 'steps'], 'weight_kg' => [20, 400, 'weight kg'], 'height_cm' => [0, 250, 'height cm (if no step length)', 'default' => 0],
+      'step_length_cm' => [0, 200, 'measured step length cm (optional)', 'default' => 0], 'pace_mph' => [0, 0, 'pace mph', 'choices' => ['2', '2.5', '3', '3.5'], 'default' => '3']],
+    'run' => function (array $o) use ($acsm, $bad): array {
+      $in = $o['step_length_cm'] > 0 ? $o['step_length_cm'] / 2.54 : $o['height_cm'] / 2.54 * 0.414; if (!($in > 0)) $bad('Give height_cm or step_length_cm.');
+      $mi = $o['steps'] * $in / 63360; $mph = (float) $o['pace_mph']; $min = $mi / $mph * 60;
+      $kcal = $acsm('walk', $mph, 0) * $o['weight_kg'] / 1000 * 5 * $min;
+      return ['kcal' => $kcal, 'distance_km' => $mi * 1.609344, 'walking_minutes' => $min, 'kcal_per_1000_steps' => $kcal / $o['steps'] * 1000];
+    },
+  ],
+  'sunscreen' => [
+    'name' => 'Sunscreen Amount Calculator', 'url' => '/sunscreen-amount-calculator/',
+    'summary' => 'sunscreen per application at the 2 mg/cm2 test amount, from body surface area (Mosteller) and exposed skin; reapply every 2 hours',
+    'inputs' => ['weight_kg' => [2, 400, 'weight kg'], 'height_cm' => [40, 250, 'height cm'], 'hours_outside' => [0.1, 24, 'hours outdoors'],
+      'clothing' => [0, 0, 'clothing', 'choices' => ['head-and-arms', 'shorts-and-tee', 'swimsuit'], 'default' => 'shorts-and-tee']],
+    'run' => function (array $o) use ($bad): array {
+      $bsa = sqrt($o['height_cm'] * $o['weight_kg'] / 3600); if ($bsa < 0.3 || $bsa > 3.5) $bad('Check height and weight.');
+      $f = ['head-and-arms' => 0.27, 'shorts-and-tee' => 0.45, 'swimsuit' => 0.81][$o['clothing']]; $ml = $bsa * 10000 * $f * 2 / 1000;
+      $apps = 1 + (int) floor(max(0, $o['hours_outside'] - 0.01) / 2);
+      return ['ml_per_application' => $ml, 'teaspoons_per_application' => $ml / 5, 'body_surface_m2' => $bsa, 'skin_exposed_pct' => $f * 100, 'applications' => $apps, 'ml_total' => $ml * $apps];
+    },
+  ],
+  'jet-lag' => [
+    'name' => 'Jet Lag Calculator', 'url' => '/jet-lag-calculator/',
+    'summary' => 'days to adjust after a time-zone change (CDC: about 1 h/day eastward, 1.5 h/day westward), less any hours shifted before the flight; give the destination minus origin offset in hours (positive = flying east)',
+    'inputs' => ['time_difference_hours' => [-12, 12, 'destination minus origin hours (use the shorter way round)'], 'preshift_days' => [0, 3, 'days shifting sleep 1 h before flying', 'default' => 0, 'integer' => true]],
+    'run' => function (array $o): array {
+      $h = $o['time_difference_hours']; $a = abs($h); $rate = $h > 0 ? 1 : 1.5; $pre = min($o['preshift_days'], $a);
+      return ['direction' => $h > 0 ? 'east' : ($h < 0 ? 'west' : 'none'), 'body_clock_shift_hours' => $a, 'adjust_hours_per_day' => $rate, 'preshift_hours' => $pre,
+        'days_to_adjust' => $h == 0 ? 0 : (int) ceil(($a - $pre) / $rate - 1e-9), 'light_tip' => $h > 0 ? 'bright morning light at the destination' : ($h < 0 ? 'bright evening light at the destination' : 'none needed')];
+    },
+  ],
+  'desk-height' => [
+    'name' => 'Desk Height Calculator', 'url' => '/desk-height-calculator/',
+    'summary' => 'desk or keyboard-tray height from elbow height (OSHA), screen top at or below eye level, and whether it fits the OSHA adjustment range',
+    'inputs' => ['elbow_cm' => [20, 200, 'floor to elbow cm, in working posture'], 'keyboard_cm' => [0, 15, 'keyboard thickness cm', 'default' => 0], 'eye_cm' => [0, 250, 'floor to eye cm (optional)', 'default' => 0],
+      'mode' => [0, 0, 'sit or stand', 'choices' => ['sit', 'stand'], 'default' => 'sit']],
+    'run' => function (array $o): array {
+      [$lo, $hi] = $o['mode'] === 'stand' ? [36, 46.5] : [22, 30]; $in = $o['elbow_cm'] / 2.54;
+      $r = ['keyboard_home_row_cm' => $o['elbow_cm'], 'desk_surface_cm' => $o['elbow_cm'] - $o['keyboard_cm'], 'screen_distance_cm' => [50, 100], 'within_osha_range' => $in >= $lo && $in <= $hi,
+        'osha_range_cm' => [$lo * 2.54, $hi * 2.54]];
+      if ($o['eye_cm'] > 0) $r['screen_top_at_or_below_cm'] = $o['eye_cm'];
+      return $r;
+    },
+  ],
+  'menstrual-cycle' => [
+    'name' => 'Menstrual Cycle Calculator', 'url' => '/menstrual-cycle-calculator/',
+    'summary' => 'estimated next three period start dates from the last period start and cycle length, with an optional +/- window; dates are estimates, not contraception or fertility advice',
+    'inputs' => ['last_period_year' => [2000, 2100, 'year', 'integer' => true], 'last_period_month' => [1, 12, 'month', 'integer' => true], 'last_period_day' => [1, 31, 'day', 'integer' => true],
+      'cycle_days' => [15, 90, 'cycle length days', 'default' => 28, 'integer' => true], 'variation_days' => [0, 20, 'variation days', 'default' => 0, 'integer' => true]],
+    'run' => function (array $o) use ($bad): array {
+      if (!checkdate((int) $o['last_period_month'], (int) $o['last_period_day'], (int) $o['last_period_year'])) $bad('That date does not exist.');
+      $last = new DateTimeImmutable(sprintf('%04d-%02d-%02d', $o['last_period_year'], $o['last_period_month'], $o['last_period_day']), new DateTimeZone('UTC'));
+      $today = new DateTimeImmutable('today', new DateTimeZone('UTC')); $ago = (int) $last->diff($today)->format('%r%a');
+      if ($ago < 0) $bad('This date is in the future.'); if ($ago > 365) $bad('Choose a date within the last year.');
+      $c = (int) $o['cycle_days']; $v = (int) $o['variation_days']; $skip = max(0, intdiv($ago - 1, $c)); $d = fn($n) => $last->modify("+$n days")->format('Y-m-d'); $out = [];
+      for ($k = $skip + 1; $k <= $skip + 3; $k++) $out[] = ['date' => $d($c * $k), 'earliest' => $d($c * $k - $v), 'latest' => $d($c * $k + $v)];
+      return ['next_periods' => $out, 'cycle_outside_figo_24_38' => $c < 24 || $c > 38];
+    },
+  ],
+  'intermittent-fasting' => [
+    'name' => 'Intermittent Fasting Calculator', 'url' => '/intermittent-fasting-calculator/',
+    'summary' => 'when a fast ends and the daily eating window, from a start time (24-hour clock) and fasting hours (16 for 16:8)',
+    'inputs' => ['start_hour' => [0, 23, 'start hour 0-23', 'integer' => true], 'start_minute' => [0, 59, 'start minute', 'default' => 0, 'integer' => true], 'fast_hours' => [1, 72, 'fasting hours', 'default' => 16]],
+    'run' => function (array $o) use ($clock): array {
+      $st = $o['start_hour'] * 60 + $o['start_minute']; $e = $st + $o['fast_hours'] * 60;
+      $r = ['fast_ends' => $clock($e), 'days_later' => (int) floor($e / 1440)];
+      if ($o['fast_hours'] < 24) $r += ['eating_window' => $clock($e) . ' to ' . $clock($st), 'eating_window_hours' => 24 - $o['fast_hours']];
+      return $r;
+    },
+  ],
+  'sleep-cycle' => [
+    'name' => 'Sleep Cycle Calculator', 'url' => '/sleep-cycle-calculator/',
+    'summary' => 'bedtimes for a wake-up time, or wake times for a bedtime, in 90-minute cycles (6, 5, 4, 3) plus time to fall asleep; 24-hour clock',
+    'inputs' => ['mode' => [0, 0, 'wake (I wake at) or sleep (I go to bed at)', 'choices' => ['wake', 'sleep']], 'hour' => [0, 23, 'hour 0-23', 'integer' => true], 'minute' => [0, 59, 'minute', 'default' => 0, 'integer' => true],
+      'latency_min' => [0, 90, 'minutes to fall asleep', 'default' => 15]],
+    'run' => function (array $o) use ($clock): array {
+      $t = $o['hour'] * 60 + $o['minute']; $w = $o['mode'] === 'wake'; $out = [];
+      foreach ([6, 5, 4, 3] as $c) $out[] = ['cycles' => $c, 'hours_asleep' => $c * 1.5, ($w ? 'bedtime' : 'wake_time') => $clock($w ? $t - $o['latency_min'] - $c * 90 : $t + $o['latency_min'] + $c * 90)];
+      return ['options' => $out];
+    },
+  ],
+  'microneedling-cost' => [
+    'name' => 'Microneedling Cost Calculator', 'url' => '/microneedling-cost-calculator/',
+    'summary' => 'microneedling course cost: sessions x (price + add-on), aftercare and tax, plus yearly maintenance; any currency',
+    'inputs' => ['sessions' => [1, 50, 'sessions'], 'price' => [1, 10000, 'price per session'], 'addon' => [0, 10000, 'add-on per session', 'default' => 0], 'aftercare' => [0, 10000, 'aftercare', 'default' => 0],
+      'tax_pct' => [0, 30, 'tax %', 'default' => 0], 'maintenance_per_year' => [0, 12, 'maintenance sessions a year', 'default' => 0]],
+    'run' => function (array $o): array {
+      $per = $o['price'] + $o['addon']; $sub = $o['sessions'] * $per + $o['aftercare']; $t = 1 + $o['tax_pct'] / 100;
+      return ['subtotal' => $sub, 'tax' => $sub * ($t - 1), 'total' => $sub * $t, 'average_per_session' => $sub * $t / $o['sessions'], 'maintenance_per_year_cost' => $o['maintenance_per_year'] * $per * $t];
+    },
+  ],
+  'botox-cost' => [
+    'name' => 'Botox Cost Calculator', 'url' => '/botox-cost-calculator/',
+    'summary' => 'Botox treatment cost priced per unit or per area, plus fees and tax, and yearly cost; any currency',
+    'inputs' => ['pricing' => [0, 0, 'unit or area', 'choices' => ['unit', 'area'], 'default' => 'unit'], 'units' => [0, 500, 'units (unit pricing)', 'default' => 0], 'price_per_unit' => [0, 100, 'price per unit', 'default' => 0],
+      'area_price' => [0, 10000, 'area price (area pricing)', 'default' => 0], 'fees' => [0, 5000, 'fees', 'default' => 0], 'tax_pct' => [0, 30, 'tax %', 'default' => 0], 'treatments_per_year' => [1, 12, 'treatments a year', 'default' => 1]],
+    'run' => function (array $o) use ($bad): array {
+      $u = $o['pricing'] === 'unit';
+      if ($u && !($o['units'] > 0 && $o['price_per_unit'] > 0)) $bad('Unit pricing needs units and price_per_unit.'); if (!$u && !($o['area_price'] > 0)) $bad('Area pricing needs area_price.');
+      $sub = ($u ? $o['units'] * $o['price_per_unit'] : $o['area_price']) + $o['fees']; $tot = $sub * (1 + $o['tax_pct'] / 100);
+      return ['subtotal' => $sub, 'tax' => $tot - $sub, 'total_per_treatment' => $tot, 'yearly' => $tot * $o['treatments_per_year']];
+    },
+  ],
+  'recipe-nutrition' => [
+    'name' => 'Recipe Nutrition Calculator', 'url' => '/recipe-nutrition-calculator/',
+    'summary' => 'recipe and per-serving calories, protein, fat, carbs, fiber, sugars, saturated fat and sodium from USDA FoodData Central SR Legacy; each ingredient is {"food": name words or "fdc_id": id, "grams": n}',
+    'inputs' => ['ingredients' => [0, 50, 'up to 50 items like {"food":"oats rolled","grams":80}', 'list' => true], 'servings' => [1, 100, 'servings', 'default' => 1]],
+    'run' => function (array $o) use ($bad): array {
+      static $db; $db ??= json_decode(file_get_contents(__DIR__ . '/../assets/data/fdc-sr-legacy.json'), true);
+      $N = ['kcal', 'protein_g', 'fat_g', 'carbs_g', 'fiber_g', 'sugars_g', 'satfat_g', 'sodium_mg']; $tot = array_fill(0, 8, 0); $miss = array_fill(0, 8, 0); $grams = 0; $used = [];
+      foreach ($o['ingredients'] as $i => $it) {
+        $g = is_array($it) ? ($it['grams'] ?? null) : null; if (!is_numeric($g) || $g < 0 || $g > 100000) $bad("Ingredient $i needs grams (0 to 100000).");
+        $f = null;
+        if (isset($it['fdc_id'])) { foreach ($db['foods'] as $x) if ($x[0] == $it['fdc_id']) { $f = $x; break; } }
+        elseif (isset($it['food']) && is_string($it['food'])) {
+          $w = preg_split('/[\s,]+/', strtolower(trim($it['food'])), -1, PREG_SPLIT_NO_EMPTY);
+          foreach ($db['foods'] as $x) { $n = strtolower($x[1]); if ($w && !array_filter($w, fn($t) => !str_contains($n, $t)) && (!$f || strlen($x[1]) < strlen($f[1]))) $f = $x; }
+        }
+        if (!$f) $bad("Ingredient $i not found in USDA SR Legacy. Try simpler words or an fdc_id.");
+        $used[] = ['fdc_id' => $f[0], 'food' => $f[1], 'grams' => (float) $g]; $grams += $g;
+        foreach ($f[3] as $k => $v) { if ($v === null) $miss[$k]++; else $tot[$k] += $g * $v / 100; }
+      }
+      $s = $o['servings'];
+      return ['ingredients_matched' => $used, 'recipe' => array_combine($N, $tot), 'per_serving' => array_combine($N, array_map(fn($x) => $x / $s, $tot)),
+        'missing_values' => array_combine($N, $miss), 'grams_total' => $grams, 'source' => $db['source']];
     },
   ],
 ];

@@ -46,7 +46,7 @@ That matters because many apps show neat stage charts and scores. They can revea
 
 ## 1. Sleep Cycle: Best for Phone-Only Tracking Plus a Smart Alarm
 
-![Sleep Cycle night summary with duration, quality and a sleep stages graph](shot-sleep-cycle-app-store "Screenshot: Sleep Cycle listing on the Apple App Store, captured December 2026.")
+![Sleep Cycle sleep score of 87 on Apple Watch](shot-sleep-cycle-app-store "Screenshot: Sleep Cycle Apple Watch app, from the Sleep Cycle listing on the Apple App Store, captured December 2026.")
 
 Sleep Cycle tracks from your bedside without a wearable. It uses sound analysis or the phone's motion sensor to estimate your night. Its smart alarm aims to wake you during a lighter stretch of sleep.
 
@@ -62,7 +62,7 @@ It's a practical choice if you don't want to wear anything overnight but still w
 
 ## 2. ShutEye: Best for Sleep Sounds Plus Snore Recording
 
-![ShutEye app showing a sleep score of 92 and a sleep stage chart](shot-shuteye-app-store "Screenshot: ShutEye listing on the Apple App Store, retrieved November 2026.")
+![ShutEye deep sleep, time to fall asleep and sleep consistency stats](shot-shuteye-app-store "Screenshot: ShutEye app screen, cropped from the ShutEye listing on the Apple App Store, captured December 2026.")
 
 ShutEye combines sleep tracking with white noise, bedtime audio, a smart alarm and night sound recording. It can save sessions to Apple Health and doesn't need a watch for its core features.
 
@@ -92,7 +92,7 @@ Its validation claims apply to its technology under study conditions. They don't
 
 ## 4. Pillow: Best If You Switch Between iPhone and Apple Watch
 
-![Pillow app sleep chart under the headline Sleeping better, made simple](shot-pillow-app-store "Screenshot: Pillow listing on the Apple App Store, retrieved November 2026.")
+![Pillow sleep stages chart on Apple Watch](shot-pillow-app-store "Screenshot: Pillow Apple Watch app, from the Pillow listing on the Apple App Store, captured December 2026.")
 
 Pillow works on iPhone, iPad and Apple Watch, so it sits between phone-only and watch-first trackers. It offers stage estimates, a smart alarm, trends, heart rate data when available and audio recording of night sounds.
 
@@ -106,7 +106,7 @@ Pillow helps if you sometimes wear your watch to bed and sometimes don't. That f
 
 ## 5. Sleepzy: Best for a Smart Alarm With Phone-Based Estimates
 
-![Sleepzy statistics screen with sleep quality percentages](shot-sleepzy-app-store "Screenshot: Sleepzy listing on the Apple App Store, captured December 2026.")
+![Sleepzy sleep quality of 86% on Apple Watch](shot-sleepzy-app-store "Screenshot: Sleepzy Apple Watch app, from the Sleepzy listing on the Apple App Store, captured December 2026.")
 
 Sleepzy pairs a sleep tracker with a smart alarm, sleep sounds and morning stats. It uses the phone's sensors and microphone, and it can record night sounds if you allow it.
 
@@ -116,7 +116,7 @@ Premium adds fuller reports and removes limits and ads. The App Store shows seve
 
 ## 6. SleepWatch: Best for Reports and Coaching
 
-![SleepWatch smart alarm and bedtime reminder settings on iPhone and Apple Watch](shot-sleepwatch-app-store "Screenshot: SleepWatch listing on the Apple App Store, captured December 2026.")
+![SleepWatch sleep report on Apple Watch showing 7 hours 15 minutes of sleep](shot-sleepwatch-app-store "Screenshot: SleepWatch Apple Watch app, from the SleepWatch listing on the Apple App Store, captured December 2026.")
 
 SleepWatch can run from your iPhone or with an Apple Watch. The phone-only route gives you a report and sound features. Adding a watch brings more sensor data.
 

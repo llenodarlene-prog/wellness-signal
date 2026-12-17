@@ -69,7 +69,7 @@ It's strongest for people who want the classical method specifically, without pa
 
 ## 3. Glo: Best for Pilates Mixed With Yoga and Meditation
 
-![Glo My Practice screen with practice stats and a calendar](shot-glo-app-store "Screenshot: Glo listing on the Apple App Store, captured December 2026.")
+![Glo search results for morning yoga classes with level and length](shot-glo-app-store "Screenshot: Glo listing on the Apple App Store, captured December 2026.")
 
 Glo puts Pilates next to a large yoga, meditation and fitness library. You'll find it alongside barre, conditioning, breathwork and several yoga styles.
 
@@ -111,7 +111,7 @@ Its annual price is lower than several specialist rivals. That makes it attracti
 
 ## 6. FitOn: Best Free Option for Casual Mat Pilates
 
-![FitOn workout filters for target area, time and intensity](shot-fiton-app-store "Screenshot: FitOn listing on the Apple App Store, captured December 2026.")
+![FitOn classes shown on a phone, a laptop and a TV](shot-fiton-app-store "Screenshot: FitOn listing on the Apple App Store, captured December 2026.")
 
 FitOn isn't a Pilates specialist. It's a broad fitness platform with Pilates, yoga, cardio, strength, HIIT and meditation.
 
@@ -139,7 +139,7 @@ Older comparisons may still describe Alo Moves as a standard paid subscription. 
 
 ## 8. BetterMe: Best for Pilates Inside a Wider Habit Plan
 
-![BetterMe personalized plan day grid with a legs workout](shot-betterme-app-store "Screenshot: BetterMe listing on the Apple App Store, captured December 2026.")
+![BetterMe follow-along workout video with a timer and next button](shot-betterme-app-store "Screenshot: BetterMe listing on the Apple App Store, captured December 2026.")
 
 BetterMe mixes Pilates with strength, yoga, walking, calisthenics, meal logging and other habit tools. It's closer to an all-in-one wellness plan than a Pilates teaching library.
 
