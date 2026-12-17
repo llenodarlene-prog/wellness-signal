@@ -58,7 +58,7 @@ WHOOP boils your day down to three scores: Strain, Sleep and Recovery. They're e
 
 Garmin spreads similar ideas across several metrics. It says Training Readiness is driven mainly by last night's sleep and how much recovery your recent activities still need. Training load, HRV status, stress and earlier sleep also feed in. Body Battery shifts through the day with activity, stress and rest. Garmin gives more context around your workouts. WHOOP is quicker to read.
 
-![Garmin Connect app home screen showing a 6.22-mile run and a sleep score of 90](shot-garmin-connect-app-store "Image: Garmin Connect on the App Store, November 2026.")
+![Garmin Connect home screen with today's run and sleep score](shot-garmin-connect-app-store "Screenshot: Garmin Connect app screen, cropped from the Garmin Connect listing on Google Play, captured December 2026.")
 
 ## 4. Sensors Are Tested, Recovery Scores Aren't
 

@@ -197,7 +197,7 @@ The US app needs a subscription after the trial. StrongLifts lists **$11.99 a mo
 
 ## 9. Liftin': Progression Rules and Data Portability for Apple Users
 
-![Liftin programs list including Push Pull Legs, 5x5, 5/3/1, nSuns, GZCLP and PHUL](shot-liftin-app-store "Screenshot: Liftin' listing on the Apple App Store, captured December 2026.")
+![Liftin quick start screen listing saved workouts](shot-liftin-app-store "Screenshot: Liftin listing on Google Play, captured December 2026.")
 
 Liftin' is built for Apple's ecosystem, with iPhone, iPad, Mac and Apple Watch apps. You can create your own programs or start from built-in ones such as 5x5, 5/3/1, nSuns, GZCLP, push/pull/legs and upper/lower.
 

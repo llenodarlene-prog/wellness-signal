@@ -36,7 +36,7 @@ Noom's App Store listing describes daily lessons on habits and behavior change, 
 
 That bundle matters when you compare. A food diary replaces the logging, not the lessons or the coaching. If those are what kept you going, a calorie counter alone may not fill the gap.
 
-![Noom app progress screen with a weight trend chart and daily steps](shot-noom-app-progress "Image: Noom app progress screen from noom.com, captured November 2026.")
+![Noom progress screen with daily steps and a weight trend chart](shot-noom-app-progress "Screenshot: Noom listing on Google Play, captured December 2026.")
 
 ## 1. WeightWatchers: The Closest Structured Program
 
@@ -66,7 +66,7 @@ The free version covers the detailed food diary. Cronometer Gold adds photo and 
 
 **Choose Cronometer if** you care about protein, fiber, vitamins and minerals, not just calories.
 
-![Cronometer App Store listing showing macro and micronutrient tracking](shot-cronometer-app-store "Screenshot: Cronometer listing on the Apple App Store, retrieved November 2026.")
+![Cronometer daily report showing calories and macro breakdown](shot-cronometer-app-store "Screenshot: Cronometer app screen, cropped from the Cronometer listing on Google Play, captured December 2026.")
 
 ## 4. MyNetDiary: The Most Generous Free Tier
 

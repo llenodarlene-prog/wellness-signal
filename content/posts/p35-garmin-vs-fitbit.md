@@ -41,7 +41,7 @@ Garmin's strength is sport-specific structure. Many of its watches support worko
 
 Fitbit has always focused on clear daily health summaries. Under Google Health, that now means activity, readiness, sleep, health metrics and coaching in one consumer app.
 
-![Garmin Connect app home screen showing a 6.22-mile run and a sleep score of 90](shot-garmin-connect-app-store "Image: Garmin Connect on the App Store, November 2026.")
+![Garmin Connect home screen with today's run and sleep score](shot-garmin-connect-app-store "Screenshot: Garmin Connect app screen, cropped from the Garmin Connect listing on Google Play, captured December 2026.")
 
 ## 2. Garmin's Readiness Score Is Built Around Training
 
@@ -55,7 +55,7 @@ With a paired Fitbit or Pixel Watch, Google Health tracks steps, calories, dista
 
 Google Health Premium starts at $9.99 a month and adds personalized coaching built with Google's Gemini AI. New users get a 3-month free trial.
 
-![Fitbit app Today screen showing 8,560 steps and scores for stress management, sleep and zone minutes](shot-google-health-app-store "Image: Google Health (Fitbit) on the App Store, November 2026.")
+![Google Health (Fitbit) watch app showing cardio heart rate, steps and calories](shot-google-health-app-store "Screenshot: Google Health (Fitbit) Wear OS watch app, from the Google Health (Fitbit) listing on Google Play, captured December 2026.")
 
 ## 4. Heart Rate Accuracy Depends on the Device
 

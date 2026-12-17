@@ -164,7 +164,7 @@ That doesn't mean no data at all leaves the app, so read the full privacy policy
 
 ## 7. MindDoc: Structured Mood Monitoring and Self-Help Lessons
 
-![MindDoc chart of mood patterns over a month](shot-minddoc-app-store "Screenshot: MindDoc listing on the Apple App Store, captured December 2026.")
+![MindDoc insight chart tracking mood over a month](shot-minddoc-app-store "Screenshot: MindDoc app screen, cropped from the MindDoc listing on Google Play, captured December 2026.")
 
 MindDoc sits closer to structured mental health self-management than a general mindfulness app. It combines mood check-ins, journaling, feedback and courses based on cognitive behavioral therapy (CBT). The company says clinical psychologists and researchers developed it.
 
