@@ -227,7 +227,7 @@ It runs on iPhone, iPad, Apple Watch, Android and Wear OS. The Apple Watch app w
 
 The My Week screen asks which days you train and reminds you on days you haven't trained yet. Gym Life Elite adds unlimited routines, a muscle map, weekly workload, PDF export and sending routines to clients or friends. Gym Life is also a Wellhub partner app.
 
-**Best fit:** Lifters who want a weekly planner and a standalone watch app on Apple or Android.
+**Best fit:** Lifters who want a weekly planner and a full watch app on Apple Watch and Wear OS.
 
 **Free limit:** A limited number of routines. The developer doesn't publish the exact number.
 
