@@ -56,7 +56,7 @@ We didn't score "ease of use," because that would imply hands-on testing we didn
 
 ## 1. Hevy: Best All-Round Lifting Log With Social Features
 
-![Hevy workout screen with a list of saved routines](shot-hevy-app-store "Screenshot: Hevy listing on the Apple App Store, captured December 2026.")
+![Hevy Apple Watch app logging a bench press set with weight and reps](shot-hevy-app-store "Screenshot: Hevy Apple Watch app, from the Hevy listing on the Apple App Store, captured December 2026.")
 
 Hevy records weight, reps, RPE and several set types. Your previous numbers stay visible during each workout, which makes it easy to beat last week. It also tracks personal records, volume and exercise progress, and it works on Apple Watch and Wear OS.
 
@@ -68,7 +68,7 @@ The free version is capable, but it caps saved routines, custom exercises and ho
 
 ## 2. Strong: Best for a Clean Manual Log
 
-![Strong app workout screen logging bench press and squat sets](shot-strong-app-store "Screenshot: Strong listing on the Apple App Store, retrieved November 2026.")
+![Strong workout screen logging deadlift sets with previous weights](shot-strong-app-store "Screenshot: Strong listing on the Apple App Store, captured December 2026.")
 
 Strong keeps the gym log simple. It handles reusable routines, custom exercises, supersets, warm-up and failure sets, rest timers, volume charts and estimated 1RM trends.
 
@@ -80,7 +80,7 @@ Free accounts save unlimited workouts but only three custom routines. PRO lifts 
 
 ## 3. Boostcamp: Best for Following Established Programs
 
-![Boostcamp program builder screen editing a custom plan](shot-boostcamp-app-store "Screenshot: Boostcamp listing on the Apple App Store, captured December 2026.")
+![Boostcamp Apple Watch app logging a bench press set with weight and reps](shot-boostcamp-app-store "Screenshot: Boostcamp Apple Watch app, from the Boostcamp listing on the Apple App Store, captured December 2026.")
 
 Boostcamp pairs a lifting log with a very large library of strength and muscle-building programs. It supports RPE and RIR, estimated 1RM, rest timers, plate math, exercise swaps and program-specific progression.
 
@@ -92,7 +92,7 @@ The library is what sets it apart from blank-template loggers. You can follow kn
 
 ## 4. JEFIT: Best for a Large Exercise Database
 
-![JEFIT app logging dumbbell sets on iPhone and Apple Watch](shot-jefit-app-store "Screenshot: JEFIT listing on the Apple App Store, retrieved November 2026.")
+![JEFIT on Apple Watch logging a barbell deadlift set of 15 lbs for 8 reps](shot-jefit-app-store "Screenshot: JEFIT Apple Watch app, from the JEFIT listing on the Apple App Store, captured December 2026.")
 
 JEFIT combines a large exercise library with custom routines, set logging, notes, photos, supersets and detailed progress charts. It also offers adaptive planning and progressive overload suggestions.
 
@@ -104,7 +104,7 @@ Its analytics cover training volume, muscle focus and estimated 1RM. That makes 
 
 ## 5. Alpha Progression: Best for Set-by-Set Overload Tips
 
-![Alpha Progression app push workout with bench press and shoulder press sets](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on the Apple App Store, retrieved November 2026.")
+![Alpha Progression push-day program listing exercises with sets and reps](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on the Apple App Store, captured December 2026.")
 
 Alpha Progression's free version supports unlimited logging and custom plans. Its standout feature is in Pro. The app suggests weight and reps for each set, based on past performance and the work you've already done that session.
 
@@ -116,7 +116,7 @@ It also tracks estimated 1RM, volume, body measurements and personal records.
 
 ## 6. Caliber: Best Free Option for Unlimited Custom Workouts
 
-![Caliber workout logging screen with sets, reps and weights](shot-caliber-app-store "Screenshot: Caliber listing on the Apple App Store, captured December 2026.")
+![Caliber coach-designed Beginner's 4 Day Upper/Lower Strength workout](shot-caliber-app-store "Screenshot: Caliber listing on the Apple App Store, captured December 2026.")
 
 Caliber's free tier allows unlimited custom workouts and hundreds of exercise demos. It adds workout groups and Apple Health integration.
 
@@ -126,7 +126,7 @@ Caliber Plus brings coach-designed plans and extra tracking. Premium Coaching is
 
 ## 7. StrongLifts: Best for Simple Barbell Progression
 
-![StrongLifts app showing today’s 5x5 squat, bench press and barbell row workout](shot-stronglifts-app-store "Screenshot: StrongLifts listing on the Apple App Store, retrieved November 2026.")
+![StrongLifts on Apple Watch showing today's squat, bench press and barbell row workout](shot-stronglifts-app-store "Screenshot: StrongLifts Apple Watch app, from the StrongLifts listing on the Apple App Store, captured December 2026.")
 
 StrongLifts is more prescriptive than the others. Its core is a set barbell program with automatic weight increases, failure handling and deloads.
 

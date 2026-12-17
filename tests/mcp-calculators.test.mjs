@@ -13,6 +13,8 @@ const near = (a, b, label) => { n++; if (!(a === b || Math.abs(a - b) <= 1e-9 * 
 const same = (a, b, label) => { n++; if (a !== b) throw new Error(`${label}: PHP ${a} != JS ${b}`); };
 const rejects = (id, o) => { n++; if (!php(id, o).error) throw new Error(`${id} should reject ${JSON.stringify(o)}`); };
 
+// A period start N days ago, so the menstrual-cycle case stays inside its one-year window.
+function recentPeriod(n) { const d = new Date(Date.now() - n * 86400000); return { last_period_year: d.getUTCFullYear(), last_period_month: d.getUTCMonth() + 1, last_period_day: d.getUTCDate(), cycle_days: 28, variation_days: 2 }; }
 const cases = {
   bmi: [[{ weight_kg: 70, height_cm: 175 }, { weight_kg: 120, height_cm: 160 }, { weight_kg: 45, height_cm: 180 }], (o, r) => {
     const m = o.height_cm / 100, b = C.bmi(o.weight_kg, m);
@@ -107,6 +109,60 @@ const cases = {
     near(r.kcal, k(o.load_kg), 'kcal'); near(r.kcal_without_pack, k(0), 'none');
   }],
   'sleep-debt': [[{ target_hours: 8, mon: 6, tue: 7, wed: 8, thu: 5, fri: 9, sat: 10, sun: 7 }], (o, r) => { near(r.sleep_debt_hours, 2 + 1 + 3 + 1, 'debt'); near(r.net_hours_short, 56 - 52, 'net'); same(r.nights_under_target, 4, 'n'); }],
+  'pilates-cost': [[{ classes_per_week: 2, drop_in: 35, package_price: 300, package_classes: 10, membership_price: 249, membership_included: 8 }], (o, r) => {
+    const mc = o.classes_per_week * 52 / 12; near(r.options.drop_in.monthly, mc * 35, 'drop'); near(r.options.package.monthly, mc * 30, 'pkg'); near(r.options.membership.monthly, 249 + Math.max(0, mc - 8) * 35, 'mem');
+    same(r.lowest, 'package', 'best');
+  }],
+  'classpass-cost': [[{ membership: 79, credits: 45, credits_per_class: 8, direct_price: 30 }], (o, r) => {
+    near(r.cost_per_class, 8 * 79 / 45, 'cls'); same(r.classes_per_month, 5, 'n'); near(r.credits_left, 5, 'left'); near(r.break_even_credits_per_class, 30 / (79 / 45), 'be');
+  }],
+  'walking-calories': [[{ weight_kg: 70, minutes: 30 }, { weight_kg: 90, minutes: 60, pace_mph: '2.5', grade_pct: 5 }], (o, r) => {
+    const mph = Number(o.pace_mph || 3), vo2 = C.acsmWalk(C.mphToMpm(mph), (o.grade_pct || 0) / 100); near(r.kcal, C.kcalPerMin(vo2, o.weight_kg) * o.minutes, 'kcal');
+  }],
+  'treadmill-calories': [[{ weight_kg: 75, speed_kmh: 10, grade_pct: 1, minutes: 30, mode: 'run' }, { weight_kg: 60, speed_kmh: 5, grade_pct: 8, minutes: 45 }], (o, r) => {
+    const spd = C.mphToMpm(o.speed_kmh / 1.609344), g = o.grade_pct / 100, vo2 = o.mode === 'run' ? C.acsmRun(spd, g) : C.acsmWalk(spd, g);
+    near(r.gross_kcal, C.kcalPerMin(vo2, o.weight_kg) * o.minutes, 'gross'); near(r.net_kcal, C.kcalPerMin(vo2 - 3.5, o.weight_kg) * o.minutes, 'net');
+  }],
+  'hiking-calories': [[{ weight_kg: 75, pack_kg: 10, distance_km: 12, gain_m: 600, pace_mph: '2' }, { weight_kg: 60, distance_km: 5 }], (o, r) => {
+    const kg = o.weight_kg, load = (o.pack_kg || 0) / kg, mph = Number(o.pace_mph || 2), s = mph * 0.44704, m = o.distance_km * 1000, g = o.gain_m ? o.gain_m / (m / 2) : 0, REST = 3.5 * 20.1 / 60;
+    const gc = x => 34 * s * x * (1 - Math.pow(1.05, 1 - Math.pow(1.1, 100 * x + 32))), lm = 1 + 1.96 * Math.pow(load, 1.36);
+    const cost = x => Math.max(REST, REST + (0.19 + 1.78 * Math.pow(s, 0.58) + 0.27 * Math.pow(s, 4) + gc(x)) * lm), secs = o.distance_km / 1.609344 / mph * 3600;
+    near(r.kcal, (cost(g) + cost(-g)) / 2 * kg * secs / 4184, 'kcal');
+  }],
+  'steps-to-calories': [[{ steps: 10000, weight_kg: 70, height_cm: 170 }], (o, r) => {
+    const mi = o.steps * (o.height_cm / 2.54 * 0.414) / 63360; near(r.kcal, C.kcalPerMin(C.acsmWalk(C.mphToMpm(3), 0), o.weight_kg) * mi / 3 * 60, 'kcal');
+  }],
+  sunscreen: [[{ weight_kg: 70, height_cm: 175, hours_outside: 5, clothing: 'swimsuit' }], (o, r) => {
+    near(r.ml_per_application, Math.sqrt(175 * 70 / 3600) * 10000 * 0.81 * 2 / 1000, 'ml'); same(r.applications, 3, 'apps');
+  }],
+  'jet-lag': [[{ time_difference_hours: 8, preshift_days: 2 }, { time_difference_hours: -6 }], (o, r) => {
+    const J = C.jetDays(o.time_difference_hours, o.preshift_days || 0); same(r.days_to_adjust, J.days, 'days'); near(r.adjust_hours_per_day, J.rate, 'rate');
+  }],
+  'desk-height': [[{ elbow_cm: 66, keyboard_cm: 3 }, { elbow_cm: 105, mode: 'stand', eye_cm: 160 }], (o, r) => {
+    near(r.desk_surface_cm, o.elbow_cm - (o.keyboard_cm || 0), 'surface'); const [lo, hi] = o.mode === 'stand' ? [36, 46.5] : [22, 30], i = o.elbow_cm / 2.54; same(r.within_osha_range, i >= lo && i <= hi, 'osha');
+  }],
+  'menstrual-cycle': [[recentPeriod(10)], (o, r) => {
+    const iso = `${o.last_period_year}-${String(o.last_period_month).padStart(2, '0')}-${String(o.last_period_day).padStart(2, '0')}`, p = C.periodDates(iso, o.cycle_days, o.variation_days, 3);
+    same(r.next_periods[0].date, p[0].date, 'next'); same(r.next_periods[2].latest, p[2].latest, 'latest');
+  }],
+  'intermittent-fasting': [[{ start_hour: 20, fast_hours: 16 }, { start_hour: 19, start_minute: 30, fast_hours: 36 }], (o, r) => {
+    const e = C.addClock(o.start_hour * 60 + (o.start_minute || 0), o.fast_hours * 60); same(r.fast_ends, `${String(Math.floor(e.min / 60)).padStart(2, '0')}:${String(e.min % 60).padStart(2, '0')}`, 'end'); same(r.days_later, e.dayOffset, 'day');
+  }],
+  'sleep-cycle': [[{ mode: 'wake', hour: 6, minute: 30, latency_min: 15 }, { mode: 'sleep', hour: 23, latency_min: 10 }], (o, r) => {
+    same(r.options[1][o.mode === 'wake' ? 'bedtime' : 'wake_time'], o.mode === 'wake' ? '22:45' : '06:40', '5 cycles');
+  }],
+  'microneedling-cost': [[{ sessions: 3, price: 300, addon: 50, aftercare: 60, tax_pct: 8, maintenance_per_year: 2 }], (o, r) => {
+    const c = C.treatmentCost({ units: 3, perUnit: 350, flat: 60, taxPct: 8 }); near(r.total, c.total, 'total'); near(r.tax, c.tax, 'tax');
+  }],
+  'botox-cost': [[{ units: 40, price_per_unit: 14, fees: 25, tax_pct: 0, treatments_per_year: 3 }, { pricing: 'area', area_price: 400, tax_pct: 6 }], (o, r) => {
+    const u = (o.pricing || 'unit') === 'unit', c = C.treatmentCost({ units: u ? o.units : 0, perUnit: u ? o.price_per_unit : 0, flat: u ? 0 : o.area_price, fees: o.fees || 0, taxPct: o.tax_pct || 0 });
+    near(r.total_per_treatment, c.total, 'total'); near(r.yearly, c.total * (o.treatments_per_year || 1), 'year');
+  }],
+  'recipe-nutrition': [[{ ingredients: [{ fdc_id: 167782, grams: 150 }, { fdc_id: 171686, grams: 50 }], servings: 2 }], (o, r) => {
+    const db = JSON.parse(readFileSync('assets/data/fdc-sr-legacy.json', 'utf8')), by = id => db.foods.find(f => f[0] === id)[3];
+    const t = C.recipeTotals(o.ingredients.map(i => ({ grams: i.grams, per100: by(i.fdc_id) })), o.servings);
+    near(r.per_serving.kcal, t.perServing[0], 'kcal'); near(r.recipe.sodium_mg, t.total[7], 'na'); same(r.missing_values.sugars_g, t.missing[5], 'miss');
+  }],
 };
 for (const [id, [inputs, check]] of Object.entries(cases)) for (const o of inputs) {
   const r = php(id, o); if (r.error) throw new Error(`${id} failed: ${r.error}`); check(o, r);
@@ -127,9 +183,15 @@ rejects('rucking-calories', { weight_kg: 60, load_kg: 40, speed_kmh: 5, minutes:
 rejects('net-carb', { carbs_g: 10, fiber_g: 12 });
 rejects('heart-rate-zones', { age: 40, resting_bpm: 20 });
 rejects('steps-to-miles', { steps: 5000 });
+{ const r = php('recipe-nutrition', { ingredients: [{ food: 'oats', grams: 80 }], servings: 1 }); n++; if (!(r.per_serving.kcal > 200)) throw new Error('recipe food-name lookup failed'); }
+rejects('recipe-nutrition', { ingredients: [{ food: 'zzzz unknown', grams: 10 }], servings: 1 });
+rejects('menstrual-cycle', { last_period_year: 2099, last_period_month: 1, last_period_day: 1, cycle_days: 28, variation_days: 0 });
+rejects('botox-cost', { pricing: 'unit', units: 0, price_per_unit: 0, area_price: 0, fees: 0, tax_pct: 0, treatments_per_year: 1 });
+rejects('hiking-calories', { weight_kg: 60, pack_kg: 50, distance_km: 5, gain_m: 0, pace_mph: '2' });
 // Every calculator id in calculators.php is a real calculator on the site.
 const ids = JSON.parse(execFileSync('php', ['-r', `echo json_encode(array_keys(require 'mcp/calculators.php'));`], { encoding: 'utf8' }));
 const { readdirSync } = await import('node:fs');
 const siteCalcs = new Set(readdirSync('content/tools').map(f => (readFileSync(`content/tools/${f}`, 'utf8').match(/^calc: (.+)$/m) || [])[1]));
 for (const id of ids) { n++; if (!siteCalcs.has(id)) throw new Error(`calculators.php has ${id}, which is not a site calculator`); }
+for (const id of siteCalcs) { if (!id) continue; n++; if (!ids.includes(id)) throw new Error(`site calculator ${id} is missing from calculators.php`); }
 console.log(`MCP calculator tests passed (${ids.length} calculators, ${n} checks).`);

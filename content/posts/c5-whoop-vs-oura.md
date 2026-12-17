@@ -53,7 +53,7 @@ The largest financial distinction is not the price shown on the first screen. It
 
 ### WHOOP Includes Its Device in an Ongoing Membership
 
-![WHOOP App Store listing showing sleep, recovery and strain screens](shot-whoop-app-store "Screenshot: WHOOP listing on the Apple App Store, captured November 2026.")
+![WHOOP sleep performance of 75% with hours, consistency and efficiency](shot-whoop-app-store "Screenshot: WHOOP app screen, cropped from the WHOOP listing on the Apple App Store, captured December 2026.")
 
 WHOOP's US lineup consists of One at $199, Peak at $239, and Life at $359 per year. One and Peak use WHOOP 5.0 hardware, while Life provides WHOOP MG for additional supported heart-related features.
 

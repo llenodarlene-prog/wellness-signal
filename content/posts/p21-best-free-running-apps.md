@@ -71,7 +71,7 @@ The trade-off is focus. It's built for running, so it's less useful if you want 
 
 ## 2. Strava: Social Motivation and a Multi-Sport History
 
-![Strava app on iPhone and Apple Watch under an Apple Watch App of the Year badge](shot-strava-app-store "Screenshot: Strava listing on the Apple App Store, retrieved November 2026.")
+![Strava run in progress on Apple Watch with time, split pace, distance and heart rate](shot-strava-app-store "Screenshot: Strava Apple Watch app, from the Strava listing on the Apple App Store, captured December 2026.")
 
 Strava is broader than a running app. It records runs alongside rides, hikes, strength sessions and dozens of other activities. Then it puts that history inside a social network where you follow athletes, share workouts and join challenges.
 
@@ -87,7 +87,7 @@ If you want a detailed free race plan, Nike Run Club or Decathlon Coach will giv
 
 ## 3. ASICS Runkeeper: Audio Stats and Straightforward GPS Tracking
 
-![ASICS Runkeeper app dashboard with weekly running distance chart](shot-asics-runkeeper-app-store "Screenshot: ASICS Runkeeper listing on the Apple App Store, retrieved November 2026.")
+![ASICS Runkeeper live run screen with distance, pace and heart rate](shot-asics-runkeeper-app-store "Screenshot: ASICS Runkeeper listing on the Apple App Store, captured December 2026.")
 
 Runkeeper follows a familiar pattern. You start a run, record it with GPS, hear your stats along the way and review progress afterward. It also records walks, rides and hikes.
 
@@ -135,7 +135,7 @@ Its long activity list matters less now that most rivals cover many sports. Choo
 
 ## 6. Decathlon Coach: Free Structured Training Across Sports
 
-![Decathlon Coach app listing running, walking and Pilates and yoga programs](shot-decathlon-coach-app-store "Screenshot: Decathlon Coach listing on the Apple App Store, retrieved November 2026.")
+![Decathlon Coach session summary with distance, time, speed and a route map](shot-decathlon-coach-app-store "Screenshot: Decathlon Coach listing on the Apple App Store, captured December 2026.")
 
 Decathlon Coach says outright that its training programs are free. It covers running, trail running, walking, strength training, Pilates, yoga and more. Programs come with voice guidance and can be matched to your level and goal.
 
@@ -153,7 +153,7 @@ It may feel less running-specific than Nike Run Club. The amount of free structu
 
 ## 7. Sports Tracker: Outdoor Routes and Heatmaps
 
-![Sports Tracker dashboard with progress, sleep, heart rate and a route map](shot-sports-tracker-app-store "Screenshot: Sports Tracker listing on the Apple App Store, captured December 2026.")
+![Sports Tracker activity map and stats on iPad](shot-sports-tracker-app-store "Screenshot: Sports Tracker iPad app, from the Sports Tracker listing on the Apple App Store, captured December 2026.")
 
 Sports Tracker combines GPS recording with route discovery, heatmaps and GPX route files. It tracks running, hiking, cycling and many other activities, with weekly, monthly and yearly summaries.
 

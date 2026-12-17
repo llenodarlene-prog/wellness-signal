@@ -47,7 +47,7 @@ For most healthy adults, an app works best as a reminder and logging tool. If yo
 
 ## 1. WaterMinder: Best for Detailed Tracking and Apple Watch
 
-![WaterMinder App Store artwork with hydration reminders on iPhone and Apple Watch](shot-waterminder-app-store "Screenshot: WaterMinder listing on the Apple App Store, retrieved November 2026.")
+![WaterMinder weekly water intake history compared with the goal](shot-waterminder-app-store "Screenshot: WaterMinder listing on the Apple App Store, captured December 2026.")
 
 WaterMinder tracks water and other drinks, with custom reminders, Apple Watch support, widgets and Apple Health sync. You can set your own target instead of relying on a calculated one.
 
@@ -61,7 +61,7 @@ It's one of the more polished choices if you'd rather log from your wrist than o
 
 ## 2. Waterllama: Best for Gamified Reminders
 
-![Waterllama screen logging water from different drinks](shot-waterllama-app-store "Screenshot: Waterllama listing on the Apple App Store, captured December 2026.")
+![Waterllama hydration ring on Apple Watch at 34 oz](shot-waterllama-app-store "Screenshot: Waterllama Apple Watch app, from the Waterllama listing on the Apple App Store, captured December 2026.")
 
 Waterllama turns hydration into a character-based habit game. The free version gives you tracking, reminders and some drink types. Premium adds a much bigger character library, more drinks, custom beverages and extra challenges.
 
@@ -85,7 +85,7 @@ Premium adds smarter and interval reminders, plus Apple Health and Fitbit integr
 
 ## 4. Plant Nanny: Best If You Want a Habit Game
 
-![Plant Nanny insights screen with daily hydration progress](shot-plant-nanny-app-store "Screenshot: Plant Nanny listing on the Apple App Store, captured December 2026.")
+![Plant Nanny insights screen with daily hydration progress](shot-plant-nanny-app-store "Screenshot: Plant Nanny app screen, cropped from the Plant Nanny listing on the Apple App Store, captured December 2026.")
 
 Plant Nanny links every drink you log to the growth of a virtual plant. It includes reminders, history and progress views. The paid SPARKFUL membership adds more plants and features.
 
@@ -99,7 +99,7 @@ This is about motivation more than precision. If keeping a virtual plant alive m
 
 ## 5. My Water: Best for Basic Reminders and Graphs
 
-![My Water setup screen with a daily water goal](shot-my-water-app-store "Screenshot: My Water listing on the Apple App Store, captured December 2026.")
+![My Water daily progress on Apple Watch at 53% of a 1.5 liter goal](shot-my-water-app-store "Screenshot: My Water Apple Watch app, from the My Water listing on the Apple App Store, captured December 2026.")
 
 My Water offers reminders, metric and ounce units, graphs, Apple Watch support and Apple Health sync. It suggests a daily intake but notes that activity, climate and health can change what you need.
 
@@ -109,7 +109,7 @@ Premium adds more drink types, stats and customization. US App Store options inc
 
 ## 6. Aqualert: Best for Simple Scheduled Reminders
 
-![Aqualert app daily goal screen with a progress ring and illustrated character](shot-aqualert-app-store "Screenshot: Aqualert listing on the Apple App Store, retrieved November 2026.")
+![Aqualert daily water log listing each drink with its time](shot-aqualert-app-store "Screenshot: Aqualert listing on the Apple App Store, captured December 2026.")
 
 Aqualert centers on scheduled drink alerts, daily goals and history. You choose the reminder interval and the amount each drink counts for.
 

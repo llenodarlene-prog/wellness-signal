@@ -44,7 +44,7 @@ A third-party app earns its keep when you want something Apple doesn't stress. T
 
 ## 1. AutoSleep: Best One-Time Purchase for Detailed Data
 
-![AutoSleep iPhone screen with sleep rings and a sleep rating](shot-autosleep-app-store "Screenshot: AutoSleep listing on the Apple App Store, captured December 2026.")
+![AutoSleep summary on Apple Watch with smart alarm, sleep and readiness](shot-autosleep-app-store "Screenshot: AutoSleep Apple Watch app, from the AutoSleep listing on the Apple App Store, captured December 2026.")
 
 AutoSleep is built specifically for Apple Watch and costs **$9.99 as a one-time purchase**. The developer says there are no subscriptions, no ad plugins, no third-party analytics code and no data upload from the app.
 
@@ -60,7 +60,7 @@ The screens are also packed with data. That suits people who enjoy digging into 
 
 ## 2. Pillow: Best for Watch Tracking Plus a Smart Alarm
 
-![Pillow app sleep chart under the headline Sleeping better, made simple](shot-pillow-app-store "Screenshot: Pillow listing on the Apple App Store, retrieved November 2026.")
+![Pillow sleep stages chart on Apple Watch](shot-pillow-app-store "Screenshot: Pillow Apple Watch app, from the Pillow listing on the Apple App Store, captured December 2026.")
 
 Pillow analyzes sleep automatically when you wear your Apple Watch. It also has a smart alarm that aims to wake you during lighter sleep. You'll see sleep stages, a sleep score and heart rate analysis.
 
@@ -70,7 +70,7 @@ Audio features can record snoring and sleep talking, which the developer says is
 
 ## 3. SleepWatch: Best for Coaching and Trend Reports
 
-![SleepWatch smart alarm and bedtime reminder settings on iPhone and Apple Watch](shot-sleepwatch-app-store "Screenshot: SleepWatch listing on the Apple App Store, captured December 2026.")
+![SleepWatch sleep report on Apple Watch showing 7 hours 15 minutes of sleep](shot-sleepwatch-app-store "Screenshot: SleepWatch Apple Watch app, from the SleepWatch listing on the Apple App Store, captured December 2026.")
 
 SleepWatch pairs automatic Watch tracking with reports, trends and optional coaching. Depending on your hardware and permissions, it can show sleep time, heart rate, disruptions, rhythm and other data from Apple Health.
 
@@ -84,7 +84,7 @@ SleepWatch tries to turn data into suggestions, not just charts. That helps if y
 
 ## 4. Sleep++: Best Simple Free Tracker
 
-![Sleep++ app showing nightly sleep stage bars for three nights](shot-sleep-plus-plus-app-store "Screenshot: Sleep++ listing on the Apple App Store, retrieved November 2026.")
+![Sleep++ nightly sleep stage bars for two nights](shot-sleep-plus-plus-app-store "Screenshot: Sleep++ app screen, cropped from the Sleep++ listing on the Apple App Store, captured December 2026.")
 
 Sleep++ focuses on automatic Apple Watch tracking and a morning report. It works with Apple Health and can write sleep data back into it.
 
@@ -98,7 +98,7 @@ It's ideal if you just want to wear the watch, sleep and check a report in the m
 
 ## 5. Sleep Cycle: Best for Smart Alarms and Sound Analysis
 
-![Sleep Cycle night summary with duration, quality and a sleep stages graph](shot-sleep-cycle-app-store "Screenshot: Sleep Cycle listing on the Apple App Store, captured December 2026.")
+![Sleep Cycle sleep score of 87 on Apple Watch](shot-sleep-cycle-app-store "Screenshot: Sleep Cycle Apple Watch app, from the Sleep Cycle listing on the Apple App Store, captured December 2026.")
 
 Sleep Cycle is better known for its smart alarm and sound-based analysis than for Watch tracking. It analyzes sleep from your phone, records sounds such as snoring or coughing and connects with Apple Health.
 
@@ -122,7 +122,7 @@ The free version covers the core tracking. Pro adds full history and trend analy
 
 ## 7. REM: Best for Nap Detection and Snoring Features
 
-![REM app dashboard with heart rate, time asleep and deep sleep tiles](shot-rem-app-store "Screenshot: REM listing on the Apple App Store, retrieved November 2026.")
+![REM sleep tracking screen on Apple Watch with a Start Sleeping button](shot-rem-app-store "Screenshot: REM Apple Watch app, from the REM listing on the Apple App Store, captured December 2026.")
 
 REM offers automatic Watch tracking, stage estimates, a sleep score, heart rate analysis, nap detection, trends, snore detection and a smart alarm.
 
