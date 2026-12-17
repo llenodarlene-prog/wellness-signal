@@ -61,11 +61,11 @@ function mcp_tools(array $data, array $calcs): array {
     }
     if ($calcs) {
         $desc = "Run one of the site's calculators and return its results. Results are illustrative estimates. " . ($data['site']['disclaimer'] ?? '') . ' Calculators: ';
-        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => isset($f['choices']) ? "$k (" . implode('|', $f['choices']) . ')' : "$k [{$f[0]}-{$f[1]}]" . (isset($f[2]) ? " {$f[2]}" : ''), array_keys($c['inputs']), $c['inputs'])) . '). ';
+        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => !empty($f['list']) ? "$k (list: {$f[2]})" : (isset($f['choices']) ? "$k (" . implode('|', $f['choices']) . ')' : "$k [{$f[0]}-{$f[1]}]" . (isset($f[2]) ? " {$f[2]}" : '')), array_keys($c['inputs']), $c['inputs'])) . '). ';
         $tools[] = ['name' => 'run_calculator', 'title' => 'Run calculator', 'description' => trim($desc),
             'inputSchema' => ['type' => 'object', 'properties' => [
                 'calculator' => ['type' => 'string', 'enum' => array_keys($calcs)],
-                'inputs' => ['type' => 'object', 'description' => 'Numeric inputs for the chosen calculator, named as listed in this description', 'additionalProperties' => ['type' => ['number', 'string']]]],
+                'inputs' => ['type' => 'object', 'description' => 'Numeric inputs for the chosen calculator, named as listed in this description', 'additionalProperties' => ['type' => ['number', 'string', 'array']]]],
                 'required' => ['calculator', 'inputs']],
             'annotations' => ['readOnlyHint' => true, 'openWorldHint' => false]];
     }
@@ -116,6 +116,11 @@ function tool_run_calculator(array $data, array $calcs, array $args): array {
     $in = [];
     foreach ($c['inputs'] as $key => $field) {
         [$min, $max] = $field;
+        if (!empty($field['list'])) {
+            $value = $given[$key] ?? null;
+            if (!is_array($value) || !$value || !array_is_list($value) || count($value) > $max) throw new InvalidArgumentException("$key must be a list of 1 to $max items");
+            $in[$key] = $value; continue;
+        }
         $choices = $field['choices'] ?? null;
         $value = $given[$key] ?? ($field['default'] ?? null);
         if ($choices) {
