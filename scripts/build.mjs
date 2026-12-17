@@ -1117,6 +1117,7 @@ await writeFile('dist/llms.txt', production
   await mkdir('dist/mcp', { recursive: true });
   await mkdir('dist/.well-known/mcp', { recursive: true });
   await cp('mcp/server.php', 'dist/mcp/index.php');
+  await cp('mcp/calculators.php', 'dist/mcp/calculators.php');
   await writeFile('dist/mcp/data.json', JSON.stringify({ site: { name: site.name, url: canonical, disclaimer: 'General information, not medical advice.' }, server: mcpConfig, articles, calculators: calcList }) + '\n');
   const card = JSON.stringify({ $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json', name: mcpConfig.name, title: mcpConfig.title, version: mcpConfig.version,
     description: mcpConfig.description, websiteUrl: `${canonical}/`,

@@ -37,6 +37,7 @@ function mcp_rate_limited(): bool {
 }
 
 function mcp_tools(array $data, array $calcs): array {
+    // Kit 1.1: the run_calculator description uses the site's own disclaimer (data.json site.disclaimer).
     $sections = array_values(array_unique(array_column($data['articles'] ?? [], 'section')));
     $tools = [
         ['name' => 'search_articles', 'title' => 'Search articles',
@@ -59,8 +60,8 @@ function mcp_tools(array $data, array $calcs): array {
             'annotations' => ['readOnlyHint' => true, 'openWorldHint' => false]];
     }
     if ($calcs) {
-        $desc = "Run one of the site's calculators and return its results. Results are illustrative estimates, not financial advice. Calculators: ";
-        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => "$k [{$f[0]}-{$f[1]}]" . (isset($f[2]) ? " {$f[2]}" : ''), array_keys($c['inputs']), $c['inputs'])) . '). ';
+        $desc = "Run one of the site's calculators and return its results. Results are illustrative estimates. " . ($data['site']['disclaimer'] ?? '') . ' Calculators: ';
+        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => isset($f['choices']) ? "$k (" . implode('|', $f['choices']) . ')' : "$k [{$f[0]}-{$f[1]}]" . (isset($f[2]) ? " {$f[2]}" : ''), array_keys($c['inputs']), $c['inputs'])) . '). ';
         $tools[] = ['name' => 'run_calculator', 'title' => 'Run calculator', 'description' => trim($desc),
             'inputSchema' => ['type' => 'object', 'properties' => [
                 'calculator' => ['type' => 'string', 'enum' => array_keys($calcs)],
