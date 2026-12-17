@@ -30,4 +30,12 @@ for (const { slug } of manifest.pages) {
   }
 }
 
+// MCP server data: only live pages, each with a Markdown copy for get_article.
+const mcpData = JSON.parse(await readFile('dist/mcp/data.json', 'utf8'));
+for (const a of mcpData.articles) {
+  await access(`dist${a.path}index.html`).catch(() => { throw new Error(`MCP data lists a page that was not built: ${a.path}`); });
+  await access(`dist${a.path}index.md`).catch(() => { throw new Error(`MCP data lists a page with no index.md: ${a.path}`); });
+}
+for (const f of ['dist/mcp/index.php', 'dist/mcp/server-card.json', 'dist/.well-known/mcp/server-card.json', 'dist/.well-known/ai-catalog.json']) await access(f);
+
 console.log(`Repository checks passed (${manifest.pages.length} pages).`);

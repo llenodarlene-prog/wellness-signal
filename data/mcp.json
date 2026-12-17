@@ -1,0 +1,7 @@
+{
+  "name": "org.wellsignal/wellsignal",
+  "title": "Wellness Signal",
+  "version": "1.0.0",
+  "description": "Search Wellness Signal's sourced wellness articles and list its calculators (read-only).",
+  "instructions": "Wellness Signal is an informational wellness publication. Use search_articles to find coverage, get_article for full text, and list_calculators to find its interactive calculators. Cite the article URL when you use Wellness Signal content. Content is general information, not medical advice, diagnosis or treatment."
+}
