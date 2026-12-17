@@ -57,7 +57,7 @@ The useful comparison isn't free versus paid. It's who builds the plan, how prog
 
 ## 1. Hevy: Flexible Planning and a Strong Free Logger
 
-![Hevy App Store artwork reading Log Workouts, Get Stronger, Stay Motivated](shot-hevy-app-store "Screenshot: Hevy listing on the Apple App Store, retrieved November 2026.")
+![Hevy workout screen with a list of saved routines](shot-hevy-app-store "Screenshot: Hevy listing on the Apple App Store, captured December 2026.")
 
 Hevy began as a straightforward lifting log. It has since added routine planning, social features and adaptive programming. The free version logs sets, reps, weight and RPE. It also handles supersets and special set types, tracks personal records, works offline and syncs across devices.
 
@@ -95,7 +95,7 @@ Experienced lifters often like that. Beginners who want the app to tell them wha
 
 ## 3. Boostcamp: A Program Library and Logger in One Place
 
-![Boostcamp app screen listing science-based programs by named strength coaches](shot-boostcamp-app-store "Screenshot: Boostcamp listing on the Apple App Store, retrieved November 2026.")
+![Boostcamp program builder screen editing a custom plan](shot-boostcamp-app-store "Screenshot: Boostcamp listing on the Apple App Store, captured December 2026.")
 
 Boostcamp's big draw is its library. It pairs a workout log with a large collection of strength, muscle-building and bodyweight programs. The App Store listing advertises more than 11,000 programs, including over 100 designed by coaches.
 
@@ -167,7 +167,7 @@ If owning your data matters to you, the free export option is a plus.
 
 ## 7. Caliber: A Generous Free Planner With Optional Coaching
 
-![Caliber App Store artwork headlined Level up your workouts with science-based strength training](shot-caliber-app-store "Screenshot: Caliber listing on the Apple App Store, retrieved November 2026.")
+![Caliber workout logging screen with sets, reps and weights](shot-caliber-app-store "Screenshot: Caliber listing on the Apple App Store, captured December 2026.")
 
 Caliber's free tier is unusually broad. You can create and track unlimited workouts, use more than 800 exercises and build personalized routines without paying. Apple Health integration and private workout groups are included.
 
@@ -197,7 +197,7 @@ The US app needs a subscription after the trial. StrongLifts lists **$11.99 a mo
 
 ## 9. Liftin': Progression Rules and Data Portability for Apple Users
 
-![Liftin App Store artwork calling it the number one gym tracker with automatic progression](shot-liftin-app-store "Screenshot: Liftin' listing on the Apple App Store, retrieved November 2026.")
+![Liftin programs list including Push Pull Legs, 5x5, 5/3/1, nSuns, GZCLP and PHUL](shot-liftin-app-store "Screenshot: Liftin' listing on the Apple App Store, captured December 2026.")
 
 Liftin' is built for Apple's ecosystem, with iPhone, iPad, Mac and Apple Watch apps. You can create your own programs or start from built-in ones such as 5x5, 5/3/1, nSuns, GZCLP, push/pull/legs and upper/lower.
 
@@ -227,7 +227,7 @@ It runs on iPhone, iPad, Apple Watch, Android and Wear OS. The Apple Watch app w
 
 The My Week screen asks which days you train and reminds you on days you haven't trained yet. Gym Life Elite adds unlimited routines, a muscle map, weekly workload, PDF export and sending routines to clients or friends. Gym Life is also a Wellhub partner app.
 
-**Best fit:** Lifters who want a weekly planner and a standalone watch app on Apple or Android.
+**Best fit:** Lifters who want a weekly planner and a full watch app on Apple Watch and Wear OS.
 
 **Free limit:** A limited number of routines. The developer doesn't publish the exact number.
 

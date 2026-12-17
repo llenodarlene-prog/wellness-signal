@@ -61,7 +61,7 @@ It's one of the more polished choices if you'd rather log from your wrist than o
 
 ## 2. Waterllama: Best for Gamified Reminders
 
-![Waterllama App Store artwork with ratings, press logos and an Apple Design Award finalist badge](shot-waterllama-app-store "Screenshot: Waterllama listing on the Apple App Store, retrieved November 2026.")
+![Waterllama screen logging water from different drinks](shot-waterllama-app-store "Screenshot: Waterllama listing on the Apple App Store, captured December 2026.")
 
 Waterllama turns hydration into a character-based habit game. The free version gives you tracking, reminders and some drink types. Premium adds a much bigger character library, more drinks, custom beverages and extra challenges.
 
@@ -85,7 +85,7 @@ Premium adds smarter and interval reminders, plus Apple Health and Fitbit integr
 
 ## 4. Plant Nanny: Best If You Want a Habit Game
 
-![Plant Nanny App Store artwork headlined Drink Water, Grow Cute Plants](shot-plant-nanny-app-store "Screenshot: Plant Nanny listing on the Apple App Store, retrieved November 2026.")
+![Plant Nanny insights screen with daily hydration progress](shot-plant-nanny-app-store "Screenshot: Plant Nanny listing on the Apple App Store, captured December 2026.")
 
 Plant Nanny links every drink you log to the growth of a virtual plant. It includes reminders, history and progress views. The paid SPARKFUL membership adds more plants and features.
 
@@ -99,7 +99,7 @@ This is about motivation more than precision. If keeping a virtual plant alive m
 
 ## 5. My Water: Best for Basic Reminders and Graphs
 
-![My Water App Store artwork calling it the number one water tracker](shot-my-water-app-store "Screenshot: My Water listing on the Apple App Store, retrieved November 2026.")
+![My Water setup screen with a daily water goal](shot-my-water-app-store "Screenshot: My Water listing on the Apple App Store, captured December 2026.")
 
 My Water offers reminders, metric and ounce units, graphs, Apple Watch support and Apple Health sync. It suggests a daily intake but notes that activity, climate and health can change what you need.
 

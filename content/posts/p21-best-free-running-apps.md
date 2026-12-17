@@ -53,7 +53,7 @@ Search results often mix free trackers, paid coaching services and device compan
 
 ## 1. Nike Run Club: Guided Runs Without a Subscription
 
-![Nike Run Club App Store artwork of two runners with the words Run, Leave Yourself in the Dust](shot-nike-run-club-app-store "Screenshot: Nike Run Club listing on the Apple App Store, retrieved November 2026.")
+![Nike Run Club activity screen with a weekly mileage bar chart](shot-nike-run-club-app-store "Screenshot: Nike Run Club listing on the Apple App Store, captured December 2026.")
 
 Nike Run Club stands out because its core experience isn't built around a paid tier. It combines GPS tracking with Guided Runs, coaching prompts and plans for goals from getting started to 5K, 10K, half marathon and marathon.
 
@@ -153,7 +153,7 @@ It may feel less running-specific than Nike Run Club. The amount of free structu
 
 ## 7. Sports Tracker: Outdoor Routes and Heatmaps
 
-![Sports Tracker App Store artwork of a night runner headlined The Tracker for All Your Sports](shot-sports-tracker-app-store "Screenshot: Sports Tracker listing on the Apple App Store, retrieved November 2026.")
+![Sports Tracker dashboard with progress, sleep, heart rate and a route map](shot-sports-tracker-app-store "Screenshot: Sports Tracker listing on the Apple App Store, captured December 2026.")
 
 Sports Tracker combines GPS recording with route discovery, heatmaps and GPX route files. It tracks running, hiking, cycling and many other activities, with weekly, monthly and yearly summaries.
 
