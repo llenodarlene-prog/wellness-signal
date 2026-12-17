@@ -130,4 +130,119 @@ return [
       return ['adequate_intake_g' => $ai, 'by_calories_g' => 14 * $o['kcal'] / 1000];
     },
   ],
+  'vo2-max' => [
+    'name' => 'VO2 Max Calculator', 'url' => '/vo2-max-calculator/',
+    'summary' => 'estimated VO2 max (mL/kg/min) from the distance run in the 12-minute Cooper test',
+    'inputs' => ['distance_m' => [800, 5500, 'meters covered in 12 minutes']],
+    'run' => fn(array $o): array => ['vo2_max' => ($o['distance_m'] - 504.9) / 44.73, 'distance_mi' => $o['distance_m'] / 1609.344],
+  ],
+  'caffeine-intake' => [
+    'name' => 'Caffeine Intake Calculator', 'url' => '/caffeine-intake-calculator/',
+    'summary' => 'caffeine range in mg from 12 oz servings (USDA values) plus label amounts, against the FDA 400 mg reference',
+    'inputs' => ['coffee' => [0, 50, '12 oz brewed coffee', 'default' => 0], 'black_tea' => [0, 50, '12 oz black tea', 'default' => 0], 'green_tea' => [0, 50, '12 oz green tea', 'default' => 0],
+      'soda' => [0, 50, '12 oz caffeinated soda', 'default' => 0], 'energy' => [0, 50, '12 oz energy drink', 'default' => 0], 'extra_mg' => [0, 5000, 'mg from labels', 'default' => 0]],
+    'run' => function (array $o) use ($bad): array {
+      $mg = ['coffee' => [113, 247], 'black_tea' => [71, 71], 'green_tea' => [37, 37], 'soda' => [23, 83], 'energy' => [41, 246]];
+      $lo = $hi = $o['extra_mg'];
+      foreach ($mg as $k => [$a, $b]) { $lo += $a * $o[$k]; $hi += $b * $o[$k]; }
+      if ($hi <= 0) $bad('Add at least one drink or a label amount.');
+      return ['caffeine_low_mg' => $lo, 'caffeine_high_mg' => $hi, 'over_400_mg' => $hi > 400];
+    },
+  ],
+  'caffeine-half-life' => [
+    'name' => 'Caffeine Half-Life Calculator', 'url' => '/caffeine-half-life-calculator/',
+    'summary' => 'caffeine left in the body after a number of hours, from the dose and a half-life (typically about 5 hours)',
+    'inputs' => ['dose_mg' => [1, 5000, 'dose mg'], 'hours' => [0, 72, 'hours since'], 'half_life_h' => [1, 15, 'half-life hours', 'default' => 5]],
+    'run' => fn(array $o): array => ['remaining_mg' => $o['dose_mg'] * 0.5 ** ($o['hours'] / $o['half_life_h']),
+      'hours_to_50_mg' => $o['dose_mg'] > 50 ? $o['half_life_h'] * log($o['dose_mg'] / 50, 2) : 0],
+  ],
+  'walking-time' => [
+    'name' => 'Walking Time Calculator', 'url' => '/walking-time-calculator/',
+    'summary' => 'minutes to walk a distance at a given speed, plus break minutes',
+    'inputs' => ['distance_km' => [0.01, 1000, 'distance km'], 'speed_kmh' => [0.5, 12, 'speed km/h', 'default' => 5], 'break_min' => [0, 1440, 'break minutes', 'default' => 0]],
+    'run' => fn(array $o): array => ['minutes' => $o['distance_km'] / $o['speed_kmh'] * 60 + $o['break_min']],
+  ],
+  'swim-pace' => [
+    'name' => 'Swim Pace Calculator', 'url' => '/swim-pace-calculator/',
+    'summary' => 'swim pace per 100 m and per 100 yd from a time and distance',
+    'inputs' => ['distance_m' => [1, 100000, 'distance meters'], 'time_seconds' => [1, 172800, 'time seconds']],
+    'run' => function (array $o) use ($bad): array {
+      $pm = $o['time_seconds'] / $o['distance_m'] * 100;
+      if ($pm < 40 || $pm > 600) $bad('Check the time and distance: that pace is outside the usual range.');
+      return ['seconds_per_100m' => $pm, 'seconds_per_100yd' => $o['time_seconds'] / ($o['distance_m'] / 0.9144) * 100];
+    },
+  ],
+  'mets' => [
+    'name' => 'METs Calculator', 'url' => '/mets-calculator/',
+    'summary' => 'MET-minutes, intensity band and optional calories (MET x kg x hours)',
+    'inputs' => ['met' => [1, 25, 'MET value'], 'minutes' => [0.1, 1440, 'minutes'], 'weight_kg' => [0, 400, 'weight kg (optional)', 'default' => 0]],
+    'run' => function (array $o): array {
+      $r = ['met_minutes' => $o['met'] * $o['minutes'], 'intensity' => $o['met'] < 3 ? 'light' : ($o['met'] < 6 ? 'moderate' : 'vigorous')];
+      if ($o['weight_kg'] > 0) $r['kcal'] = $o['met'] * $o['weight_kg'] * $o['minutes'] / 60;
+      return $r;
+    },
+  ],
+  'hiking-time' => [
+    'name' => 'Hiking Time Calculator', 'url' => '/hiking-time-calculator/',
+    'summary' => "hiking time by Naismith's rule: distance at a base pace plus 1 hour per 600 m of ascent, plus breaks",
+    'inputs' => ['distance_km' => [0.01, 500, 'distance km'], 'ascent_m' => [0, 20000, 'elevation gain m', 'default' => 0], 'pace_kmh' => [1, 8, 'base pace km/h', 'default' => 5], 'break_min' => [0, 1440, 'break minutes', 'default' => 0]],
+    'run' => function (array $o): array {
+      $flat = $o['distance_km'] / $o['pace_kmh'] * 60; $climb = $o['ascent_m'] / 600 * 60;
+      return ['minutes' => $flat + $climb + $o['break_min'], 'flat_minutes' => $flat, 'climb_minutes' => $climb];
+    },
+  ],
+  'heart-rate-recovery' => [
+    'name' => 'Heart Rate Recovery Calculator', 'url' => '/heart-rate-recovery-calculator/',
+    'summary' => 'one-minute heart rate recovery and whether it is at or under the 12 bpm research cut-off',
+    'inputs' => ['peak_bpm' => [60, 230, 'peak bpm'], 'after_bpm' => [40, 230, 'bpm one minute after stopping']],
+    'run' => function (array $o) use ($bad): array {
+      $r = $o['peak_bpm'] - $o['after_bpm'];
+      if ($r < 0) $bad('The one-minute heart rate is higher than the peak. Check the readings.');
+      return ['recovery_bpm' => $r, 'at_or_below_12' => $r <= 12];
+    },
+  ],
+  'sleep-efficiency' => [
+    'name' => 'Sleep Efficiency Calculator', 'url' => '/sleep-efficiency-calculator/',
+    'summary' => 'sleep efficiency % (time asleep / time in bed) against the NSF 85% marker',
+    'inputs' => ['time_in_bed_min' => [60, 1440, 'minutes in bed'], 'latency_min' => [0, 1440, 'minutes to fall asleep', 'default' => 0],
+      'waso_min' => [0, 1440, 'minutes awake after falling asleep', 'default' => 0], 'early_min' => [0, 1440, 'minutes awake before getting up', 'default' => 0]],
+    'run' => function (array $o) use ($bad): array {
+      $awake = $o['latency_min'] + $o['waso_min'] + $o['early_min'];
+      if ($awake >= $o['time_in_bed_min']) $bad('Time awake is longer than time in bed.');
+      $se = ($o['time_in_bed_min'] - $awake) / $o['time_in_bed_min'] * 100;
+      return ['sleep_efficiency_pct' => $se, 'minutes_asleep' => $o['time_in_bed_min'] - $awake, 'meets_nsf_85' => $se >= 85];
+    },
+  ],
+  'ftp' => [
+    'name' => 'Cycling FTP Calculator', 'url' => '/ftp-calculator/',
+    'summary' => 'functional threshold power from a 20-minute test (classic 95% or a level factor), optional W/kg',
+    'inputs' => ['watts_20min' => [50, 2500, '20-minute average watts'], 'level' => [0, 0, 'level', 'choices' => ['classic', 'recreational', 'trained', 'wellTrained', 'professional'], 'default' => 'classic'],
+      'weight_kg' => [0, 400, 'weight kg (optional)', 'default' => 0]],
+    'run' => function (array $o): array {
+      $f = ['classic' => 0.95, 'professional' => 0.96, 'wellTrained' => 0.95, 'trained' => 0.92, 'recreational' => 0.88][$o['level']];
+      $r = ['ftp_watts' => $o['watts_20min'] * $f, 'factor' => $f];
+      if ($o['weight_kg'] > 0) $r['watts_per_kg'] = $r['ftp_watts'] / $o['weight_kg'];
+      return $r;
+    },
+  ],
+  'safe-listening' => [
+    'name' => 'Safe Listening Time Calculator', 'url' => '/safe-listening-calculator/',
+    'summary' => 'weekly safe listening time at a sound level (WHO/ITU: 80 dB adults, 75 dB children for 40 h, halving every 3 dB)',
+    'inputs' => ['db' => [60, 110, 'sound level dB'], 'mode' => [0, 0, 'adult or child', 'choices' => ['adult', 'child'], 'default' => 'adult'], 'hours_per_week' => [0, 168, 'listening hours a week (optional)', 'default' => 0]],
+    'run' => function (array $o): array {
+      $safe = 40 / 2 ** (($o['db'] - ($o['mode'] === 'child' ? 75 : 80)) / 3);
+      $r = ['safe_hours_per_week' => $safe, 'safe_hours_per_day' => $safe / 7];
+      if ($o['hours_per_week'] > 0) $r['weekly_dose_pct'] = $o['hours_per_week'] / $safe * 100;
+      return $r;
+    },
+  ],
+  'swimming-laps' => [
+    'name' => 'Swimming Lap Calculator', 'url' => '/swimming-lap-calculator/',
+    'summary' => 'pool lengths needed to swim a distance in a 25 yd, 25 m or 50 m pool',
+    'inputs' => ['distance_m' => [1, 100000, 'distance meters'], 'pool' => [0, 0, 'pool', 'choices' => ['25yd', '25m', '50m']]],
+    'run' => function (array $o): array {
+      $L = $o['distance_m'] / ['25yd' => 25 * 0.9144, '25m' => 25, '50m' => 50][$o['pool']];
+      return ['lengths' => $L, 'round_trips' => $L / 2];
+    },
+  ],
 ];
