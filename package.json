@@ -14,6 +14,6 @@
     "verify": "npm run test:calc && npm run clean && npm run build && npm run check && npm run check:discoverability && npm run check:silos",
     "check:discoverability": "node scripts/check-discoverability.mjs",
     "check:silos": "node scripts/check-silos.mjs",
-    "test:calc": "node scripts/test-calcs.mjs"
+    "test:calc": "node scripts/test-calcs.mjs && node tests/mcp-calculators.test.mjs"
   }
 }
