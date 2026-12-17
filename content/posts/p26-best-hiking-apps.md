@@ -39,7 +39,7 @@ This table shows each app's main job and how it handles offline maps.
 
 ## 1. AllTrails: Best for Finding and Comparing Local Trails
 
-![AllTrails explore screen with nearby trail cards and a map button](shot-alltrails-app-store "Screenshot: AllTrails listing on the Apple App Store, captured December 2026.")
+![AllTrails trail details screen with distance, elevation gain and estimated time](shot-alltrails-app-store "Screenshot: AllTrails listing on the Apple App Store, captured December 2026.")
 
 AllTrails works like a search engine for trails. It combines a huge catalog of hiking, walking, running and cycling routes with community photos, reviews, filters and recorded activities.
 
@@ -67,7 +67,7 @@ Gaia makes most sense if you already read maps and want control over what they s
 
 ## 3. onX Backcountry: Best for 3D Terrain and Backcountry Layers
 
-![onX Backcountry App Store artwork with a 3D terrain map and hike, bike, ski and climb filters](shot-onx-backcountry-app-store "Screenshot: onX Backcountry listing on the Apple App Store, retrieved November 2026.")
+![onX Backcountry offline topographic map with saved waypoints](shot-onx-backcountry-app-store "Screenshot: onX Backcountry listing on the Apple App Store, captured December 2026.")
 
 onX Backcountry combines hiking and biking trails with 3D maps, offline downloads, route planning, slope data, recent satellite images and weather layers. It also includes climbing and ski routes, so it's broader than a hiking-only app.
 
@@ -81,7 +81,7 @@ The 3D and slope tools help when elevation and steepness drive your route choice
 
 ## 4. komoot: Best for Route Planning and Turn-by-Turn Directions
 
-![komoot offline navigation screen showing route distance and elevation](shot-komoot-app-store "Screenshot: komoot listing on the Apple App Store, captured December 2026.")
+![komoot route on Apple Watch marked available offline with a Navigate button](shot-komoot-app-store "Screenshot: komoot Apple Watch app, from the komoot listing on the Apple App Store, captured December 2026.")
 
 komoot is built for planning your own hiking, running and cycling routes. It shows distance, elevation, surface and difficulty, then gives you turn-by-turn voice directions.
 
@@ -95,7 +95,7 @@ komoot shines when you're building a route yourself instead of picking a fixed t
 
 ## 5. HiiKER: Best for Multi-Day Hiking Plans
 
-![HiiKER app topographic map with offline and 3D mode labels under the headline Plan, map and track your next hike](shot-hiiker-app-store "Screenshot: HiiKER listing on the Apple App Store, retrieved November 2026.")
+![HiiKER hike stats on Apple Watch with distance, elevation and speed](shot-hiiker-app-store "Screenshot: HiiKER Apple Watch app, from the HiiKER listing on the Apple App Store, captured December 2026.")
 
 HiiKER focuses on hiking and trekking. Its route planner can split a long route into several days. It also offers topographic maps from national and independent map providers in several countries.
 
@@ -109,7 +109,7 @@ The multi-day planner sets HiiKER apart from apps aimed at short local walks. It
 
 ## 6. Avenza Maps: Best for Official Maps and Custom Offline Files
 
-![Avenza Maps app showing an offline topographic map](shot-avenza-maps-app-store "Screenshot: Avenza Maps listing on the Apple App Store, retrieved November 2026.")
+![Avenza Maps GPS tracking screen with bearing, speed and distance over a topographic map](shot-avenza-maps-app-store "Screenshot: Avenza Maps app screen, cropped from the Avenza Maps listing on the Apple App Store, captured December 2026.")
 
 Avenza Maps works differently from the trail directories. It displays official maps with GPS positioning from publishers such as the National Park Service, US Forest Service and USGS. It also supports your own GeoPDF and GeoTIFF files.
 
@@ -123,7 +123,7 @@ Avenza is the pick when the map itself is what you care about. You can carry an 
 
 ## 7. FarOut: Best for Long-Distance Trail Guides
 
-![FarOut app listing long-distance trail guides including the Pacific Crest Trail](shot-farout-app-store "Screenshot: FarOut listing on the Apple App Store, retrieved November 2026.")
+![FarOut offline GPS map of a long-distance trail with waypoints](shot-farout-app-store "Screenshot: FarOut listing on the Apple App Store, captured December 2026.")
 
 FarOut is best known for long-distance hiking and backpacking guides. Its route packages include trail data, water sources, resupply points, campsites and other waypoints that matter on multi-day trips.
 

@@ -57,7 +57,7 @@ The useful comparison isn't free versus paid. It's who builds the plan, how prog
 
 ## 1. Hevy: Flexible Planning and a Strong Free Logger
 
-![Hevy workout screen with a list of saved routines](shot-hevy-app-store "Screenshot: Hevy listing on the Apple App Store, captured December 2026.")
+![Hevy Apple Watch app logging a bench press set with weight and reps](shot-hevy-app-store "Screenshot: Hevy Apple Watch app, from the Hevy listing on the Apple App Store, captured December 2026.")
 
 Hevy began as a straightforward lifting log. It has since added routine planning, social features and adaptive programming. The free version logs sets, reps, weight and RPE. It also handles supersets and special set types, tracks personal records, works offline and syncs across devices.
 
@@ -75,7 +75,7 @@ If you know your program, Hevy lets you build it as reusable routines. If you wa
 
 ## 2. Strong: Reusable Templates With Few Distractions
 
-![Strong app workout screen logging bench press and squat sets](shot-strong-app-store "Screenshot: Strong listing on the Apple App Store, retrieved November 2026.")
+![Strong workout screen logging deadlift sets with previous weights](shot-strong-app-store "Screenshot: Strong listing on the Apple App Store, captured December 2026.")
 
 Strong is closer to a digital training notebook than an automated coach. You create routines and log sets and reps. You can also track volume and estimated one-rep max, use rest timers, record supersets and add custom exercises.
 
@@ -95,7 +95,7 @@ Experienced lifters often like that. Beginners who want the app to tell them wha
 
 ## 3. Boostcamp: A Program Library and Logger in One Place
 
-![Boostcamp program builder screen editing a custom plan](shot-boostcamp-app-store "Screenshot: Boostcamp listing on the Apple App Store, captured December 2026.")
+![Boostcamp Apple Watch app logging a bench press set with weight and reps](shot-boostcamp-app-store "Screenshot: Boostcamp Apple Watch app, from the Boostcamp listing on the Apple App Store, captured December 2026.")
 
 Boostcamp's big draw is its library. It pairs a workout log with a large collection of strength, muscle-building and bodyweight programs. The App Store listing advertises more than 11,000 programs, including over 100 designed by coaches.
 
@@ -111,7 +111,7 @@ A library that big can also cause choice overload. If you want one simple templa
 
 ## 4. JEFIT: Detailed Records and a Large Exercise Database
 
-![JEFIT app logging dumbbell sets on iPhone and Apple Watch](shot-jefit-app-store "Screenshot: JEFIT listing on the Apple App Store, retrieved November 2026.")
+![JEFIT on Apple Watch logging a barbell deadlift set of 15 lbs for 8 reps](shot-jefit-app-store "Screenshot: JEFIT Apple Watch app, from the JEFIT listing on the Apple App Store, captured December 2026.")
 
 JEFIT has focused on detailed workout records for years. Today it combines custom routines, a large exercise library, analytics and an adaptive plan. The App Store listing describes more than 1,400 exercises with videos or animations. You also get set tags, supersets, rest timers, notes and progress photos.
 
@@ -129,7 +129,7 @@ The trade-off is density. Data fans will enjoy the charts. Someone who only want
 
 ## 5. Fitbod: Let the App Build the Session
 
-![Fitbod app push-day workout screen under the headline Smart Workouts Built for You](shot-fitbod-app-store "Screenshot: Fitbod listing on the Apple App Store, retrieved November 2026.")
+![Fitbod weekly set targets showing progress by muscle group](shot-fitbod-app-store "Screenshot: Fitbod listing on the Apple App Store, captured December 2026.")
 
 Fitbod works more like an adaptive coach than a blank log. It generates workouts from your goals, training history, equipment and exercise preferences. Then it adjusts future sessions based on what you log and edit.
 
@@ -149,7 +149,7 @@ It costs more than several logging-first apps. And if a coach already writes you
 
 ## 6. Alpha Progression: Progression Tips for Muscle Building
 
-![Alpha Progression app push workout with bench press and shoulder press sets](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on the Apple App Store, retrieved November 2026.")
+![Alpha Progression push-day program listing exercises with sets and reps](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on the Apple App Store, captured December 2026.")
 
 Alpha Progression draws a clear line between free and paid. The free version gives you unlimited logging, custom plans, a large exercise library, body measurements and data export, with no ads. Pro adds a plan generator, workout generator, progression recommendations, more charts and periodization features.
 
@@ -167,7 +167,7 @@ If owning your data matters to you, the free export option is a plus.
 
 ## 7. Caliber: A Generous Free Planner With Optional Coaching
 
-![Caliber workout logging screen with sets, reps and weights](shot-caliber-app-store "Screenshot: Caliber listing on the Apple App Store, captured December 2026.")
+![Caliber coach-designed Beginner's 4 Day Upper/Lower Strength workout](shot-caliber-app-store "Screenshot: Caliber listing on the Apple App Store, captured December 2026.")
 
 Caliber's free tier is unusually broad. You can create and track unlimited workouts, use more than 800 exercises and build personalized routines without paying. Apple Health integration and private workout groups are included.
 
@@ -181,7 +181,7 @@ The free version suits people who want to build their own training without hitti
 
 ## 8. StrongLifts: The Program Decided for You
 
-![StrongLifts app showing today’s 5x5 squat, bench press and barbell row workout](shot-stronglifts-app-store "Screenshot: StrongLifts listing on the Apple App Store, retrieved November 2026.")
+![StrongLifts on Apple Watch showing today's squat, bench press and barbell row workout](shot-stronglifts-app-store "Screenshot: StrongLifts Apple Watch app, from the StrongLifts listing on the Apple App Store, captured December 2026.")
 
 StrongLifts is the least general-purpose app here, which is exactly why some beginners like it. It's built around the 5x5 barbell system and its variations. The exercises, sets and progression are mostly decided for you.
 

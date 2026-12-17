@@ -34,7 +34,7 @@ We compared the options using each company's official pricing pages and announce
 
 WHOOP is a membership first. Its US plans are One at $199 a year, Peak at $239 and Life at $359. One and Peak include WHOOP 5.0 hardware, while Life comes with WHOOP MG for added heart-related features. The device comes with the membership, so you keep paying to keep using it.
 
-![WHOOP App Store listing showing recovery, strain and sleep scores](shot-whoop-app-store "Screenshot: WHOOP listing on the Apple App Store, retrieved November 2026.")
+![WHOOP sleep performance of 75% with hours, consistency and efficiency](shot-whoop-app-store "Screenshot: WHOOP app screen, cropped from the WHOOP listing on the Apple App Store, captured December 2026.")
 
 ## 1. Garmin CIRQA: The Closest Match Without a Fee
 

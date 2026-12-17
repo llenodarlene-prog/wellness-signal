@@ -44,7 +44,7 @@ WHOOP's US lineup has three annual tiers. The band comes with the membership.
 
 With Garmin, you usually buy the watch once and use the core Garmin Connect features with no ongoing fee.
 
-![WHOOP app home screen showing sleep at 80%, recovery at 85% and a strain score of 14.2](shot-whoop-app-store "Image: WHOOP on the App Store, November 2026.")
+![WHOOP sleep performance of 75% with hours, consistency and efficiency](shot-whoop-app-store "Screenshot: WHOOP app screen, cropped from the WHOOP listing on the Apple App Store, captured December 2026.")
 
 ## 2. Garmin Is Built Around the Watch
 

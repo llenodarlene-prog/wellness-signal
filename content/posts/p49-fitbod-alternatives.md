@@ -57,7 +57,7 @@ Strong doesn't write your program. It does make it quick to see what you lifted 
 
 **Choose Strong if** you run a set plan, such as a 5x5 barbell routine, and want minimal clutter.
 
-![Strong app workout screen logging bench press and squat sets](shot-strong-app-store "Screenshot: Strong listing on the Apple App Store, retrieved November 2026.")
+![Strong workout screen logging deadlift sets with previous weights](shot-strong-app-store "Screenshot: Strong listing on the Apple App Store, captured December 2026.")
 
 ## 3. Boostcamp: Follow a Program Instead of a Generator
 
@@ -65,7 +65,7 @@ Boostcamp takes a different approach from Fitbod. Instead of composing a fresh w
 
 **Choose Boostcamp if** you'd rather run a proven plan than get a new session every visit.
 
-![Boostcamp program builder screen editing a custom plan](shot-boostcamp-app-store "Screenshot: Boostcamp listing on the Apple App Store, captured December 2026.")
+![Boostcamp Apple Watch app logging a bench press set with weight and reps](shot-boostcamp-app-store "Screenshot: Boostcamp Apple Watch app, from the Boostcamp listing on the Apple App Store, captured December 2026.")
 
 ## 4. Alpha Progression: Best for Planned Progression
 
@@ -75,7 +75,7 @@ Pro adds the parts that overlap most with Fitbod: a plan and workout generator, 
 
 **Choose Alpha Progression if** you care about planned increases in load and volume more than daily variety.
 
-![Alpha Progression app push workout with bench press and shoulder press sets](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on the Apple App Store, retrieved November 2026.")
+![Alpha Progression push-day program listing exercises with sets and reps](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on the Apple App Store, captured December 2026.")
 
 ## Three-Year Cost: Fitbod vs Hevy
 

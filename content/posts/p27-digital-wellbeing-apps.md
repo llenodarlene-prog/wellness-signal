@@ -61,7 +61,7 @@ Opal is strongest if you want a structured daily schedule, not a single "block I
 
 ## 2. one sec: Best for Adding Friction Instead of Blocking
 
-![one sec App Store artwork showing time saved on Instagram, TikTok, Facebook and YouTube](shot-one-sec-app-store "Screenshot: one sec listing on the Apple App Store, retrieved November 2026.")
+![one sec prompt asking why you want to open Instagram](shot-one-sec-app-store "Screenshot: one sec app screen, cropped from the one sec listing on the Apple App Store, captured December 2026.")
 
 one sec is built around one idea: a pause before a distracting app opens. You get a moment to decide whether opening the app is intentional, instead of being blocked every time.
 
@@ -75,7 +75,7 @@ This suits people who don't want to quit social media entirely. The pause interr
 
 ## 3. ScreenZen: Best Free Customizable Option
 
-![ScreenZen rules screen with a bedtime app block](shot-screenzen-app-store "Screenshot: ScreenZen listing on the Apple App Store, captured December 2026.")
+![ScreenZen settings for social media apps with open limits and delays](shot-screenzen-app-store "Screenshot: ScreenZen listing on the Apple App Store, captured December 2026.")
 
 ScreenZen gives you several ways to cut back. You can add delays before opening, short access windows, daily goals, open limits, strict blocks and locked settings. Rules can differ by app, day and time.
 
@@ -89,7 +89,7 @@ It's unusually flexible for a free app. That makes it good for experimenting wit
 
 ## 4. Freedom: Best for Blocking Distractions Across Devices
 
-![Freedom app home screen with active and scheduled focus sessions](shot-freedom-app-store "Screenshot: Freedom listing on the Apple App Store, retrieved November 2026.")
+![Freedom recommended recurring focus sessions such as Focused Work and Better Sleep](shot-freedom-app-store "Screenshot: Freedom app screen, cropped from the Freedom listing on the Apple App Store, captured December 2026.")
 
 Freedom's big advantage is reach. It blocks apps and websites across phones, tablets and computers, with scheduled sessions that sync between devices.
 
@@ -127,7 +127,7 @@ US pricing is **$5.99 a month, $29.99 a year or $99.99 lifetime**. The annual pl
 
 ## 7. ClearSpace: Best for Accountability and Intentional Sessions
 
-![ClearSpace App Store artwork headlined eliminate compulsive phone use with a five-minute session prompt](shot-clearspace-app-store "Screenshot: ClearSpace listing on the Apple App Store, retrieved November 2026.")
+![ClearSpace challenges list with pushups, squats, steps and deep breath](shot-clearspace-app-store "Screenshot: ClearSpace listing on the Apple App Store, captured December 2026.")
 
 ClearSpace focuses on interrupting impulsive app use with limits, pauses, schedules and accountability. You pick your distracting apps and set deliberate windows for opening them.
 
