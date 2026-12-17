@@ -11,9 +11,11 @@ export const slugify = text => text.toLowerCase().replace(/&/g, 'and').replace(/
 
 export const inline = text => {
   let html = esc(text);
-  html = html.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, href) => {
+  // [label](https://...){sponsored} marks a paid link: rel="sponsored" per Google's link spam policy.
+  html = html.replace(/\[([^\]]+)\]\(([^)\s]+)\)(\{sponsored\})?/g, (_, label, href, paid) => {
     const external = /^https?:\/\//.test(href);
-    return `<a href="${href}"${external ? ' rel="noopener" target="_blank"' : ''}>${label}</a>`;
+    if (paid && !external) throw new Error(`{sponsored} only applies to external links: ${href}`);
+    return `<a href="${href}"${external ? ` rel="${paid ? 'sponsored noopener' : 'noopener'}" target="_blank"` : ''}>${label}</a>`;
   });
   html = html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   html = html.replace(/(^|[^*])\*(?!\s)(.+?)\*(?!\*)/g, '$1<em>$2</em>');
@@ -21,7 +23,7 @@ export const inline = text => {
   return html;
 };
 
-export const plain = text => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*`]/g, '');
+export const plain = text => text.replace(/\[([^\]]+)\]\([^)]+\)(\{sponsored\})?/g, '$1').replace(/[*`]/g, '');
 
 const splitRow = line => line.trim().replace(/^\||\|$/g, '').split('|').map(cell => cell.trim());
 
@@ -80,9 +82,10 @@ export const toBlocks = markdown => {
       continue;
     }
     // Image line: ![alt text](image-name "Caption"), one per paragraph.
-    const img = line.trim().match(/^!\[([^\]]*)\]\(([a-z0-9-]+)(?:\s+"([^"]*)")?\)$/);
+    // Video line: !video[alt text](name "Caption"), uses assets/video/name.mp4 with poster assets/images/name.webp.
+    const img = line.trim().match(/^!(video)?\[([^\]]*)\]\(([a-z0-9-]+)(?:\s+"([^"]*)")?\)$/);
     if (img) {
-      blocks.push({ type: 'img', alt: img[1], src: img[2], caption: img[3] || '' });
+      blocks.push({ type: 'img', video: Boolean(img[1]), alt: img[2], src: img[3], caption: img[4] || '' });
       i += 1;
       continue;
     }

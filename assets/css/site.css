@@ -866,7 +866,7 @@ table { width: 100%; border-collapse: collapse; }
 
 /* Product screenshots in articles */
 .post-shot { margin: 22px 0 26px; }
-.post-shot img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--ws-sage-soft); box-shadow: 0 18px 40px -30px rgba(18, 63, 47, .55); background: var(--ws-white); }
+.post-shot img, .post-shot video { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--ws-sage-soft); box-shadow: 0 18px 40px -30px rgba(18, 63, 47, .55); background: var(--ws-white); }
 .post-shot figcaption { margin-top: 8px; font-size: 14px; color: var(--ws-muted); }
 
 /* FAQ illustrations: sleep hours scale and night of cycles */
