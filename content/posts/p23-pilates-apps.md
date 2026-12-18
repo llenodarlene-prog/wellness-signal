@@ -55,7 +55,7 @@ The price makes most sense if Pilates is your main training, especially with a r
 
 ## 2. Pilatesology: Best for Classical Pilates
 
-![Pilatesology class video screen with an up-next list](shot-pilatesology-app-store "Screenshot: Pilatesology listing on the Apple App Store, captured December 2026.")
+![Pilatesology class video screen with an up-next list](shot-pilatesology-app-store "Screenshot: Pilatesology app screen, cropped from the Pilatesology listing on the Apple App Store, captured December 2026.")
 
 Pilatesology positions itself around classical Pilates rather than a fitness hybrid. The library includes mat and reformer work, structured progressions and material for students and teachers.
 
