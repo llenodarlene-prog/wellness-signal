@@ -52,13 +52,13 @@ Garmin watches are designed to show you information while you train. Depending o
 
 WHOOP removes the screen on purpose. You check everything in the app afterward.
 
+![Garmin Connect home screen with today's run and sleep score](shot-garmin-connect-app-store "Screenshot: Garmin Connect app screen, cropped from the Garmin Connect listing on Google Play, captured December 2026.")
+
 ## 3. WHOOP Keeps Recovery Simple
 
 WHOOP boils your day down to three scores: Strain, Sleep and Recovery. They're easy to read at a glance.
 
 Garmin spreads similar ideas across several metrics. It says Training Readiness is driven mainly by last night's sleep and how much recovery your recent activities still need. Training load, HRV status, stress and earlier sleep also feed in. Body Battery shifts through the day with activity, stress and rest. Garmin gives more context around your workouts. WHOOP is quicker to read.
-
-![Garmin Connect home screen with today's run and sleep score](shot-garmin-connect-app-store "Screenshot: Garmin Connect app screen, cropped from the Garmin Connect listing on Google Play, captured December 2026.")
 
 ## 4. Sensors Are Tested, Recovery Scores Aren't
 
