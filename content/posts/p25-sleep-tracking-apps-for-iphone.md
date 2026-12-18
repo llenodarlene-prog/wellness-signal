@@ -46,7 +46,7 @@ That matters because many apps show neat stage charts and scores. They can revea
 
 ## 1. Sleep Cycle: Best for Phone-Only Tracking Plus a Smart Alarm
 
-![Sleep Cycle sleep score of 87 on Apple Watch](shot-sleep-cycle-app-store "Screenshot: Sleep Cycle Apple Watch app, from the Sleep Cycle listing on the Apple App Store, captured December 2026.")
+![Sleep Cycle sound recording chart flagging talking, coughing and snoring](shot-sleep-cycle-phone "Screenshot: Sleep Cycle listing on Google Play, captured December 2026.")
 
 Sleep Cycle tracks from your bedside without a wearable. It uses sound analysis or the phone's motion sensor to estimate your night. Its smart alarm aims to wake you during a lighter stretch of sleep.
 
@@ -92,7 +92,7 @@ Its validation claims apply to its technology under study conditions. They don't
 
 ## 4. Pillow: Best If You Switch Between iPhone and Apple Watch
 
-![Pillow sleep stages chart on Apple Watch](shot-pillow-app-store "Screenshot: Pillow Apple Watch app, from the Pillow listing on the Apple App Store, captured December 2026.")
+![Pillow list of overnight sound recordings such as snoring and talking](shot-pillow-phone "Screenshot: Pillow app screen, cropped from the Pillow listing on the Apple App Store, captured December 2026.")
 
 Pillow works on iPhone, iPad and Apple Watch, so it sits between phone-only and watch-first trackers. It offers stage estimates, a smart alarm, trends, heart rate data when available and audio recording of night sounds.
 
@@ -106,7 +106,7 @@ Pillow helps if you sometimes wear your watch to bed and sometimes don't. That f
 
 ## 5. Sleepzy: Best for a Smart Alarm With Phone-Based Estimates
 
-![Sleepzy sleep quality of 86% on Apple Watch](shot-sleepzy-app-store "Screenshot: Sleepzy Apple Watch app, from the Sleepzy listing on the Apple App Store, captured December 2026.")
+![Sleepzy insights listing positive and negative sleep patterns](shot-sleepzy-phone "Screenshot: Sleepzy app screen, cropped from the Sleepzy listing on the Apple App Store, captured December 2026.")
 
 Sleepzy pairs a sleep tracker with a smart alarm, sleep sounds and morning stats. It uses the phone's sensors and microphone, and it can record night sounds if you allow it.
 
@@ -116,7 +116,7 @@ Premium adds fuller reports and removes limits and ads. The App Store shows seve
 
 ## 6. SleepWatch: Best for Reports and Coaching
 
-![SleepWatch sleep report on Apple Watch showing 7 hours 15 minutes of sleep](shot-sleepwatch-app-store "Screenshot: SleepWatch Apple Watch app, from the SleepWatch listing on the Apple App Store, captured December 2026.")
+![SleepWatch recorded sleep sounds plotted over a night](shot-sleepwatch-phone "Screenshot: SleepWatch app screen, cropped from the SleepWatch listing on the Apple App Store, captured December 2026.")
 
 SleepWatch can run from your iPhone or with an Apple Watch. The phone-only route gives you a report and sound features. Adding a watch brings more sensor data.
 

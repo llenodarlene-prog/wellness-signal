@@ -61,7 +61,7 @@ It's one of the more polished choices if you'd rather log from your wrist than o
 
 ## 2. Waterllama: Best for Gamified Reminders
 
-![Waterllama hydration ring on Apple Watch at 34 oz](shot-waterllama-app-store "Screenshot: Waterllama Apple Watch app, from the Waterllama listing on the Apple App Store, captured December 2026.")
+![Waterllama healthy challenges such as cutting caffeine and sugar](shot-waterllama-phone "Screenshot: Waterllama listing on the Apple App Store, captured December 2026.")
 
 Waterllama turns hydration into a character-based habit game. The free version gives you tracking, reminders and some drink types. Premium adds a much bigger character library, more drinks, custom beverages and extra challenges.
 
@@ -99,7 +99,7 @@ This is about motivation more than precision. If keeping a virtual plant alive m
 
 ## 5. My Water: Best for Basic Reminders and Graphs
 
-![My Water daily progress on Apple Watch at 53% of a 1.5 liter goal](shot-my-water-app-store "Screenshot: My Water Apple Watch app, from the My Water listing on the Apple App Store, captured December 2026.")
+![My Water achievement badge for logging the first glass of water](shot-my-water-phone "Screenshot: My Water listing on the Apple App Store, captured December 2026.")
 
 My Water offers reminders, metric and ounce units, graphs, Apple Watch support and Apple Health sync. It suggests a daily intake but notes that activity, climate and health can change what you need.
 

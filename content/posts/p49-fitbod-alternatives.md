@@ -65,7 +65,7 @@ Boostcamp takes a different approach from Fitbod. Instead of composing a fresh w
 
 **Choose Boostcamp if** you'd rather run a proven plan than get a new session every visit.
 
-![Boostcamp Apple Watch app logging a bench press set with weight and reps](shot-boostcamp-app-store "Screenshot: Boostcamp Apple Watch app, from the Boostcamp listing on the Apple App Store, captured December 2026.")
+![Boostcamp program library listing coach-made programs such as GZCLP](shot-boostcamp-app-store "Image: Boostcamp program library, from Boostcamp, captured December 2026.")
 
 ## 4. Alpha Progression: Best for Planned Progression
 

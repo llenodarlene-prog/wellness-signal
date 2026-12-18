@@ -95,7 +95,7 @@ Experienced lifters often like that. Beginners who want the app to tell them wha
 
 ## 3. Boostcamp: A Program Library and Logger in One Place
 
-![Boostcamp Apple Watch app logging a bench press set with weight and reps](shot-boostcamp-app-store "Screenshot: Boostcamp Apple Watch app, from the Boostcamp listing on the Apple App Store, captured December 2026.")
+![Boostcamp program library listing coach-made programs such as GZCLP](shot-boostcamp-app-store "Image: Boostcamp program library, from Boostcamp, captured December 2026.")
 
 Boostcamp's big draw is its library. It pairs a workout log with a large collection of strength, muscle-building and bodyweight programs. The App Store listing advertises more than 11,000 programs, including over 100 designed by coaches.
 
@@ -111,7 +111,7 @@ A library that big can also cause choice overload. If you want one simple templa
 
 ## 4. JEFIT: Detailed Records and a Large Exercise Database
 
-![JEFIT on Apple Watch logging a barbell deadlift set of 15 lbs for 8 reps](shot-jefit-app-store "Screenshot: JEFIT Apple Watch app, from the JEFIT listing on the Apple App Store, captured December 2026.")
+![JEFIT My Plans screen showing a day 1 upper body strength workout](shot-jefit-app-store "Image: JEFIT workout plan screen, from JEFIT, captured December 2026.")
 
 JEFIT has focused on detailed workout records for years. Today it combines custom routines, a large exercise library, analytics and an adaptive plan. The App Store listing describes more than 1,400 exercises with videos or animations. You also get set tags, supersets, rest timers, notes and progress photos.
 

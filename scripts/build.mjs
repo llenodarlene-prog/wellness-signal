@@ -146,6 +146,12 @@ setImageRenderer(({ alt, src, caption, video }) => {
   return `<figure class="post-shot${h >= w * 0.9 ? ' is-portrait' : ''}"><img src="/assets/images/${src}.webp" srcset="/assets/images/${src}-800.webp 800w, /assets/images/${src}.webp ${w}w" sizes="${h >= w * 0.9 ? '(max-width: 400px) 90vw, 340px' : '(max-width: 860px) 100vw, 760px'}" width="${w}" height="${h}" alt="${esc(alt)}" loading="lazy" decoding="async">${caption ? `<figcaption>${mdInline(caption)}</figcaption>` : ''}</figure>`;
 });
 
+// Every inline image in a post shows at the same width: if the post has any tall
+// (phone) screenshot, wide images use the compact portrait width too. Videos are left alone.
+const sameShotWidth = (html, rest = '') => ((html + rest).includes('post-shot is-portrait')
+  ? html.replace(/<figure class="post-shot"><img([^>]*?) sizes="[^"]*"/g, '<figure class="post-shot is-portrait"><img$1 sizes="(max-width: 400px) 90vw, 340px"')
+  : html);
+
 const navItems = [
   ...categories.map(category => ({ href: path(category.slug), label: category.name })),
   { href: '/about/', label: 'About' },
@@ -713,8 +719,8 @@ ${header({ slug: post.category })}
       <ol>${toc.map(section => `<li><a href="#${section.id}">${esc(section.title)}</a></li>`).join('')}</ol>
     </aside>
     <article class="prose">
-      <div class="post-intro">${unlinkScheduled(post.intro.map(block => renderBlock(block, charts, calculators)).join('\n'))}</div>
-      ${unlinkScheduled(body)}
+      <div class="post-intro">${unlinkScheduled(sameShotWidth(post.intro.map(block => renderBlock(block, charts, calculators)).join('\n'), body))}</div>
+      ${unlinkScheduled(sameShotWidth(body, post.intro.map(block => renderBlock(block, charts, calculators)).join('\n')))}
     </article>
   </div>
   ${related.length ? `<section class="section tone-white related"><div class="wrap"><div class="section-head"><span class="eyebrow">Keep reading</span><h2>More From Wellness Signal</h2></div>${postGrid(related)}</div></section>` : ''}
