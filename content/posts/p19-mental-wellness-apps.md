@@ -82,7 +82,7 @@ The App Store listing mentions research done with the app. Read those figures as
 
 ## 2. Headspace: Meditation, Sleep and Optional Human Support
 
-![Headspace breathing exercise on Apple Watch](shot-headspace-app-store "Screenshot: Headspace Apple Watch app, from the Headspace listing on the Apple App Store, captured December 2026.")
+![Headspace guided meditation for calming everyday anxiety](shot-headspace-phone "Screenshot: Headspace app screen, cropped from the Headspace listing on Google Play, captured December 2026.")
 
 Headspace is now much more than a meditation timer. The app includes over 500 guided meditations, sleep content, breathing exercises, movement and progress tracking. It also has Ebb, an AI companion. Coaching and therapy are available too, but they're separate services with their own pricing and eligibility rules.
 
@@ -148,7 +148,7 @@ It's also free. The trade-off is scope. This isn't a meditation catalog, a thera
 
 ## 6. Daylio: Mood Tracking With Very Little Typing
 
-![Daylio mood picker on Apple Watch asking How are you?](shot-daylio-app-store "Screenshot: Daylio Apple Watch app, from the Daylio listing on the Apple App Store, captured December 2026.")
+![Daylio activity picker for tagging sleep, social and hobby activities](shot-daylio-phone "Screenshot: Daylio listing on Google Play, captured December 2026.")
 
 Daylio keeps things simple. You pick a mood, tap the activities that shaped your day and add a note if you want. Over time, the app turns those entries into charts and calendars that show patterns.
 

@@ -56,7 +56,7 @@ The core app is free, with a paid Flo Premium plan for more features.
 
 **Choose Flo if** you want reminders and insights, and you'll turn on Anonymous Mode.
 
-![Flo watch app showing days until next period](shot-flo-app-store "Screenshot: Flo Wear OS watch app, from the Flo listing on Google Play, captured December 2026.")
+![Flo suggested content for managing perimenopause symptoms](shot-flo-phone "Screenshot: Flo listing on the Apple App Store, captured December 2026.")
 
 ## 4. Drip: Your Data Never Leaves Your Phone
 
