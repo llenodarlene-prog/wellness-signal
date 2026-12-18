@@ -126,8 +126,6 @@ Premium includes personal coaching, richer reports and a smart alarm. The US pri
 
 ## 7. Sleep Time: Best for a Simple Smart Alarm
 
-![Sleep Time App Store artwork of a phone alarm headlined Sleep Better and Wake Up More Refreshed](shot-sleep-time-app-store "Screenshot: Sleep Time listing on the Apple App Store, retrieved November 2026.")
-
 Sleep Time uses a phone placed on your bed to estimate sleep cycles and offer a smart wake-up window. It also includes sleep sounds, daily and long-term graphs, history and Apple Health support.
 
 The basic app is free. Premium adds more soundscapes and advanced reports.
