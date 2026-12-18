@@ -81,7 +81,7 @@ The 3D and slope tools help when elevation and steepness drive your route choice
 
 ## 4. komoot: Best for Route Planning and Turn-by-Turn Directions
 
-![komoot route on Apple Watch marked available offline with a Navigate button](shot-komoot-app-store "Screenshot: komoot Apple Watch app, from the komoot listing on the Apple App Store, captured December 2026.")
+![komoot route types for hiking, running, cycling and gravel riding](shot-komoot-phone "Screenshot: komoot listing on the Apple App Store, captured December 2026.")
 
 komoot is built for planning your own hiking, running and cycling routes. It shows distance, elevation, surface and difficulty, then gives you turn-by-turn voice directions.
 
@@ -95,7 +95,7 @@ komoot shines when you're building a route yourself instead of picking a fixed t
 
 ## 5. HiiKER: Best for Multi-Day Hiking Plans
 
-![HiiKER hike stats on Apple Watch with distance, elevation and speed](shot-hiiker-app-store "Screenshot: HiiKER Apple Watch app, from the HiiKER listing on the Apple App Store, captured December 2026.")
+![HiiKER features for discovering hikes, recording routes and importing GPX files](shot-hiiker-phone "Screenshot: HiiKER listing on the Apple App Store, captured December 2026.")
 
 HiiKER focuses on hiking and trekking. Its route planner can split a long route into several days. It also offers topographic maps from national and independent map providers in several countries.
 

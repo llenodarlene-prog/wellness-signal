@@ -55,7 +55,7 @@ With a paired Fitbit or Pixel Watch, Google Health tracks steps, calories, dista
 
 Google Health Premium starts at $9.99 a month and adds personalized coaching built with Google's Gemini AI. New users get a 3-month free trial.
 
-![Google Health (Fitbit) watch app showing cardio heart rate, steps and calories](shot-google-health-app-store "Screenshot: Google Health (Fitbit) Wear OS watch app, from the Google Health (Fitbit) listing on Google Play, captured December 2026.")
+![Google Health (Fitbit) today screen with steps, readiness and sleep](shot-google-health-phone "Screenshot: Google Health (Fitbit) app screen, cropped from the Google Health (Fitbit) listing on Google Play, captured December 2026.")
 
 ## 4. Heart Rate Accuracy Depends on the Device
 

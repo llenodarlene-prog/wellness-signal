@@ -53,7 +53,7 @@ Search results often mix free trackers, paid coaching services and device compan
 
 ## 1. Nike Run Club: Guided Runs Without a Subscription
 
-![Nike Run Club watch app timing a run](shot-nike-run-club-app-store "Screenshot: Nike Run Club Wear OS watch app, from the Nike Run Club listing on Google Play, captured December 2026.")
+![Nike Run Club activity screen with weekly miles, pace and recent runs](shot-nike-run-club-phone "Screenshot: Nike Run Club app screen, cropped from the Nike Run Club listing on the Apple App Store, captured December 2026.")
 
 Nike Run Club stands out because its core experience isn't built around a paid tier. It combines GPS tracking with Guided Runs, coaching prompts and plans for goals from getting started to 5K, 10K, half marathon and marathon.
 
@@ -71,7 +71,7 @@ The trade-off is focus. It's built for running, so it's less useful if you want 
 
 ## 2. Strava: Social Motivation and a Multi-Sport History
 
-![Strava run in progress on Apple Watch with time, split pace, distance and heart rate](shot-strava-app-store "Screenshot: Strava Apple Watch app, from the Strava listing on the Apple App Store, captured December 2026.")
+![Strava sport picker over a route heatmap for logging a workout](shot-strava-phone "Screenshot: Strava listing on the Apple App Store, captured December 2026.")
 
 Strava is broader than a running app. It records runs alongside rides, hikes, strength sessions and dozens of other activities. Then it puts that history inside a social network where you follow athletes, share workouts and join challenges.
 
@@ -103,7 +103,7 @@ The free tier is less compelling if you mainly want a detailed race plan, becaus
 
 ## 4. adidas Running: For Runners Who Track Other Sports Too
 
-![adidas Running watch app showing duration, distance and heart rate during a run](shot-adidas-running-app-store "Screenshot: adidas Running Wear OS watch app, from the adidas Running listing on Google Play, captured December 2026.")
+![adidas Running tracking a run with time, distance and a route map](shot-adidas-running-phone "Screenshot: adidas Running listing on the Apple App Store, captured December 2026.")
 
 adidas Running tracks running, walking, cycling and many other sports. You get GPS, live stats, activity summaries and community challenges. The current listing presents it as a broad fitness tracker rather than a running-only tool.
 
