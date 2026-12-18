@@ -75,7 +75,7 @@ This suits people who don't want to quit social media entirely. The pause interr
 
 ## 3. ScreenZen: Best Free Customizable Option
 
-![ScreenZen settings for social media apps with open limits and delays](shot-screenzen-app-store "Screenshot: ScreenZen listing on the Apple App Store, captured December 2026.")
+![ScreenZen settings for social media apps with open limits and delays](shot-screenzen-app-store "Screenshot: ScreenZen app screen, cropped from the ScreenZen listing on the Apple App Store, captured December 2026.")
 
 ScreenZen gives you several ways to cut back. You can add delays before opening, short access windows, daily goals, open limits, strict blocks and locked settings. Rules can differ by app, day and time.
 
