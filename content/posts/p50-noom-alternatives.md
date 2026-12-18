@@ -56,7 +56,7 @@ Its listing puts several handy tools behind Premium: the barcode scanner, photo 
 
 **Choose Lose It! if** you want a simple, self-directed calorie budget.
 
-![Lose It! App Store listing showing meal logging and a daily calorie budget](shot-lose-it-app-store "Screenshot: Lose It! listing on the Apple App Store, retrieved November 2026.")
+![Lose It! food log with a daily calorie budget and breakfast entries](shot-lose-it-app-store "Screenshot: Lose It! listing on the Apple App Store, captured December 2026.")
 
 ## 3. Cronometer: Best for Nutrient Detail
 
