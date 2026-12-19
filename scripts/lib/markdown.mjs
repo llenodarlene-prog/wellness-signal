@@ -135,6 +135,8 @@ export const renderBlock = (block, charts = {}, calcs = {}) => {
     if (marker) return renderChart(charts[marker[1]], marker[1]);
     const calc = block.text.match(/^\{\{calc:([a-z0-9-]+)\}\}$/);
     if (calc) return renderCalculator(calcs[calc[1]], calc[1]);
+    // {{sponsored}} on its own line: visible label under a paid listing's heading.
+    if (block.text === '{{sponsored}}') return '<p class="sponsored-label">Sponsored</p>';
   }
   switch (block.type) {
     case 'h': return `<h${block.level}>${inline(block.text)}</h${block.level}>`;

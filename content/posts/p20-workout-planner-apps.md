@@ -10,6 +10,7 @@ slug: workout-planner-apps
 image: gym-bench-phone-dumbbells
 image_alt: A woman resting on a gym bench checks a workout plan on her phone beside a dumbbell rack
 published: 2026-11-06
+updated: 2026-12-19
 role: supporting
 draft: false
 ---
@@ -20,7 +21,7 @@ Some fitness apps tell you which video to play. Workout planner apps do somethin
 
 Search results often blur that line. If you already run a four-day upper/lower split, you may only need a fast logger with saved routines. If you're new to lifting, you may want an app that hands you a program and raises the weights for you. Others want the app to build each session from their equipment and recent training.
 
-We compared ten current apps around those three needs. We used official product pages, US App Store listings and current prices. We didn't test the apps hands-on, so we don't score things like "smoothest interface."
+We compared ten current apps around those three needs. We used official product pages, US App Store listings and current prices. We didn't test the apps hands-on, so we don't score things like "smoothest interface." For Gym Life, we also watched a screen recording of the app, which is not the same as testing it. Gym Life paid for the tenth listing in this guide. Its position reflects that agreement.
 
 ## Quick Comparison: Planner, Logger or Adaptive Coach?
 
@@ -37,9 +38,11 @@ The table sorts each app by who does the planning: you, a ready-made program or 
 | Caliber | Generous free routine builder | Yes | Plus from $12/mo or $72/yr | Free manual plans, paid coach plans |
 | StrongLifts | Beginner barbell program | Trial | $11.99/mo or $59.99/yr | Fixed 5x5 progression |
 | Liftin' | Apple users who want progression rules | 5 workouts a month | $2.99/mo, $24.99/yr, $99.99 lifetime | Custom and built-in plans |
-| Gym Life | Weekly planning with Apple Watch and Wear OS apps | Yes, with a routine limit | Elite $59.99/yr; monthly price shown in app | Manual or AI-generated |
+| Gym Life · Sponsored | Weekly planning with Apple Watch and Wear OS apps | Yes, with a routine limit | Elite $59.99/yr; monthly price shown in app | Manual or AI-generated |
 
 *Prices were checked against official sources and US App Store listings in early November 2026. Promotions and older legacy prices may differ.*
+
+*We checked Gym Life separately in December 2026. The US App Store lists Gym Life Elite at $59.99 a year.*
 
 ## How We Compared Workout Planner Apps
 
@@ -217,11 +220,13 @@ The obvious limit is platform. Android users will need another app.
 
 ## 10. Gym Life: Weekly Planning With Watch Apps on Both Platforms
 
+{{sponsored}}
+
 !video[Gym Life on iPad showing a beginner routine, the My Week planner and the exercise library](shot-gym-life-demo "Screen recording: Gym Life on iPad, captured December 2026. Sponsored.")
 
 Gym Life lets you build routines by hand or answer six questions and have its AI generator draft one. Sets can be supersets, circuits, drop sets, max-rep or AMRAP sets, with a custom rest time for each exercise. The library lists 472 exercises, and more than 450 of them are animated.
 
-It runs on iPhone, iPad, Apple Watch, Android and Wear OS. The Apple Watch app works without your iPhone nearby, the app works offline and an account is optional. Workouts sync with Strava, Apple Health and Health Connect. The developer reports more than 2 million downloads since 2015, and the app holds a 4.6 average from about 2,800 US App Store ratings.
+It runs on iPhone, iPad, Apple Watch, Android and Wear OS, with a watch app on both Apple Watch and Wear OS for following sets and rest times. The Apple Watch app works without your iPhone nearby, the app works offline and an account is optional. Workouts sync with Strava, Apple Health and Health Connect. The developer reports more than 2 million downloads since 2015, and the app holds a 4.6 average from about 2,800 US App Store ratings.
 
 ### Planning and Progression
 
@@ -229,9 +234,9 @@ The My Week screen asks which days you train and reminds you on days you haven't
 
 **Best fit:** Lifters who want a weekly planner and a full watch app on Apple Watch and Wear OS.
 
-**Free limit:** A limited number of routines. The developer doesn't publish the exact number.
+**Free limit:** Planning and logging are free with a limited number of routines. The developer doesn't publish the exact number. Saving plans made by the AI Workout Generator, unlimited routines and heart rate on Apple Watch need Elite.
 
-**Elite price:** $59.99 a year in the US App Store, with a free trial. The monthly price is shown in the app and can vary by region. [Visit Gym Life](https://gymlifeapp.com){sponsored}
+**Elite price:** $59.99 a year in the US App Store. A monthly plan is also listed with a free trial. Its price is shown in the app and can vary by region. [Visit Gym Life](https://gymlifeapp.com){sponsored}
 
 ## Which Workout Planner Fits Your Training Style?
 
@@ -244,8 +249,8 @@ Start with how much planning you want the app to do. Then compare the apps that 
 | You want the app to generate workouts | Fitbod, Hevy Trainer, Alpha Progression Pro |
 | You want a strong free routine builder | Caliber, Hevy, Alpha Progression |
 | You're starting barbell training | StrongLifts |
-| You train mostly from Apple Watch | Liftin', Hevy, Strong, Gym Life |
-| You train from a Wear OS watch | Hevy, Gym Life |
+| You train mostly from Apple Watch | Liftin', Hevy, Strong, Gym Life (sponsored) |
+| You train from a Wear OS watch | Hevy, Gym Life (sponsored) |
 | You want to keep and export your data | Alpha Progression, Liftin' |
 
 The planner-versus-logger split matters more than any overall ranking. If a coach writes your program, automatic generation adds little. If you have no idea what to train on Tuesday, a beautiful logger with an empty routine screen won't help.
@@ -287,7 +292,7 @@ Strong, Hevy and Liftin' are good places to start, because saved custom routines
 
 ### Do Workout Planner Apps Work With Apple Watch?
 
-Many do. Hevy, Strong, Fitbod, JEFIT, StrongLifts and Liftin' all document Apple Watch support, though depth varies. Liftin' is the most Apple-focused, while Hevy also supports Wear OS for Android users.
+Many do. Hevy, Strong, Fitbod, JEFIT, StrongLifts and Liftin' all document Apple Watch support, though depth varies. Liftin' is the most Apple-focused, while Hevy and Gym Life (sponsored) also support Wear OS for Android users.
 
 ### Can a Workout Planner App Replace a Personal Trainer?
 
@@ -315,5 +320,6 @@ Not fully. An app can organize exercises, record progress and automate parts of 
 - [Liftin' press kit and pricing](https://liftinapp.co/press/)
 - [Liftin' on the App Store](https://apps.apple.com/us/app/liftin-gym-workout-tracker/id1445041669)
 - [Gym Life on the App Store](https://apps.apple.com/us/app/id1039370458)
+- [Gym Life on Google Play](https://play.google.com/store/apps/details?id=com.gymlife.nicolaeusebi.gymlife)
 
 *Features and prices change. We did not test these apps hands-on, and we haven't treated company-reported download counts, ratings or marketing claims as independent evidence.*
