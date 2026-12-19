@@ -1,8 +1,8 @@
 ---
 type: Blog
-title: "Fitbod Alternatives: 4 Strength Apps Compared by Price and Free Tier"
+title: "Fitbod Alternatives: 5 Strength Apps Compared by Price and Free Tier"
 seo_title: Fitbod Alternatives Compared by Price and Free Tier
-description: Compare Fitbod alternatives Hevy, Strong, Boostcamp and Alpha Progression by free-tier limits, progression tools and yearly price.
+description: Compare Fitbod alternatives Hevy, Strong, Boostcamp, Alpha Progression and Polaris Health by free-tier limits, progression tools and yearly price.
 primary_keyword: fitbod alternatives
 keywords: fitbod alternatives, apps like fitbod, fitbod free alternative, hevy vs fitbod, strength training app
 category: fitness
@@ -15,11 +15,11 @@ role: supporting
 draft: false
 ---
 
-# Fitbod Alternatives: 4 Strength Apps Compared by Price and Free Tier
+# Fitbod Alternatives: 5 Strength Apps Compared by Price and Free Tier
 
 Choosing between Fitbod alternatives starts with which part of Fitbod you actually use. Fitbod builds each workout for you from your equipment, goals and training history. Some people want that. Others already follow a program and just need a fast place to log sets, reps and weight. Those are two different jobs, and the apps below split along that line.
 
-We compared four popular options using each publisher's own pricing and feature pages, checked in November 2026. We didn't run a hands-on test, and none of these apps paid to be included.
+We compared five options using each publisher's own pricing and feature pages, checked in November and December 2026. We didn't run a hands-on test. Polaris Health is a paid placement. The other four alternatives were selected editorially.
 
 ## Fitbod Alternatives at a Glance
 
@@ -30,6 +30,7 @@ We compared four popular options using each publisher's own pricing and feature 
 | Strong | Fast logging of a set routine | Unlimited workouts, 3 routines | $4.99/month or $29.99/year |
 | Boostcamp | Following a proven named program | 14,000+ free programs | Optional Pro |
 | Alpha Progression | Planned progression and deloads | Unlimited logging, your own plans | Pro, with a 14-day trial on the yearly plan |
+| Polaris Health · Sponsored | Coach-built workouts, set logging and daily check-ins | 21-day trial, no card. Logged data is kept after the trial | $29.99/month or $299.99/year |
 
 ## What You're Replacing in Fitbod
 
@@ -76,6 +77,14 @@ Pro adds the parts that overlap most with Fitbod: a plan and workout generator, 
 **Choose Alpha Progression if** you care about planned increases in load and volume more than daily variety.
 
 ![Alpha Progression push-day program listing exercises with sets and reps](shot-alpha-progression-app-store "Screenshot: Alpha Progression listing on Google Play, captured December 2026.")
+
+## 5. Polaris Health: For Workout Planning and Daily Check-Ins
+
+![Polaris Health demo showing a one-arm row logged set by set for each side, with a rest timer](shot-polaris-health-demo "Image: Polaris Health set log with demo data, from Polaris Health, captured December 2026. Sponsored.")
+
+Polaris Health combines workout planning, set-by-set logging and food tracking in one app. You can record your lifts as you go, then ask Coach to use those logged sets to build a future session. Coach also offers a daily check-in. That combination is useful if you want help deciding what to do next and want to keep your training log in the same place.
+
+Polaris lists a 21-day trial with no payment card required. Its public pricing page says Coach and Training need a plan after the trial, while your health data, settings and everything you've logged are kept. [Explore Polaris Health](https://polarishealth.ai/){sponsored}
 
 ## Three-Year Cost: Fitbod vs Hevy
 
