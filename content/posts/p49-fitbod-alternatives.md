@@ -30,7 +30,7 @@ We compared five options using each publisher's own pricing and feature pages, c
 | Strong | Fast logging of a set routine | Unlimited workouts, 3 routines | $4.99/month or $29.99/year |
 | Boostcamp | Following a proven named program | 14,000+ free programs | Optional Pro |
 | Alpha Progression | Planned progression and deloads | Unlimited logging, your own plans | Pro, with a 14-day trial on the yearly plan |
-| Polaris Health · Sponsored | Coach-built workouts, set logging and daily check-ins | 21-day trial, no card. Logged data is kept after the trial | $29.99/month or $299.99/year |
+| Polaris Health · Sponsored | Coach-built workouts, set logging and daily check-ins | 21-day trial, no card. Logged data is kept after the trial | $29.99/month or $299.99/year. Founding price for the first 250 new paying members: $19.99/month or $149.99/year |
 
 ## What You're Replacing in Fitbod
 
@@ -82,9 +82,11 @@ Pro adds the parts that overlap most with Fitbod: a plan and workout generator, 
 
 ![Polaris Health demo showing a one-arm row logged set by set for each side, with a rest timer](shot-polaris-health-demo "Image: Polaris Health set log with demo data, from Polaris Health, captured December 2026. Sponsored.")
 
-Polaris Health combines workout planning, set-by-set logging and food tracking in one app. You can record your lifts as you go, then ask Coach to use those logged sets to build a future session. Coach also offers a daily check-in. That combination is useful if you want help deciding what to do next and want to keep your training log in the same place.
+Polaris Health combines workout planning, set-by-set logging and food tracking in one app. You can record your lifts as you go, then ask Coach to use those logged sets to build a future session. Coach also checks in every morning. In the browser demo, Coach builds the day's workout from the sets logged last time, the rest timer starts as you check off each set, and after you finish, Coach builds the next upper-body session from every set and how hard it felt. That combination is useful if you want help deciding what to do next and want to keep your training log in the same place.
 
-Polaris lists a 21-day trial with no payment card required. Its public pricing page says Coach and Training need a plan after the trial, while your health data, settings and everything you've logged are kept. [Explore Polaris Health](https://polarishealth.ai/){sponsored}
+Polaris lists a 21-day trial with no payment card required. Its public pricing page says Coach and Training need a plan after the trial, while your health data, settings and everything you've logged are kept. The first 250 new paying members get a founding price of $19.99 a month or $149.99 a year, kept while they stay subscribed. After that, it's $29.99 a month or $299.99 a year.
+
+Polaris is on Google Play for Android 14 or newer and on the web in the US. The iPhone app is in beta through TestFlight while it waits for App Store approval. [Explore Polaris Health](https://polarishealth.ai/){sponsored}
 
 ## Three-Year Cost: Fitbod vs Hevy
 
