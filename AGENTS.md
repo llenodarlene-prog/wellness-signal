@@ -74,3 +74,7 @@ Separate subscription trials from free tiers and limited offers from standard pr
 - Report checks performed, evidence, unresolved issues and next review date. Never report untested behavior as verified.
 
 References: [Google spam policies](https://developers.google.com/search/docs/essentials/spam-policies), [paid links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links), [core updates](https://developers.google.com/search/docs/ranking/core-updates), [AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [AI reporting](https://support.google.com/webmasters/answer/16984139), [Microsoft controls](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/), [OpenAI crawlers](https://developers.openai.com/api/docs/bots).
+
+## Search publishing procedure
+
+For content, template, sponsorship and search reviews, follow the [site-specific SEO, AEO and GEO procedure](docs/SEARCH-PUBLISHING-SOP.md). Keep existing site approvals and tests in force.
