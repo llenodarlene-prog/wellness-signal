@@ -62,6 +62,48 @@ Keep commercial inventory, client communications, agreements, pricing negotiatio
 - For an AI sample, preselect five unbranded questions and run twice per platform where authorized. Hold market, language, mode and account conditions constant. Record attempts, errors, date, exact question, retrieved URL if reported, visible citation, linked claim, accuracy, brand mention, referral and conversion separately. Use valid answers as the denominator, count each guide once per answer and report failures. Never generalize to platform market share.
 - Recheck access after seven days and results after 28 complete days. Keep when evidence supports the goal, revise a specific gap, investigate broad losses, or hold when data is insufficient. A repeated citation claim needs dated evidence from separate observations. Never attribute an outcome solely to a paid listing.
 
+## 7. Required monthly citation and placement review
+
+The managing editor owns this review. Finish by the fifth business day of each month in Manila, starting January 2027 for December 2026. The search reviewer checks evidence and the partnerships owner reconciles requests and terms. One person may cover multiple roles. Keep the existing weekly checks. Every month requires a dated private tracker update and a decision, even when no page needs editing.
+
+### First test from the December 2026 baseline
+
+The sauna FAQ drew many citations while `/fitness/workout-planner-apps/` and `/fitness/fitbod-alternatives/` drew placement requests. Test one missed-session scenario on the planner guide. Verify how each app adjusts sets, weight and schedule. Separate demos from hands-on tests. Keep the alternatives guide focused on switching. Escalate clinical claims for appropriate review.
+
+Treat this as a starting hypothesis. Replace the active test in the tracker after review. The 18 December citation snapshot and inquiries reviewed through 19 December cover different periods. Use them for discovery only. Establish the first complete comparable period before reporting growth.
+
+### Run the review
+
+1. **Preserve history.** Copy the private AI_Citations_and_Placements.xlsx to a dated monthly version. Preserve the previous file. Record reporting month, snapshot date, provider, filters, market, coverage and editor. Refresh Overview, Pages, Inquiries, Google and Experiments. In Method note any change to the source, export limits or counting rules. Keep raw evidence, email links, customer names, pricing and payment records outside Git.
+2. **Measure citation links.** Use Ahrefs Site Explorer AI Responses Count or a comparable authorized export. Record the domain with subdomains, then inspect cited sections and exact article URLs from the sitemap, previous winners and all inquiry targets. Retain separate www and bare rows or columns. Check redirects, canonical and equivalent paths before grouping. Use the provider domain total for reporting. Never add ChatGPT to All, sum host counts as a domain total or subtract snapshots to claim new monthly links. Document mismatches. Mark missing access as unavailable and partial scans as partial. Zero requires a successful lookup.
+3. **Check supporting evidence.** Keep Google AI Overview keyword positions and manual prompt samples from section 6 separate from citation counts. Preserve the exact question, market, dated answer and source URL privately. Separate retrieval, mention, linked citation, referral and inquiry. A citation to a guide does not show that a listed sponsor was mentioned. Compare like-for-like snapshots and the matched page windows in section 6.
+4. **Reconcile demand.** Log each new inbound opportunity once by brand and request, with first contact date, primary page, secondary pages, request type, stage, source evidence and owner. Deduplicate forwards and follow-ups. Separate editorial suggestions, exchanges, outbound replies and spam. Qualify only relevant inbound requests with explicit commercial interest. Record discovery as unknown unless the sender or credible referral evidence confirms it. Count booked value once when terms are accepted. Track cash received separately. Review active sponsorships for expiry, visible labels, correct destinations and sponsored link attributes. Escalate discrepancies without silently changing terms.
+5. **Choose one action.** Compare cited paths divided by eligible published paths for each format using a complete inventory. Also show qualified inquiries per eligible page and bookings from the same inquiry cohort. Record numerator, denominator and cohort cutoff. Use unavailable for missing inventory or a zero denominator. Separate FAQs, tools, comparisons, alternatives, shortlists, data and explainers. Do not extrapolate from the winner list alone.
+
+| Evidence | Editorial decision |
+|---|---|
+| Citations and qualified demand | Preserve the URL and useful evidence. Test the decision criteria on one distinct adjacent buyer task. |
+| Citations only | Verify the reader task and whether an appropriate editorial contact route works. Measure clicks and inquiries separately. |
+| Demand only | Verify buyer attribution and crawl access. Improve one evidence gap without claiming AI discovery. |
+| Neither or insufficient coverage | Check availability, indexing, sample size and content overlap before commissioning more pages. |
+
+### Close the month
+
+- Select one test or document a hold. Record the comparator, change, primary measure, baseline and review date before editing. Apply existing research, disclosure, approval and release checks. Change public dates only after substantive revisions. Never sell editorial conclusions, unqualified paid links or guaranteed citations.
+- After 28 complete days compare the same measure with the prior matched window and unchanged comparator. Record simultaneous changes. Repeat a promising pattern only after a second dated observation supports it and quality checks pass. Revise weak results or hold inconclusive tests.
+- Review these requirements monthly against current reporting capabilities, official guidance and observed results. Record “reviewed, no change” or propose a versioned SOP amendment with evidence. Report blocked checks with an owner and retry date. Do not mark a partial review complete.
+
+Copy this record into the private monthly log. Link to evidence there.
+
+| Required entry | Record |
+|---|---|
+| Month and sign-off | Period, snapshot date, editor, reviewer, status, next due date |
+| Coverage | Source, scope, URLs checked / eligible, host differences, missing data |
+| Visibility | Domain links, ChatGPT subset, distinct paths, gains and losses by path, repeat observations |
+| Demand | Inbound, qualified, booked, received, confirmed discovery, unknowns, expiry checks |
+| Decision | URL, comparator, baseline, one change or hold, owner, 7-day and 28-day checks |
+| Procedure | Rule changes or no change, evidence location, blockers and retry dates |
+
 ## Review handoff
 
 Report URL and task, evidence, prior revision, changed files, command results, observed scope, blockers, next review and owner. Use the site's required status terms. A commit alone does not establish deployment.
