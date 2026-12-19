@@ -33,3 +33,7 @@ Use the repository rules above and the existing publication workflow. For resear
 4. After authorized release, check the live page, recheck access after seven days and review matched 28-day windows plus an unchanged comparator. Use repeated observations before expanding a topic. Report keep, revise, investigate or hold with reasons. No unsolicited outreach or client data publication.
 
 References: [OpenAI crawler controls](https://developers.openai.com/api/docs/bots), [Google paid links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links), [FTC disclosure guidance](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses).
+
+## Site-specific publishing checklist
+
+@docs/SEARCH-PUBLISHING-SOP.md
