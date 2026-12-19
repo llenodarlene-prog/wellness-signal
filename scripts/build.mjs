@@ -1070,6 +1070,7 @@ await writeFile('dist/sitemap.xml', production
 // scheduled pages stay plain text, and calculator embeds point to the interactive page.
 const absMd = (text, pageUrl) => text
   .replace(/\{\{calc:([a-z0-9-]+)\}\}/g, (_, id) => `*Interactive calculator: ${calculators[id]?.title || id}. Use it at ${canonical}${pageUrl}*`)
+  .replace(/\{\{sponsored\}\}/g, '*Sponsored*')
   .replace(/\{\{[^}]+\}\}/g, '')
   .replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (m, text, href) => (scheduledUrls.has(href.split('#')[0]) ? text : `[${text}](${canonical}${href})`))
   .replace(/!video\[([^\]]*)\]\(([a-z0-9-]+)(?: "([^"]*)")?\)/g, (m, alt, name, cap) => `[Video: ${alt}](${canonical}/assets/video/${name}.mp4)${cap ? `\n*${cap}*` : ''}`)

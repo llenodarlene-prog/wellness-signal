@@ -923,3 +923,4 @@ table { width: 100%; border-collapse: collapse; }
 .recipe-example { margin-top: 6px; }
 .calc .recipe-qty input[type=number] { flex: 0 0 76px; width: 76px; min-height: 40px; padding: 6px 8px; border: 1px solid #d8d8d8; border-radius: 10px; font-size: 16px; }
 .calc .recipe-qty select { flex: 1 1 auto; width: auto; min-height: 40px; padding: 6px 8px; border: 1px solid #d8d8d8; border-radius: 10px; font-size: 15px; }
+.sponsored-label { display: inline-block; margin: 4px 0 14px; padding: 3px 10px; border-radius: 999px; background: var(--ws-sage-soft); color: var(--ws-ink, #123f2f); font-size: 13px; font-weight: 600; letter-spacing: .02em; }
