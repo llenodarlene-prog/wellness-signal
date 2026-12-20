@@ -109,3 +109,39 @@ Copy this record into the private monthly log. Link to evidence there.
 Report URL and task, evidence, prior revision, changed files, command results, observed scope, blockers, next review and owner. Use the site's required status terms. A commit alone does not establish deployment.
 
 [Google core updates](https://developers.google.com/search/docs/ranking/core-updates) · [Spam policies](https://developers.google.com/search/docs/essentials/spam-policies) · [Paid links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) · [AI reporting](https://support.google.com/webmasters/answer/16984139) · [OpenAI crawler controls](https://developers.openai.com/api/docs/bots) · [Disclosure guidance](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
+
+## 8. Content research and measurement update | December 20, 2026
+
+Use this section alongside the existing editorial and release checks. Existing brand rules remain in force.
+
+### Site experiment
+
+Pilot the Fitness App Pricing Report and Fitness App Subscription Cost Calculator after overlap and feasibility checks. Record country, platform, trial expiry, renewal prices and annual discounts. Avoid health outcome promises. Record the baseline, one unchanged comparator and a qualified action. These are proposals for research.
+
+### Topic selection
+
+For the Backlink Sites portfolio, review topic clusters and decisions before commissioning pages. Test a mix per 100 assets of 25 commercial comparisons or alternatives, 20 original research pieces, 20 complex questions, 15 practical guides, 10 tools or templates and 10 individual workflow evaluations. Assign one primary format. Treat shares as hypotheses, never quotas. Consolidate overlapping answers and preserve useful URLs. Scale on repeated evidence, reader actions, maintenance capacity and qualified demand.
+
+Check actual search results, intent and first-party performance. Record US Ubersuggest volume, SD, history cutoff and date. Cross-check priority phrases in Ahrefs with volume, KD and traffic potential when available. Keep tools, markets and time windows separate. Do not average vendor scores, forecast revenue from volume or equate keywords with AI prompts. Use Semrush topic and audience evidence where available. Investigate disagreements before changing priority. Weekly check access and indexing. Review decay and overlap quarterly, strategy twice yearly and flagship evidence annually.
+
+### Technical safeguards
+
+Protect crawl access, indexability, initial HTML, internal links, canonicals, sitemaps, performance and accurate visible structured data. Separate training, search and user retrieval permissions. Keep llms.txt and public read-only MCP supplementary. Neither these resources nor schema guarantee a citation. Preserve staging exclusions and current release controls.
+
+### Reader and evidence review
+
+Check each substantial section for an independently understandable answer with a named subject, decisive condition, relevant units and exception. Map likely follow-ups about price, reliability, fit and limitations to the same decision. Split a URL only for distinct intent. Before sign-off answer seven questions about the reader’s task, direct answer, evidence, exception, practical cost or consequence, original contribution and next step. Retain existing format and word-count gates. Propose exceptions for a complete short answer instead of padding. Vary structure, remove generic openings, repetitions and forced keywords, avoid em dashes and fabricated first-hand claims.
+
+Use dated primary sources, a reproducible example and named, accurate authorship. Comparisons require selection criteria, verified plan and price, limitations, alternatives, a common scenario, original captioned screenshots and clear disclosure. Distinguish documented, demonstrated and independently tested features. Label public-data compilations, surveys and synthetic calculations correctly. Research needs scope, sample, exclusions, denominator and revision history. Tools need visible formulas, labeled units, accessible inputs, boundary tests, reset and a worked result. Never imply a launch or a measurement without proof.
+
+### Citation monitoring
+
+For each active experiment hold five unbranded questions, two runs and two authorized platforms constant. Record market, date, mode, verbatim prompt, attempt, error, exact URL, source support, publisher and sponsor separately. Deduplicate per valid answer. Separate retrieval, citation only, mention only, both and neither. Preserve failures outside denominators. Track cited days in a complete seven-day window for a fixed URL, prompt and platform. Observed means one date, repeated means two or more dates, consistent means at least four of seven tested days, established means multiple months. Flag lost only after an established URL has no citations in a complete comparable period. Partial coverage stays partial. A monthly snapshot cannot establish daily consistency.
+
+By the fifth Manila business day, preserve a dated private backup and review the five existing domains by topic and format. Report comparable organic clicks, impressions, CTR, AI source links, mentions, claim accuracy, referrals, qualified actions, earned domains, inquiries, bookings, cash, costs, hours and contribution separately. Recheck disclosures and renewals. Treat unknown attribution as unknown. Review edits at days 7 and 28 against a stable comparator. Record one decision or hold, owner, coverage and retry date. Do not add overlapping Web and AI totals. Keep private data out of Git.
+
+### Earned distribution
+
+Prioritize relevant sources already cited for the decision, then check competitors, editorial standards and referral fit. Pilot prospect scoring out of 100 with topical fit 25, observed AI citations 20, organic visibility 15, editorial credibility 15, audience and geography 10, link quality 10 and referral potential 5. Keep incomplete assessments unscored. Record evidence, revisit weights quarterly and reject manipulative placements regardless of score. Separate disclosed editorial placements, measured AI visibility assessments and earned authority work. Qualify paid links with rel="sponsored". Never promise rankings, mentions or citations. No outreach without authorization.
+
+Research basis for the December 20, 2026 portfolio update • [Ahrefs direct answers](https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/) · [citation volatility](https://ahrefs.com/blog/how-stable-are-ai-citations/) · [schema study](https://ahrefs.com/blog/schema-ai-citations/) · [Semrush content study](https://www.semrush.com/blog/content-optimization-ai-search-study/) · [mention study](https://www.semrush.com/blog/the-ghost-citations-study/) · [Ubersuggest citation reporting](https://help.ubersuggest.com/hc/en-us/articles/55257456026011-Understanding-the-Citation-Tab-in-AI-Search-Visibility). Treat vendor associations as test ideas and check current definitions before comparing periods.
