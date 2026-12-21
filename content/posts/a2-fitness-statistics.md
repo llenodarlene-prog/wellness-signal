@@ -12,7 +12,7 @@ image: fitness-all-ages
 image_alt: Adults of different ages cycling, lifting weights, and stretching in a bright gym, and an older couple walking by the water
 published: 2026-10-15
 role: hub
-updated: 2026-10-18
+updated: 2026-12-21
 draft: false
 ---
 
@@ -90,6 +90,18 @@ Adults aged 18–34 recorded the highest measured attainment at 54.0% in 2024. T
 ### How Many Americans Have Fitness Memberships?
 
 HFA estimated 77 million US fitness facility members in 2024, representing approximately 24.9% of Americans aged six and older. The population differs from CDC adult surveys, and membership is not necessarily evidence of regular participation.
+
+### Do Men or Women Meet Activity Guidelines More Often?
+
+The CDC reported that 52.3% of men and 42.4% of women met leisure-time aerobic guidelines in 2024. That measures activity, not interest in exercise or fitness services.
+
+### What Equipment Do Gym Members Use Most?
+
+The Health & Fitness Association reported treadmills used by 43.4% of facility members in 2024, ahead of dumbbells and free weights at 32.1%. Yoga reached 21.8% and Pilates 8.1%. Members can use several, so the shares don't add up to 100%.
+
+### How Many Americans Play Sports or Exercise in Some Way?
+
+The Sports & Fitness Industry Association estimated 247.1 million Americans aged six and older took part in at least one tracked activity in 2024. That broader measure includes sports and recreation, so it isn't comparable with CDC guideline figures.
 
 ## Conclusion
 

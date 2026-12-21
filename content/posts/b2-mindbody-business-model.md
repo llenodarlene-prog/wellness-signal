@@ -12,7 +12,7 @@ image: studio-checkout-tablet
 image_alt: A studio receptionist helps a client pay at a tablet on a wooden front desk, with a class in progress behind
 published: 2026-10-15
 role: supporting
-updated: 2026-10-18
+updated: 2026-12-21
 draft: false
 ---
 
@@ -87,6 +87,18 @@ Its published US marketplace policy describes a 20% fee, capped at $30, on quali
 ### What Should Studios Compare Before Selecting Mindbody?
 
 Studios should assess the base plan, required features, processing rates, marketplace fees and migration needs. A cheaper subscription can become more expensive if the business depends heavily on paid extras or higher transaction charges.
+
+### How Much Does Mindbody Cost per Month?
+
+Mindbody's published US pricing starts at $79 per month per location. Tiers rise from Starter to Accelerate and Ultimate, and businesses with several locations pay per site, so the starting price isn't a universal quote.
+
+### How Much Is the Mindbody Marketplace Fee on a First Purchase?
+
+It's 20% of a qualifying first purchase from a new US customer, capped at $30. A $50 first purchase costs $10 and a $100 purchase costs $20. Anything from $150 up hits the $30 cap.
+
+### Are Payment Processing Fees Included in the Subscription?
+
+No. Mindbody Payments charges processing fees on top of the monthly software subscription. Rates can depend on the transaction method and contract terms, so compare total cost at your real transaction volume.
 
 ## Conclusion
 

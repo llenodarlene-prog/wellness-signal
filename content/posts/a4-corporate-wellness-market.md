@@ -12,7 +12,7 @@ image: office-group-stretch
 image_alt: Colleagues doing a group side stretch together in a bright open-plan office
 published: 2026-10-17
 role: supporting
-updated: 2026-10-18
+updated: 2026-12-21
 draft: false
 ---
 
@@ -79,6 +79,18 @@ Publishers can use different service definitions, growth assumptions, regions an
 ### Does Spending More on Wellness Reduce Healthcare Costs?
 
 Not automatically. Effectiveness depends on programme design, participant needs, implementation and appropriate outcome measurement. Randomised research has not consistently supported sweeping claims that employer wellness spending necessarily produces lower healthcare bills.
+
+### How Big Will the Corporate Wellness Market Be?
+
+Grand View Research forecasts $70.1 billion by 2033, and Fortune Business Insights forecasts $118.21 billion by 2034. These are model forecasts with different scopes and end years, so they shouldn't be averaged.
+
+### Which Region Has the Largest Corporate Wellness Market?
+
+Both Grand View Research and Fortune Business Insights place North America first in their 2025 models. They report different shares because their market totals and methods differ.
+
+### What Did the 2019 JAMA Workplace Wellness Trial Find?
+
+The randomized trial covered 32,974 employees. After 18 months it found differences in some self-reported behaviors, but no statistically significant changes in clinical measures, healthcare spending or employment outcomes.
 
 ## Conclusion
 
