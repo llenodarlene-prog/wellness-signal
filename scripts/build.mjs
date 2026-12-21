@@ -623,7 +623,7 @@ const takeawaysBlock = section => {
 
 const faqBlock = (post, section) => `<section class="faq" id="${section.id}">
   <h2>${esc(section.title)}</h2>
-  ${post.faqs.map((faq, i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(faq.q)}<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-a">${faq.a.map(renderBlock).join('')}</div></details>`).join('')}
+  ${post.faqs.map((faq, i) => `<details id="${slugify(faq.q)}"${i === 0 ? ' open' : ''}><summary>${esc(faq.q)}<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-a">${faq.a.map(renderBlock).join('')}</div></details>`).join('')}
 </section>`;
 
 const sourcesBlock = section => `<section class="sources" id="${section.id}">
