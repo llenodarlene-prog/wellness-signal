@@ -5,7 +5,7 @@ seo_title: "Pilates FAQ: Mat vs Reformer, Benefits, Frequency and Cost"
 description: What is Pilates? Sourced answers on mat vs reformer, how often to do it, whether it builds strength, back pain research, Pilates vs yoga and class costs.
 icon: stretching
 category: fitness
-updated: 2026-11-13
+updated: 2026-12-21
 group_icons: Pilates Basics=help-circle | Benefits and Research=activity | Comparing Pilates=trending-up | Cost and Getting Started=calendar-week
 related_tools: pilates-class-cost-calculator, classpass-cost-calculator, heart-rate-zone-calculator
 ---
@@ -46,13 +46,17 @@ It may help, but the evidence is limited. A 2015 Cochrane review of 10 trials wi
 
 Pilates works through controlled ranges of motion, which can improve how freely you move over time. It isn't primarily a stretching class, though. If flexibility is your main goal, check how much of a class is spent on mobility work.
 
+A mixed week can cover both. Pair Pilates with a stretching or yoga class if range of motion is the priority, and ask the instructor which moves target the areas you want to loosen.
+
 ## Comparing Pilates
 
 How it stacks up against other popular workouts.
 
 ### What's the difference between Pilates and yoga?
 
-Both use the mat, breathing and body control. Pilates centers on core strength and precise movement, often with equipment. Yoga combines postures, breathing and, in many styles, meditation. Our [Pilates vs yoga](/fitness/pilates-vs-yoga/) comparison goes through the differences in detail.
+Both use the mat, breathing and body control. Pilates centers on core strength and precise movement, often with equipment. Yoga combines postures, breathing and, in many styles, meditation.
+
+Choose by goal. Pilates suits people who want controlled core and full-body strength work, while yoga suits people who also want a meditative or flexibility focus. Our [Pilates vs yoga](/fitness/pilates-vs-yoga/) comparison goes through the differences in detail.
 
 ### Is Pilates the same as barre?
 
@@ -64,7 +68,9 @@ What you'll pay and how often to go.
 
 ### How often should I do Pilates?
 
-There's no single rule, and research trials often use about 2 sessions a week. Count Pilates toward the US guideline of muscle-strengthening work on at least 2 days a week, and keep doing aerobic exercise too.
+There's no single rule, but about 2 sessions a week is a common starting point. Research trials often use that, such as a 2017 study that ran twice-weekly sessions for 8 weeks.
+
+Pilates can count toward the CDC's call for muscle-strengthening activity on at least 2 days a week. It doesn't replace aerobic exercise, so keep walking, cycling or other cardio in your week.
 
 ### How much do Pilates classes cost?
 
@@ -73,6 +79,8 @@ It varies by city, studio and class type. Reformer classes usually cost more tha
 ### Can I do Pilates at home?
 
 Yes. Mat Pilates needs little more than a mat and some floor space. Home reformers exist but cost much more and take up room. Our [Pilates apps](/fitness/pilates-apps/) comparison covers guided home classes for mat and reformer.
+
+If you're new, a few in-person beginner classes first can help you learn the setup and breathing before you follow videos on your own.
 
 ## Keep Exploring
 
