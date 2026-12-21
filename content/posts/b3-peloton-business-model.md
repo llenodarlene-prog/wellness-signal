@@ -12,7 +12,7 @@ image: connected-bike-home
 image_alt: A connected exercise bike with a screen in a bright home studio overlooking the water
 published: 2026-10-16
 role: supporting
-updated: 2026-10-18
+updated: 2026-12-21
 draft: false
 ---
 
@@ -81,6 +81,18 @@ Subscriptions represented approximately 68.5% of fiscal 2026 revenue. This is a 
 ### Are Subscriptions More Profitable Than Hardware?
 
 Peloton reported much higher subscription gross margins than hardware gross margins in fiscal 2026. However, company-wide operating expenses still affect final profitability, so segment gross margins cannot be presented as net profit.
+
+### How Much Revenue Did Peloton Make in Fiscal 2026?
+
+Peloton reported $2.446 billion in total revenue for fiscal 2026, which ended June 30, 2026. Subscriptions brought in $1,675.6 million and Connected Fitness Products $770.4 million.
+
+### What Were Peloton's Gross Margins by Segment?
+
+Subscription gross margin was about 71.4% in fiscal 2026, from roughly $1.196 billion in gross profit. Connected Fitness Products ran at about 11.7%, from roughly $90.4 million. Company-wide costs still come out before net profit.
+
+### Did Peloton's Revenue Grow in Fiscal 2026?
+
+No. Total revenue fell from fiscal 2025, while subscription revenue held comparatively steady. That shows recurring revenue can stay stable even when equipment sales are under pressure.
 
 ## Conclusion
 

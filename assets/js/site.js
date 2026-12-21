@@ -145,3 +145,14 @@
     apply();
   }));
 })();
+
+// Open a FAQ accordion when a link targets it (e.g. #can-i-correct-a-set-after-saving-a-workout).
+(() => {
+  const openTarget = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id && document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+  };
+  openTarget();
+  window.addEventListener('hashchange', openTarget);
+})();
