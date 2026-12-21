@@ -121,15 +121,15 @@ Prefer to sit while you train? Our [exercise bike vs treadmill](/fitness/exercis
 
 ### Is 20 Minutes on the StairMaster Better Than 30 Minutes on a Treadmill?
 
-Not automatically. Minutes alone don't tell you how hard a session was. A 20-minute climb can beat a 30-minute easy walk, while a 30-minute run can beat both. Compare effort, heart rate and how recovered you feel rather than time on the clock.
+Not automatically, because minutes don't show how hard a session was. A 20-minute climb can beat a 30-minute easy walk, while a 30-minute run can beat both. Compare effort, heart rate and recovery rather than time on the clock.
 
 ### Does the StairMaster Burn More Fat Than the Treadmill?
 
-No machine targets fat directly. Fat loss comes from your overall energy balance over time. Both machines raise how much energy you use, and the amount depends on how hard and how long you go. Claims that one machine melts fat faster oversimplify it.
+No machine targets fat directly, because fat loss comes from your overall energy balance over time. Both raise the energy you use, depending on how hard and how long you go. Claims that one machine melts fat faster oversimplify it.
 
 ### Should I Use the Treadmill or StairMaster After Lifting?
 
-Either can work if the cardio fits the session before it. A hard stair workout adds a lot of leg fatigue on top of lifting. An easy treadmill walk is usually simpler to recover from. Base the choice on what else your week includes.
+Either can work if the cardio fits the session before it. A hard stair workout adds leg fatigue on top of lifting, while an easy treadmill walk is usually simpler to recover from. Base the choice on what else your week includes.
 
 ### Can the StairMaster Replace Running?
 

@@ -102,11 +102,11 @@ Neither should be bought for detox claims, which the research doesn't support. F
 
 ### Is a Sauna Healthier Than a Hot Tub?
 
-There's no strong evidence that either is healthier overall. Sauna research includes more long-term observational data, mostly from Finland. Hot-water bathing has its own studies, mostly from Japan. The two are different enough that health claims should match the specific method used.
+There's no strong evidence that either is healthier overall. Sauna research includes more long-term observational data, mostly from Finland, while hot-water bathing studies come mostly from Japan. Health claims should match the specific method studied.
 
 ### Is a Hot Tub Good After Exercise?
 
-Warm water can feel relaxing and may help with heat acclimation in some training plans. It also adds heat stress after a hard session. A 2025 analysis of 20 trials found passive heat didn't improve most heart and blood vessel markers. Hydration and your total training load matter more than soaking after every workout.
+Warm water can feel relaxing and may help with heat acclimation in some training plans, but it adds heat stress after a hard session. A 2025 analysis of 20 trials found passive heat didn't improve most heart and blood vessel markers. Hydration and total training load matter more than soaking after every workout.
 
 ### Can a Hot Tub Replace a Sauna?
 

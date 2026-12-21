@@ -79,11 +79,11 @@ Talk to a doctor if poor sleep or fear of bedtime keeps affecting your days, or 
 
 ### Is Sleep Anxiety the Same as Insomnia?
 
-No. Sleep anxiety is worry or fear about sleep. Insomnia is trouble falling or staying asleep. Worry can lead to insomnia, and you can have both.
+No. Sleep anxiety is worry or fear about sleep, while insomnia is trouble falling or staying asleep. Worry can lead to insomnia, and you can have both.
 
 ### Can You Have Sleep Anxiety Only at Night?
 
-Yes. Some people feel fine all day and only get anxious as bedtime approaches. Others feel anxious all day. The pattern helps a clinician work out what's going on.
+Yes. Some people feel fine all day and only get anxious as bedtime approaches, while others feel anxious all day. The pattern helps a clinician work out what's going on.
 
 ### Does Melatonin Help Sleep Anxiety?
 

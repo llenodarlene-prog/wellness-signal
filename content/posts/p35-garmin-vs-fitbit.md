@@ -104,11 +104,11 @@ If recovery scores matter more than sports features, our [WHOOP vs Garmin](/long
 
 ### Is Garmin More Accurate Than Fitbit?
 
-Not across every measure or device. Independent studies show accuracy changes by model, activity and signal. In a 2026 heart rate study, the Fitbit Charge 6 was among the most accurate of 10 devices. Garmin offers more sports features, but that's different from being more accurate.
+Not across every measure or device, because accuracy changes by model, activity and signal. In a 2026 heart rate study, the Fitbit Charge 6 was among the most accurate of 10 devices. Garmin offers more sports features, but that's different from being more accurate.
 
 ### Does Garmin Require a Subscription Now?
 
-No. Many core Garmin Connect features work without one. Garmin now offers Connect+ as an optional paid add-on with AI insights and extra training tools. Older comparisons often say Garmin has no premium tier at all, which is out of date.
+No. Many core Garmin Connect features work without one, and Connect+ is an optional paid add-on with AI insights and extra training tools. Older comparisons that say Garmin has no premium tier are out of date.
 
 ### Is Fitbit Premium Still Called Fitbit Premium?
 

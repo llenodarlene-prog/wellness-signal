@@ -125,11 +125,11 @@ For many athletes, yes, especially if they already use Training Readiness, HRV s
 
 ### Does WHOOP Work Without a Subscription?
 
-No. WHOOP is built around an active membership, and current US plans include the band with an annual tier. Garmin works differently. You buy the watch outright, and core Garmin Connect features work without paying for Connect+.
+No. WHOOP is built around an active membership, and current US plans include the band with an annual tier. Garmin is different: you buy the watch outright, and core Garmin Connect features work without paying for Connect+.
 
 ### Is WHOOP More Accurate Than Garmin?
 
-Not across the board. Accuracy changes by signal, model and activity. In one 2022 sleep lab study, both were much better at spotting sleep versus wake than at naming sleep stages. In a 2025 study, WHOOP 4.0's overnight HRV was more accurate than the Garmin Fenix 6's.
+Not across the board, because accuracy changes by signal, model and activity. In one 2022 sleep lab study, both were much better at spotting sleep versus wake than at naming sleep stages. In a 2025 study, WHOOP 4.0's overnight HRV was more accurate than the Garmin Fenix 6's.
 
 ## Sources
 

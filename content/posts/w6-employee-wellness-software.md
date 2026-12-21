@@ -208,7 +208,7 @@ Prices vary because vendors bill by seat, registered participant, subscription t
 
 ### Is Employee Wellness Software the Same as an Employee Assistance Programme?
 
-No. Many employee wellness platforms offer activities, educational content, engagement tools or rewards rather than clinical care. Headspace Core, for example, explicitly distinguishes its small-business mindfulness access from separate clinical and EAP packages. Employers should verify licensing, clinical availability and legal responsibilities before describing a benefit as treatment.
+No. Many platforms offer activities, education, engagement tools or rewards rather than clinical care, and Headspace Core separates its small-business mindfulness access from its clinical and EAP packages. Check licensing, clinical availability and legal duties before calling a benefit treatment.
 
 ### Should a Small Employer Pay for All Employees or Only Participants?
 
@@ -216,7 +216,7 @@ That depends on how predictable enrolment is and whether the intended benefit sh
 
 ### Can Wellness Software Guarantee Lower Healthcare Spending?
 
-No. Increased participation or access does not guarantee reduced healthcare costs, absenteeism or better clinical outcomes. Some controlled workplace wellness research has not found measurable financial effects over the periods studied. Employers should set realistic objectives and evaluate relevant outcomes without relying on unsupported return-on-investment promises.
+No. More access or participation doesn't guarantee lower healthcare costs, less absenteeism or better clinical outcomes, and some controlled workplace research found no measurable financial effect. Set realistic goals and measure relevant outcomes instead of relying on return-on-investment promises.
 
 ### What Employee Data Should a Wellness Platform Share With Management?
 
