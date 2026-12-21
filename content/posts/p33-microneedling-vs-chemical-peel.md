@@ -103,7 +103,7 @@ For an at-home option, our [retinol vs retinal](/beauty-aesthetics/retinol-vs-re
 
 ### Is Microneedling Better Than a Chemical Peel for Acne Scars?
 
-One trial in darker skin types found microneedling worked better than a 35% glycolic acid peel. Still, there's no universal answer. Scar type, skin tone, peel strength, needle depth and the provider's technique all matter. A 2024 analysis found combining the two performed best.
+There's no universal answer, though one trial in darker skin types found microneedling worked better than a 35% glycolic acid peel. Scar type, skin tone, peel strength, needle depth and the provider's technique all matter. A 2024 analysis found combining the two performed best.
 
 ### Can I Have a Chemical Peel and Microneedling Together?
 
@@ -111,7 +111,7 @@ Combined treatments exist and have been studied, but they shouldn't be stacked c
 
 ### Which Is Safer for Darker Skin?
 
-Neither is automatically safer. The AAD advises people with skin of color to choose a dermatologist with expertise in peels for darker skin. The FDA notes pigment changes can also happen after microneedling. The specific settings used matter most.
+Neither is automatically safer, and the specific settings used matter most. The AAD advises people with skin of color to choose a dermatologist with expertise in peels for darker skin. The FDA notes pigment changes can also happen after microneedling.
 
 ### How Many Sessions Will I Need?
 

@@ -102,11 +102,11 @@ Considering a blade-based option instead? Compare [dermaplaning vs microdermabra
 
 ### Is HydraFacial the Same as Microdermabrasion?
 
-No. HydraFacial is a branded hydradermabrasion system that combines exfoliation, suction and serum delivery. Traditional microdermabrasion relies mainly on mechanical exfoliation and suction. Both resurface the top layer of skin, but they don't use the same steps.
+No. HydraFacial is a branded hydradermabrasion system that combines exfoliation, suction and serum delivery, while traditional microdermabrasion relies mainly on mechanical exfoliation and suction. Both resurface the top layer of skin, but with different steps.
 
 ### Does HydraFacial Have Better Research Than Microdermabrasion?
 
-Not clearly. Hydradermabrasion has some published research, including a small 2008 randomized study, but the evidence is limited. Modern head-to-head trials against microdermabrasion are scarce. A big marketing presence isn't the same as stronger evidence.
+Not clearly. Hydradermabrasion has some published research, including a small 2008 randomized study, but modern head-to-head trials against microdermabrasion are scarce. A big marketing presence isn't the same as stronger evidence.
 
 ### Can HydraFacial or Microdermabrasion Treat Acne Scars?
 
