@@ -68,7 +68,7 @@ Yes. The US guidelines count body-weight exercises and elastic bands as muscle-s
 
 ## Keep Exploring
 
-For how gym use changes with age, see our [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/). Runners adding strength work can start with the [running FAQ](/faq/fitness/running/).
+To track each set over time, compare the [history and export options in weightlifting apps](/fitness/best-weightlifting-apps/#what-you-can-save-change-and-export). For how gym use changes with age, see our [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/). Runners adding strength work can start with the [running FAQ](/faq/fitness/running/).
 
 ## Sources
 
