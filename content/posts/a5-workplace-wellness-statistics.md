@@ -12,7 +12,7 @@ image: workplace-health-check
 image_alt: A nurse checks an employee's blood pressure in an office wellness room
 published: 2026-10-18
 role: hub
-updated: 2026-10-27
+updated: 2026-12-21
 draft: false
 ---
 
@@ -83,6 +83,18 @@ No. Availability indicates that a service is offered, while participation requir
 ### Do Workplace Wellness Programmes Reduce Employer Costs?
 
 Not necessarily. The result depends on programme design, population and evaluation methods. A large randomised trial found no statistically significant healthcare-spending improvements after 18 months, despite changes in selected reported behaviours.
+
+### How Common Are Health Risk Assessments at Work?
+
+KFF found 53% of larger firms and 35% of smaller firms offering health benefits provided health risk assessments in 2025. Larger firms have 200 or more workers, and smaller firms have 10 to 199.
+
+### How Many Employers Offer Biometric Screening?
+
+KFF reported 43% of larger firms and 22% of smaller firms offering health benefits provided biometric screening in 2025. Its 2026 survey didn't repeat the question, so 2025 is the latest figure.
+
+### Is There Older Data on Worksite Health Promotion?
+
+Yes. The CDC's Workplace Health in America survey found 46.1% of eligible US worksites offered health promotion in 2017. Its sample and categories differ from KFF's, so the two surveys aren't a before-and-after comparison.
 
 ## Conclusion
 

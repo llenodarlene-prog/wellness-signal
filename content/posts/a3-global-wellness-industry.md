@@ -12,7 +12,7 @@ image: wellness-sectors-collage
 image_alt: Collage of a nutrition bowl, skincare, a person doing yoga by the sea, a spa pool, and a person meditating
 published: 2026-10-16
 role: supporting
-updated: 2026-10-18
+updated: 2026-12-21
 draft: false
 ---
 
@@ -93,6 +93,18 @@ Wellness real estate recorded estimated average annual growth of 19.5% from 2019
 ### Is the $9.8 Trillion Forecast Guaranteed?
 
 No. GWI's 2029 estimate reflects a forecast based on assumptions about future economic activity. Actual market results may be affected by consumer demand, prices and economic conditions and should not be presented as realised spending.
+
+### How Big Is the Global Wellness Economy?
+
+The Global Wellness Institute estimated $6.8 trillion in 2024 across 11 sectors. Personal care and beauty led at about $1.35 trillion, followed by healthy eating and physical activity at more than $1.1 trillion each.
+
+### How Big Is Wellness Tourism?
+
+GWI estimated wellness tourism at about $893.9 billion in 2024, the fourth-largest of its 11 sectors. It sits behind personal care, healthy eating and physical activity.
+
+### Can I Add the Sector Figures to Get the Total?
+
+No. GWI notes that its sector estimates can overlap, so adding them won't give a valid total. Use the institute's own $6.8 trillion figure for the whole economy.
 
 ## Conclusion
 
