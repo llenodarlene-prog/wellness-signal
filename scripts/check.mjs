@@ -38,4 +38,26 @@ for (const a of mcpData.articles) {
 }
 for (const f of ['dist/mcp/index.php', 'dist/mcp/calculators.php', 'dist/mcp/server-card.json', 'dist/.well-known/mcp/server-card.json', 'dist/.well-known/ai-catalog.json']) await access(f);
 
+// Regression: FAQ accordions, sponsored labels and paid links survive rendering.
+// Unpaid page, mixed comparison (paid + editorial), paid media/CTA page.
+{
+  const read = async path => readFile(`dist${path}index.html`, 'utf8').catch(() => null);
+  const unpaid = await read('/fitness/best-weightlifting-apps/');
+  if (unpaid) {
+    const ids = [...unpaid.matchAll(/<details id="([^"]+)"/g)].map(m => m[1]);
+    if (!ids.length || ids.length !== new Set(ids).size) throw new Error('weightlifting apps: FAQ details need unique ids');
+    if (/rel="[^"]*sponsored/.test(unpaid) || unpaid.includes('sponsored-label')) throw new Error('weightlifting apps: unpaid page has a sponsored marker');
+    if (!/href="https:\/\/help\.strongapp\.io[^"]*" rel="noopener"/.test(unpaid)) throw new Error('weightlifting apps: editorial links changed');
+  }
+  for (const [path, brand, href] of [['/fitness/fitbod-alternatives/', 'Polaris Health', 'https://polarishealth.ai/'], ['/fitness/workout-planner-apps/', 'Gym Life', 'https://gymlifeapp.com']]) {
+    const html = await read(path);
+    if (!html) continue;
+    if (!html.includes(`href="${href}" rel="sponsored noopener"`)) throw new Error(`${path}: paid link to ${href} lost rel="sponsored noopener"`);
+    if (!html.includes('<p class="sponsored-label">Sponsored</p>')) throw new Error(`${path}: Sponsored label missing under the listing heading`);
+    if (!html.includes(`${brand} · Sponsored`)) throw new Error(`${path}: comparison table must mark ${brand} as sponsored`);
+    if (!/class="post-shot[^"]*"[\s\S]{0,1500}?Sponsored\.<\/figcaption>/.test(html)) throw new Error(`${path}: paid media caption must carry the sponsorship disclosure`);
+    if (!/rel="noopener" target="_blank"/.test(html)) throw new Error(`${path}: editorial links should stay unqualified`);
+  }
+}
+
 console.log(`Repository checks passed (${manifest.pages.length} pages).`);
