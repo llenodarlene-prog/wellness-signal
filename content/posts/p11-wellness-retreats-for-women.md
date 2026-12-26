@@ -55,6 +55,8 @@ The list is not a ranking of medical effectiveness or hospitality quality. No st
 
 Golden Door in San Marcos offers designated women's weeks in a residential retreat setting. Its official calendar separates women's, men's, and co-ed weeks, making the guest composition easier to verify than at resorts advertising only general wellness packages.
 
+![Golden Door Featured Experiences page listing a Champagne Week and New Year stay with a Book Your Stay button](shot-golden-door-featured-experiences-website "Screenshot: Golden Door Featured Experiences page, captured December 2026.")
+
 ### Programme Structure and Who It Suits
 
 The operator describes a blend of fitness, spa experiences, and mindfulness across its women's weeks. Upcoming 2026 options include the November 15–21 Art of Presence women's week; 2027 dates had not been published when this article was checked.
@@ -79,6 +81,8 @@ The programme may interest someone looking for education and a structured retrea
 
 Kripalu's Self-Led Woman retreat is listed for November 1–6, 2026, in Stockbridge, Massachusetts. It centres on reflective leadership and Internal Family Systems-oriented themes rather than exercise intensity or luxury spa treatments.
 
+![Kripalu event page for The Self-Led Woman, an Internal Family Systems and spiritual leadership retreat with presenter Sara Avant Stover](shot-kripalu-self-led-woman-website "Screenshot: Kripalu Self-Led Woman retreat page, captured December 2026.")
+
 ### Tuition and Accommodation Are Separate
 
 The published **$495 per-person tuition** excludes required accommodations, which carry nightly rates according to the room and date. That distinction makes the advertised tuition an incomplete measure of total cost, particularly for a multi-day stay.
@@ -90,6 +94,8 @@ It suits women interested in workshops and reflective discussion more than a tre
 ## 4. Omega Institute's Rewilding Women, New York
 
 The Omega Institute's Rewilding Women workshop is scheduled for June 27–July 2, 2027, at its Rhinebeck campus. Led by author Jane Green, the programme uses writing, storytelling, meditation, and group reflection rather than a clinically supervised treatment format.
+
+![Omega Institute workshop page for Rewilding Women with Jane Green, showing June 27 to July 2, 2027 dates and member and standard tuition](shot-omega-rewilding-women-website "Screenshot: Omega Institute Rewilding Women workshop page, captured December 2026.")
 
 ### Published Tuition and Focus
 
@@ -103,6 +109,8 @@ This is a distinct choice for women seeking creative reflection, personal narrat
 
 Seven Springs advertises its Nourish Retreat for April 29–May 2, 2027, in Maryville, near the Smoky Mountains. The programme combines daily yoga, workshops, communal meals, and accommodation in a natural setting.
 
+![Seven Springs Nourish Retreat page showing April 29 to May 2 and September 30 to October 3, 2027 dates](shot-seven-springs-nourish-website "Screenshot: Seven Springs Nourish Retreat page, captured December 2026.")
+
 ### What the Starting Price Covers
 
 The organiser lists pricing **from $995**, describing the package as all-inclusive and specifying three nights in a shared yurt at that rate, farm-to-table meals, and workshops. It also advertises 30 Yoga Alliance (YACEP) continuing education credits, which are relevant to eligible practitioners but not every traveller.
@@ -114,6 +122,8 @@ The relatively specific package description makes it easier to compare with retr
 ## 6. Colorado Chautauqua Women's Retreat, Colorado
 
 Colorado Chautauqua advertises a women's wellness retreat in Boulder for April 15–18, 2027. The programme combines outdoor surroundings, meals, organised activities, and group connection at a historic venue near hiking trails.
+
+![Colorado Chautauqua page for its All-Inclusive Women's Wellness Retreat, April 15 to 18, 2027, with the Flatirons behind](shot-chautauqua-womens-retreat-website "Screenshot: Colorado Chautauqua Women's Wellness Retreat page, captured December 2026.")
 
 ### Inclusions and Budget Considerations
 
@@ -139,6 +149,8 @@ This retreat may suit participants looking for an organised small-group yoga exp
 
 Thrive lists a women's winter wellness retreat in Bristol, Rhode Island, for January 10–13, 2027. The offering is specifically directed toward women aged 50 and older, rather than a general adult audience.
 
+![Thrive Health and Wellness homepage for its Women's Winter Wellness Retreat in Bristol, Rhode Island, January 10 to 13, 2027](shot-thrive-womens-winter-retreat-website "Screenshot: Thrive Health & Wellness homepage, captured December 2026.")
+
 ### Age-Specific Programming
 
 The organiser describes a three-night coastal stay with food, educational sessions, and lifestyle-related activities. It also references a lifestyle and nutrition specialist and other contributors, although individual qualifications and session content should be reviewed for the booked event.
@@ -150,6 +162,8 @@ The narrower audience can be an advantage for participants seeking peers in a si
 ## 9. Elohee Women's Retreat Programmes, Georgia
 
 Elohee Retreat Center in Georgia hosts several women-focused events led by different facilitators. The 2027 schedule includes an April 2–4 spring renewal retreat for professional women of color and other women's yoga and reflection retreats across the year.
+
+![Elohee Women's Retreats page describing retreats on 220 acres in the Blue Ridge Mountains of North Georgia](shot-elohee-womens-retreats-website "Screenshot: Elohee Women's Retreats page, captured December 2026.")
 
 ### Choose the Individual Event, Not Just the Venue
 

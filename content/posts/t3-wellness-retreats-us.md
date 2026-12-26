@@ -57,6 +57,8 @@ Flying in from another time zone? Our [jet lag FAQ](/faq/travel-retreats/jet-lag
 
 Canyon Ranch Tucson brings together fitness classes, nutrition guidance, spa facilities and specialist-led experiences in the Sonoran Desert. Its published materials describe inclusive stays with meals, activities and amenities, while specific individual services depend on the package selected.
 
+![Canyon Ranch Tucson homepage with a woman in a yoga pose and a Plan Your Stay button](shot-canyon-ranch-tucson-website "Screenshot: Canyon Ranch Tucson homepage, captured December 2026.")
+
 ### Who the Resort Is Best Suited For
 
 The wide activity schedule makes the property a reasonable option for travellers who want flexibility to combine movement, mindfulness and education. Someone looking for one very specialised goal should compare the relevant designed experience against the flexible stay, because the included sessions and costs will differ.
@@ -70,6 +72,8 @@ Official provider: [Canyon Ranch Tucson](https://www.canyonranch.com/tucson).
 ## 2. Miraval Arizona: A Flexible Mindfulness-Led Resort
 
 Miraval Arizona is part of the Miraval resort collection, which emphasises mindfulness, movement, nature-based activities and spa services. Across Miraval properties, packages typically combine meals and a schedule of included classes with varying resort credits for some paid experiences.
+
+![Miraval Resorts homepage reading Life in Balance over a palm-shaded pool terrace](shot-miraval-resorts-website "Screenshot: Miraval Resorts homepage, captured December 2026.")
 
 ### How Its Flexible Programme Works
 
@@ -85,6 +89,8 @@ Official provider: [Miraval Resorts](https://www.miravalresorts.com/).
 
 Golden Door in San Marcos promotes a residential wellness experience combining fitness classes, private hiking trails, personal training, meals and spa services. Its own site describes 80 rejuvenating classes, 30 miles of private hiking trails and a massage each day as elements of the experience.
 
+![Golden Door homepage with a candlelit garden path and the line When a full week isn't possible](shot-golden-door-website "Screenshot: Golden Door homepage, captured December 2026.")
+
 ### Why It Differs From a Standard Spa Stay
 
 The emphasis is on a sustained programme rather than a room with optional wellness amenities. That may appeal to travellers who want their daily activities organised, but the experience is less appropriate if the main goal is an unstructured sightseeing holiday.
@@ -98,6 +104,8 @@ Official provider: [Golden Door](https://goldendoor.com/).
 ## 4. The Ranch Malibu, California: Fitness and Hiking Focus
 
 The Ranch is associated with structured wellness retreats centred on outdoor movement, fitness and dietary programming. A schedule-based fitness retreat differs from a spa resort because the activities, exertion and group expectations may shape much of the day.
+
+![The Ranch homepage reading A Return to What Matters over a close-up of lavender](shot-the-ranch-malibu-website "Screenshot: The Ranch homepage, captured December 2026.")
 
 ### Choosing an Intensive Activity Programme
 
@@ -113,6 +121,8 @@ Official provider: [The Ranch](https://www.theranchlife.com/).
 
 Lake Austin Spa Resort offers a different model, combining a lakeside setting with daily fitness, meditation, dining and recreational activities. Its official inclusions page identifies meals and snacks, non-alcoholic drinks, wellness programming, lake equipment and access to resort amenities as part of overnight stays.
 
+![Lake Austin Spa Resort page titled What's Included in Your All-Inclusive Stay](shot-lake-austin-whats-included-website "Screenshot: Lake Austin Spa Resort What's Included page, captured December 2026.")
+
 ### What Makes the Stay Distinct
 
 The property provides opportunities for guests who want an active day involving yoga, guided outings or time on the water without committing to a rigid fitness programme. This breadth may be more appealing to mixed-interest groups than a retreat where every participant follows the same demanding schedule.
@@ -126,6 +136,8 @@ Official provider: [Lake Austin Spa Resort](https://www.lakeaustin.com/resort/wh
 ## 6. Miraval Berkshires, Massachusetts: Seasonal Movement and Mindfulness
 
 Miraval Berkshires places resort-style wellness programming in the wooded landscape of western Massachusetts. Its packages include meals, group fitness, yoga, meditation and outdoor activities, while some private sessions and spa treatments require resort credits or extra payment.
+
+![Miraval Berkshires Packages and Offers page with Adirondack chairs around a fire pit in snow](shot-miraval-berkshires-packages-website "Screenshot: Miraval Berkshires Packages & Offers page, captured December 2026.")
 
 ### Seasonal Activities Make a Difference
 
@@ -141,6 +153,8 @@ Official provider: [Miraval Berkshires packages](https://www.miravalresorts.com/
 
 Canyon Ranch's Lenox resort offers another approach to wellness travel in the Berkshires, with movement, mindfulness, nutrition and spa experiences. Like its Tucson property, it offers several stay and event formats rather than a single retreat itinerary for every guest.
 
+![Canyon Ranch homepage reading Your Journey to Wellness, with a couple on a terrace overlooking woodland](shot-canyon-ranch-website "Screenshot: Canyon Ranch homepage, captured December 2026.")
+
 ### A Useful Choice for Returning Retreat Travellers
 
 The opportunity to select from different scheduled events can suit people interested in a specific programme as well as those who prefer a flexible stay. However, the list of activities available on the main website should not replace the schedule and package terms for the actual booking period.
@@ -154,6 +168,8 @@ Official provider: [Canyon Ranch resort collection](https://www.canyonranch.com/
 ## 8. Mount Madonna Center, California: Yoga and Retreat-Centre Practice
 
 Mount Madonna Center sits in the Santa Cruz Mountains near Watsonville and offers yoga retreats, personal retreats, residential programmes and day visits. Its site describes a 380-acre environment with organised practice and community-led educational activities.
+
+![Mount Madonna Center Visit page showing its hilltop campus and a Plan Your Visit heading](shot-mount-madonna-visit-website "Screenshot: Mount Madonna Center Visit page, captured December 2026.")
 
 ### How the Retreat-Centre Model Differs
 
@@ -169,6 +185,8 @@ Official provider: [Mount Madonna visits and retreats](https://mountmadonna.org/
 
 Kripalu Center for Yoga & Health in Stockbridge is known for yoga-oriented learning, mindfulness and residential educational programmes. Its retreat model centres on enrolling in a specific course or stay format instead of choosing only from a menu of spa treatments.
 
+![Kripalu homepage reading Reset. Renew. Return. over a woman in a yoga pose by a lake](shot-kripalu-website "Screenshot: Kripalu homepage, captured December 2026.")
+
 ### Programme Fit Comes Before Resort Style
 
 An intensive yoga course may be valuable to someone seeking structured study but unsuitable for a traveller who wants a flexible leisure schedule. The teacher, skill level, participation expectations and accessibility information are therefore important selection criteria.
@@ -182,6 +200,8 @@ Official provider: [Kripalu](https://kripalu.org/).
 ## 10. Art of Living Retreat Center, North Carolina: Guided Meditation Programmes
 
 Art of Living Retreat Center in Boone offers organised yoga, meditation and retreat experiences in a mountain environment. The centre's calendar includes courses with specific dates and, in some cases, stated prerequisites.
+
+![Art of Living Retreat Center homepage with an aerial view of its campus in the Blue Ridge Mountains](shot-art-of-living-retreat-center-website "Screenshot: Art of Living Retreat Center homepage, captured December 2026.")
 
 ### Best for Travellers Seeking a Defined Course
 
