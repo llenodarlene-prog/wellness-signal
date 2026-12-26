@@ -6,7 +6,7 @@ slug: one-rep-max-calculator
 calc: one-rep-max
 category: fitness
 image: reformer-vs-dumbbell
-updated: 2026-10-31
+updated: 2026-12-26
 related_tools: heart-rate-zone-calculator, running-pace-calculator, walking-calories-burned-calculator
 ---
 
@@ -35,6 +35,27 @@ The Brzycki equation was published by Matt Brzycki in the *Journal of Physical E
 ### A Worked Example
 
 If you bench 185 lb for 5 reps, Epley gives 185 × (1 + 5 ÷ 30), or about 216 lb. Brzycki gives 185 × 36 ÷ 32, or about 208 lb. The average is about 212 lb, and 80% of that is roughly 170 lb.
+
+## How Rounding and Units Work
+
+The calculator keeps full precision while it works, then rounds only what it shows you to the nearest whole pound or kilogram. Ladder percentages are taken from the unrounded estimate, so 80% of 211.98 lb shows as 170 lb.
+
+Here is the same 5-rep set worked by hand in each unit. The kilogram row uses 84 kg, which is about 185 lb.
+
+| Input | Epley | Brzycki | Average | 80% load |
+|---|---|---|---|---|
+| 185 lb × 5 reps | 215.83 → 216 lb | 208.13 → 208 lb | 211.98 → 212 lb | 169.58 → 170 lb |
+| 84 kg × 5 reps | 98.00 → 98 kg | 94.50 → 95 kg | 96.25 → 96 kg | 77.00 → 77 kg |
+
+The two rows agree: 96.25 kg is about 212 lb. Halves round up, which is why Brzycki's 94.50 kg shows as 95.
+
+A few inputs are handled specially:
+
+- **One rep:** the estimate is the weight you entered, since a single is already a max.
+- **Partial reps:** reps are rounded to a whole number before the equations run.
+- **More than 15 reps:** the calculator stops and asks for a shorter set.
+
+The displayed numbers aren't rounded to available plates. Round the working weights to the plates and dumbbells you actually have.
 
 ## How Accurate Are 1RM Estimates?
 
@@ -78,6 +99,22 @@ Equations become less reliable as reps increase, because high-rep sets depend he
 
 You do not need to. Many people train effectively with estimated maximums. If you do test, warm up well, use a spotter or safety bars, and only test lifts you perform with solid technique. Seek professional advice if you have an injury or health condition.
 
+### Which equation does the calculator use?
+
+It uses the Epley and Brzycki equations and shows both, plus their average. The average is the default headline. You can switch the headline to either single equation, and the ladder follows your choice.
+
+### How does rounding affect the result?
+
+Only slightly. The math runs at full precision and the display rounds to the nearest whole pound or kilogram, so a shown result can be up to half a unit off. Percentages use the unrounded estimate, so rounding doesn't stack up down the ladder.
+
+### What happens when I switch weight units?
+
+The unit switch changes the label, not the number. If you enter 185 and switch from lb to kg, the calculator treats it as 185 kg. Re-enter the weight in the new unit, such as 84 kg for 185 lb.
+
+### Why might my estimate differ from an app's estimate?
+
+Apps can use different equations and rules. Strong, for example, only builds its records from sets of 12 or fewer reps. Compare estimates made with the same equation, and expect a few pounds of difference between methods.
+
 ### Does the calculator save my lifts?
 
 No. The calculations run in your browser. Nothing you enter is stored, sent to analytics or shared, and refreshing the page clears your inputs.
@@ -86,3 +123,4 @@ No. The calculations run in your browser. Nothing you enter is stored, sent to a
 
 1. [Brzycki M., *Strength Testing: Predicting a One-Rep Max from Reps-to-Fatigue*, JOPERD 1993](https://doi.org/10.1080/07303084.1993.10606684).
 2. [LeSuer DA et al., *The Accuracy of Prediction Equations for Estimating 1-RM Performance in the Bench Press, Squat, and Deadlift*, J Strength Cond Res 1997](https://journals.lww.com/nsca-jscr/abstract/1997/11000/the_accuracy_of_prediction_equations_for.1.aspx).
+3. [Strong Help Center, *About the Records Screen*](https://help.strongapp.io/article/216-exercise-records-screen). Records use sets of 12 or fewer reps.
