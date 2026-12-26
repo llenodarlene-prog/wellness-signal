@@ -80,7 +80,7 @@ Pro adds the parts that overlap most with Fitbod: a plan and workout generator, 
 
 ## Three-Year Cost: Fitbod vs Hevy
 
-At list prices, assuming no change, three years of Fitbod's annual plan costs $287.97 ($95.99 × 3). Three years of Hevy Pro costs $71.97 ($23.99 × 3). That's a difference of $216.
+At list prices, assuming no change, three years of Fitbod's annual plan costs $287.97 ($95.99 × 3). Three years of Hevy Pro costs $71.97 ($23.99 × 3). That's a difference of $216. Our [strength training app price comparison](/fitness/strength-training-app-prices/) runs the same three-year math for six apps, including lifetime plans.
 
 The saving is real, but it isn't proof of equal value. Hevy Trainer and Fitbod's generator work differently, so try a full training week in the new app before you cancel.
 
