@@ -97,6 +97,33 @@
       return { rows, bars: { title: 'Monthly cost by payment option', items: options, best: best[0] } };
     },
 
+    'app-subscription-cost': v => {
+      const errors = {};
+      if (!(v.monthly >= 0) || v.monthly === null) errors.monthly = 'Enter the monthly plan price.';
+      if (!(v.months >= 1)) errors.months = 'Enter at least one month.';
+      else if (v.months > 120) errors.months = 'Use 120 months or fewer.';
+      const im = Math.round(v.introMonths || 0);
+      if (im > 0 && !(v.introPrice >= 0)) errors.introPrice = 'Enter the introductory price, or set its months to 0.';
+      if (Object.keys(errors).length) return { errors };
+      const m = Math.round(v.months), add = (v.addon || 0) * m;
+      const introN = v.introPrice >= 0 ? Math.min(im, m) : 0;
+      const plans = [['Monthly plan', introN * (v.introPrice || 0) + (m - introN) * v.monthly + add]];
+      if (v.annual > 0) {
+        const years = Math.ceil(m / 12);
+        const first = v.introAnnual > 0 ? v.introAnnual : v.annual;
+        plans.push(['Annual plan', first + (years - 1) * v.annual + add]);
+      }
+      if (v.lifetime > 0) plans.push(['Lifetime plan', v.lifetime + add]);
+      const best = plans.reduce((a, b) => (b[1] < a[1] ? b : a));
+      const rows = [];
+      plans.forEach(([name, total]) => rows.push([`${name}: total / per month`, `${money(total)} / ${money(total / m)}`]));
+      rows.push(['Lowest estimated cost', `${best[0]} (${money(best[1])} over ${m} months)`, true]);
+      if (best[0] !== 'Monthly plan') rows.push(['Saving over the monthly plan', money(plans[0][1] - best[1])]);
+      if (v.lifetime > 0 && v.monthly > 0) rows.push(['Lifetime break-even', `${num(v.lifetime / v.monthly, 1)} months at the standard monthly price`]);
+      if (m % 12 && plans.some(p => p[0] === 'Annual plan')) rows.push(['Note', `${m} months needs ${Math.ceil(m / 12)} annual payments, so the annual total includes unused months.`]);
+      return { rows, bars: { title: `Total cost over ${m} months`, items: plans, best: best[0] } };
+    },
+
     'classpass-cost': v => {
       const errors = {};
       if (!(v.membership >= 0) || v.membership === null) errors.membership = 'Enter your monthly price.';
