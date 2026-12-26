@@ -113,6 +113,15 @@ const cases = {
     const mc = o.classes_per_week * 52 / 12; near(r.options.drop_in.monthly, mc * 35, 'drop'); near(r.options.package.monthly, mc * 30, 'pkg'); near(r.options.membership.monthly, 249 + Math.max(0, mc - 8) * 35, 'mem');
     same(r.lowest, 'package', 'best');
   }],
+  'app-subscription-cost': [[{ monthly_price: 12.99, months: 24, annual_price: 79.99 }, { monthly_price: 12.99, months: 18, annual_price: 79.99, lifetime_price: 199.99 }, { monthly_price: 12.99, months: 24, annual_price: 79.99, intro_months: 1, intro_annual_price: 39.99 }, { monthly_price: 10, months: 6, addon_monthly: 5 }], (o, r) => {
+    const m = o.months, add = (o.addon_monthly || 0) * m, n = Math.min(o.intro_months || 0, m);
+    near(r.monthly_total, n * (o.intro_price || 0) + (m - n) * o.monthly_price + add, 'monthly');
+    if (o.annual_price) near(r.annual_total, (o.intro_annual_price || o.annual_price) + (Math.ceil(m / 12) - 1) * o.annual_price + add, 'annual');
+    if (o.lifetime_price) near(r.lifetime_break_even_months, o.lifetime_price / o.monthly_price, 'be');
+    if (m === 24 && !o.intro_months) { near(r.annual_total, 159.98, 'example'); same(r.cheapest_plan, 'annual', 'best'); near(r.saving_vs_monthly, 311.76 - 159.98, 'saving'); }
+    if (o.intro_annual_price) near(r.annual_total, 119.98, 'intro example');
+    if (m === 6) same(r.cheapest_plan, 'monthly', 'only monthly');
+  }],
   'classpass-cost': [[{ membership: 79, credits: 45, credits_per_class: 8, direct_price: 30 }], (o, r) => {
     near(r.cost_per_class, 8 * 79 / 45, 'cls'); same(r.classes_per_month, 5, 'n'); near(r.credits_left, 5, 'left'); near(r.break_even_credits_per_class, 30 / (79 / 45), 'be');
   }],

@@ -396,6 +396,23 @@ return [
       return ['classes_per_month' => $mc, 'options' => $out, 'lowest' => $best] + ($o['membership_price'] > 0 && $o['drop_in'] > 0 ? ['membership_break_even_classes' => $o['membership_price'] / $o['drop_in']] : []);
     },
   ],
+  'app-subscription-cost' => [
+    'name' => 'Fitness App Subscription Cost Calculator', 'url' => '/fitness-app-subscription-cost-calculator/',
+    'summary' => 'total and effective monthly cost of a fitness app on monthly, annual and lifetime plans, with introductory prices and add-ons',
+    'inputs' => ['monthly_price' => [0, 1000, 'monthly plan price'], 'months' => [1, 120, 'months of use'], 'annual_price' => [0, 5000, 'annual plan price (0 if not offered)', 'default' => 0],
+      'intro_price' => [0, 1000, 'introductory monthly price', 'default' => 0], 'intro_months' => [0, 120, 'months at the introductory price', 'default' => 0],
+      'intro_annual_price' => [0, 5000, 'first-year annual price (0 if none)', 'default' => 0], 'addon_monthly' => [0, 1000, 'paid add-ons per month', 'default' => 0], 'lifetime_price' => [0, 10000, 'lifetime price (0 if not offered)', 'default' => 0]],
+    'run' => function (array $o): array {
+      $m = (int) round($o['months']); $add = $o['addon_monthly'] * $m; $n = min((int) round($o['intro_months']), $m);
+      $p = ['monthly' => $n * $o['intro_price'] + ($m - $n) * $o['monthly_price'] + $add];
+      if ($o['annual_price'] > 0) $p['annual'] = ($o['intro_annual_price'] > 0 ? $o['intro_annual_price'] : $o['annual_price']) + (ceil($m / 12) - 1) * $o['annual_price'] + $add;
+      if ($o['lifetime_price'] > 0) $p['lifetime'] = $o['lifetime_price'] + $add;
+      $best = array_keys($p, min($p))[0]; $r = ['cheapest_plan' => $best, 'saving_vs_monthly' => $p['monthly'] - $p[$best]];
+      foreach ($p as $k => $t) { $r[$k . '_total'] = $t; $r[$k . '_per_month'] = $t / $m; }
+      if ($o['lifetime_price'] > 0 && $o['monthly_price'] > 0) $r['lifetime_break_even_months'] = $o['lifetime_price'] / $o['monthly_price'];
+      return $r;
+    },
+  ],
   'classpass-cost' => [
     'name' => 'ClassPass Cost and Credit Calculator', 'url' => '/classpass-cost-calculator/',
     'summary' => 'ClassPass cost per credit and per class, classes a month, and comparison with a direct drop-in price',
