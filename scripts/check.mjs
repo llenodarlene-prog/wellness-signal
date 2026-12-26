@@ -49,7 +49,10 @@ for (const f of ['dist/mcp/index.php', 'dist/mcp/calculators.php', 'dist/mcp/ser
     if (/rel="[^"]*sponsored/.test(unpaid) || unpaid.includes('sponsored-label')) throw new Error('weightlifting apps: unpaid page has a sponsored marker');
     if (!/href="https:\/\/help\.strongapp\.io[^"]*" rel="noopener"/.test(unpaid)) throw new Error('weightlifting apps: editorial links changed');
   }
-  for (const [path, brand, href] of [['/fitness/fitbod-alternatives/', 'Polaris Health', 'https://polarishealth.ai/'], ['/fitness/workout-planner-apps/', 'Gym Life', 'https://gymlifeapp.com']]) {
+  // Polaris Health placement removed December 2026: the Fitbod guide is unpaid again.
+  const fitbod = await read('/fitness/fitbod-alternatives/');
+  if (fitbod && (/rel="[^"]*sponsored/.test(fitbod) || fitbod.includes('sponsored-label') || fitbod.includes('Polaris'))) throw new Error('fitbod alternatives: sponsored placement markers remain after removal');
+  for (const [path, brand, href] of [['/fitness/workout-planner-apps/', 'Gym Life', 'https://gymlifeapp.com']]) {
     const html = await read(path);
     if (!html) continue;
     if (!html.includes(`href="${href}" rel="sponsored noopener"`)) throw new Error(`${path}: paid link to ${href} lost rel="sponsored noopener"`);
