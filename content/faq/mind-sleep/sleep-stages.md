@@ -5,7 +5,7 @@ seo_title: Sleep Stages FAQ: REM, Deep and Core Sleep Explained
 description: What are the stages of sleep? Clear, sourced answers on REM, deep sleep, core and light sleep, sleep cycles and what your sleep tracker can and can't tell you.
 icon: moon-stars
 category: mind-sleep
-updated: 2026-11-02
+updated: 2026-12-26
 group_icons: Sleep Stages Explained=chart-bar | Deep Sleep=moon | REM Sleep=eye | Core and Light Sleep=zzz | Tracking Your Stages=device-watch
 related_tools: sleep-cycle-calculator, sleep-debt-calculator, heart-rate-zone-calculator
 ---
@@ -31,7 +31,7 @@ There are two types of sleep: rapid eye movement (REM) sleep and non-REM sleep. 
 
 ### How long is a sleep cycle?
 
-One full cycle takes about 80 to 100 minutes, according to the NHLBI. Most people go through four to six cycles a night, and you may wake briefly between them. Our [Sleep Cycle Calculator](/sleep-cycle-calculator/) uses a 90-minute midpoint to suggest bedtimes.
+One full cycle takes about 80 to 100 minutes, according to the NHLBI. Most people go through four to six cycles a night, and you may wake briefly between them. The cycles aren't identical. The NHLBI notes that you spend more time in deep stage 3 sleep early in the night and get more REM sleep later. So waking much earlier than usual mostly trims the later, REM-heavy part of the night. Our [Sleep Cycle Calculator](/sleep-cycle-calculator/) uses a 90-minute midpoint to suggest bedtimes.
 
 ### Do the stages change through the night?
 
@@ -71,7 +71,7 @@ Most dreaming happens during REM sleep, though some happens in non-REM sleep too
 
 ### Why can't you move during REM sleep?
 
-Your arm and leg muscles become temporarily paralyzed during REM sleep. NINDS explains that this stops you from acting out your dreams. The NHLBI describes the same effect as muscles going limp. It's a normal part of healthy sleep.
+Your arm and leg muscles become temporarily paralyzed during REM sleep. NINDS explains that this stops you from acting out your dreams. The NHLBI describes the same effect as muscles going limp. It's a normal part of healthy sleep. During REM your eyes twitch and your brain is active, while your limbs stay still.
 
 ## Core and Light Sleep
 
