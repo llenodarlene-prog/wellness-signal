@@ -47,7 +47,7 @@ This is a feature-and-access comparison, not a hands-on performance test. We did
 | Strava | Outdoor activity | Recording and community participation | Several route, goal and analysis features are paid |
 | adidas Running | Running and walking | Activity tracking and selected community features | Check current plan for coaching and training features |
 
-These are service summaries rather than guarantees of permanent pricing. App providers may change features, regional availability and trial conditions, so confirm the plan screen before entering payment details.
+These are service summaries rather than guarantees of permanent pricing. App providers may change features, regional availability and trial conditions, so confirm the plan screen before entering payment details. If you decide a strength app is worth paying for, the [strength training app price comparison](/fitness/strength-training-app-prices/) shows what six of them cost by month, year and lifetime plan.
 
 ## 1. Nike Training Club: Best for Free Guided Workouts
 
