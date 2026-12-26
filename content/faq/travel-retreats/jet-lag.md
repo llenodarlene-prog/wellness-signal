@@ -5,7 +5,7 @@ seo_title: "Jet Lag FAQ: How Long It Lasts and How to Get Over It"
 description: How long does jet lag last? Sourced answers on symptoms, east vs west travel, preparing before you fly, light, melatonin and sleeping on the plane.
 icon: plane
 category: travel-retreats
-updated: 2026-11-13
+updated: 2026-12-26
 group_icons: Understanding Jet Lag=help-circle | Before You Fly=calendar | On the Trip and After=sunrise
 related_tools: jet-lag-calculator, sleep-cycle-calculator, sleep-debt-calculator
 ---
@@ -56,11 +56,19 @@ Sleep loss during travel can make jet lag symptoms worse, the CDC Yellow Book sa
 
 ### How does light help with jet lag?
 
-Light is one of the main signals that resets your body clock. The CDC Yellow Book advises getting as much natural light as you can at your destination, and lists timed light exposure among the standard approaches for jet lag disorder. A [Jet Lag Calculator](/jet-lag-calculator/) can help you plan.
+Light is one of the main signals that resets your body clock. The CDC Yellow Book advises getting as much natural light as you can at your destination, and lists timed light exposure among the standard approaches for jet lag disorder. Direction matters. Bright morning light shifts your clock earlier, which helps after flying east. Evening light shifts it later, which helps after flying west. A [Jet Lag Calculator](/jet-lag-calculator/) can help you plan.
 
 ### Does melatonin help with jet lag?
 
-The CDC Yellow Book notes that the American Academy of Sleep Medicine's options for jet lag disorder include timed melatonin. Timing matters, and melatonin isn't right for everyone. Talk to a clinician before using it, especially if you take other medicines or have health conditions.
+The CDC Yellow Book notes that the American Academy of Sleep Medicine's options for jet lag disorder include timed melatonin. Timing matters, and melatonin isn't right for everyone. The Yellow Book says 0.5 to 1 mg is often enough to shift the body clock, and it doesn't recommend high doses above 5 mg. For eastward trips, its guidance is to take it about 90 minutes before bed. Melatonin isn't regulated by the FDA, so talk to a clinician first, especially if you take other medicines.
+
+### Is it worth adjusting for a short trip?
+
+Often not. For trips shorter than 2 days, the CDC Yellow Book suggests keeping to your home time zone schedule where you can, rather than trying to shift your body clock.
+
+### Should I drink coffee to fight jet lag?
+
+Caffeine can help you stay alert during the local day, but timing matters. The CDC Yellow Book suggests stopping caffeine about 6 hours before bedtime after you arrive. It also notes that caffeine and alcohol can both add to dehydration, which can make jet lag symptoms worse.
 
 ### What can I do to sleep better after I land?
 
