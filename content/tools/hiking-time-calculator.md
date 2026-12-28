@@ -76,6 +76,10 @@ No. It adds no time for descents, which is its best-known weakness. Allow extra 
 
 Naismith's rule adds 1 hour for every 600 meters of climbing, which is about 10 minutes per 330 feet.
 
+### How Long Does It Take to Hike 4 Miles?
+
+About 1 hour 20 minutes on flat ground at Naismith's 3 mph. Add 1,000 feet of climbing and it's about 1 hour 50 minutes, before breaks.
+
 ### Is My Information Stored?
 
 No. The calculator runs entirely in your browser. It needs no account, doesn't save your entries and doesn't send them anywhere. Closing or refreshing the page clears everything you entered.
