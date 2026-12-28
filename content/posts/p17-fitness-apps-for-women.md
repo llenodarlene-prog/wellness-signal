@@ -20,7 +20,7 @@ Women's fitness apps cover a much wider market than programs designed exclusivel
 
 The best choice among fitness apps for women depends on the kind of training someone will actually follow. A person looking for a progressive strength program needs different features from someone who wants short home workouts, Pilates, or a large on-demand class library.
 
-The category is commercially significant. Grand View Research estimates the global women's health app market at **$5.3 billion in 2025**, with North America representing 38% of revenue. Its broader category includes fitness and nutrition, menstrual health, pregnancy, menopause, and other health applications, so the figure should not be treated as the size of women's fitness apps alone.
+The category is commercially significant. Grand View Research estimates the global women's health app market at **$5.3 billion in 2025**, with North America representing 38% of revenue. Its broader category includes fitness and nutrition, menstrual health, pregnancy, menopause (see our guide to [menopause wellness](/wellness/menopause-wellness/)), and other health applications, so the figure should not be treated as the size of women's fitness apps alone.
 
 ## Key Takeaways
 

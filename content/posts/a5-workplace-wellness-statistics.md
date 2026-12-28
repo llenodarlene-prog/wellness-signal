@@ -66,7 +66,7 @@ Environmental changes show a similar gap between engagement and outcomes. Review
 
 ## Measuring Program Performance
 
-Employers can distinguish eligible employees, first-time users, ongoing participants and measurable outcomes. A program's purpose should determine the appropriate success metric rather than relying exclusively on enrollment totals. Small employers can start with low-cost [employee wellness challenges](/work-wellness/employee-wellness-challenges-small-teams/) before comparing [employee wellness software](/work-wellness/employee-wellness-software-small-teams/) for small teams.
+Employers can distinguish eligible employees, first-time users, ongoing participants and measurable outcomes. A program's purpose should determine the appropriate success metric rather than relying exclusively on enrollment totals, a shift covered in our look at [workplace wellness programs](/work-wellness/workplace-wellness-programs/). Outcome measures matter most for problems like [employee burnout](/work-wellness/employee-burnout/), which Gallup tracks quarterly. Small employers can start with low-cost [employee wellness challenges](/work-wellness/employee-wellness-challenges-small-teams/) before comparing [employee wellness software](/work-wellness/employee-wellness-software-small-teams/) for small teams.
 
 {{calc:wellness-cost-participant}}
 
