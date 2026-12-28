@@ -77,6 +77,10 @@ Multiply the total for one treatment by the number of visits you plan. A $351 tr
 
 That depends on where you live and how your clinic bills. The calculator applies your tax rate to the full subtotal, fees included. Leave the tax field at 0 if your quote already includes tax.
 
+### How Much Do 155 Units of Botox Cost?
+
+Multiply 155 by your price per unit. At $15 a unit, 155 units comes to $2,325 before fees and tax. 155 units is the FDA-labeled total dose of Botox for chronic migraine, given as 31 injections of 5 units. That's a medical treatment with its own pricing and coverage, so ask the prescriber's office or your insurer rather than relying on a cosmetic unit price.
+
 ### Is My Information Stored?
 
 No. The calculator runs entirely in your browser. It needs no account, doesn't save your entries and doesn't send them anywhere. Closing or refreshing the page clears everything you entered.
@@ -84,3 +88,4 @@ No. The calculator runs entirely in your browser. It needs no account, doesn't s
 ## Sources
 
 1. [BOTOX Cosmetic (onabotulinumtoxinA) prescribing information, DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=485d9b71-6881-42c5-a620-a4360c7192ab). Units are not interchangeable with other botulinum toxin products.
+2. [BOTOX (onabotulinumtoxinA) prescribing information, DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33d066a9-34ff-4a1a-b38b-d10983df3300). Chronic migraine dose of 155 units, 5 units at each of 31 sites.
