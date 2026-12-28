@@ -19,6 +19,8 @@ draft: false
 
 A walking pad isn't just a small treadmill. Most are built for slow walking, easy storage and use under a standing desk. A full treadmill is built for a much wider range of speeds and workouts.
 
+So is a walking pad as good as a treadmill? For slow walking under a desk, yes, and it's easier to store. For running, incline training or faster workouts, no: a full treadmill does much more.
+
 That's why the walking pad vs treadmill choice starts with your routine, not the spec sheet. Someone trying to sit less during the workday has a different problem from someone training for a 10K.
 
 Here's how they compare, and what the research on walking while you work really shows.

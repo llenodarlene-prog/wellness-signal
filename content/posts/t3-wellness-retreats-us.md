@@ -1,9 +1,9 @@
 ---
 content_id: WS-T3
 type: Blog
-title: 10 Wellness Retreats in the US Compared by Programme, Setting and Inclusions
-seo_title: 10 Wellness Retreats in the US: Programmes Compared
-description: Compare 10 wellness retreats in the US by location, fitness programmes, spa access, guided activities, inclusions and booking considerations.
+title: 10 Wellness Retreats in the US Compared by Program, Setting and Inclusions
+seo_title: 10 Wellness Retreats in the US: Programs Compared
+description: Compare 10 wellness retreats in the US by location, fitness programs, spa access, guided activities, inclusions and booking considerations.
 primary_keyword: wellness retreats in the us
 keywords: wellness retreats in the us, best wellness retreats usa, wellness resorts usa, all inclusive wellness retreats
 category: travel-retreats
@@ -15,39 +15,39 @@ role: hub
 draft: false
 ---
 
-# 10 Wellness Retreats in the US Compared by Programme, Setting and Inclusions
+# 10 Wellness Retreats in the US Compared by Program, Setting and Inclusions
 
 A wellness retreat can mean an intensive hiking itinerary, a quiet meditation weekend, or a luxury resort with an extensive menu of optional spa services. Those experiences are not directly comparable, even when every provider describes its stay as a wellness retreat.
 
-For travellers researching wellness retreats in the US, the useful questions are how the day is structured, what the quoted package includes, and whether the programme suits the traveller's interests and physical abilities. This guide compares ten distinct destinations and retreat formats using provider-published information available in October 2026, without treating marketing promises as verified health outcomes.
+For travelers researching wellness retreats in the US, the useful questions are how the day is structured, what the quoted package includes, and whether the program suits the traveler's interests and physical abilities. This guide compares ten distinct destinations and retreat formats using provider-published information available in October 2026, without treating marketing promises as verified health outcomes.
 
 ## Key Takeaways
 
 - **Best for broad wellness programming:** Canyon Ranch Tucson and Miraval offer substantial schedules covering movement, mindfulness and spa experiences, but paid services and credits vary by package.
 - **Best for a set-programme experience:** Golden Door and The Ranch offer more structured approaches than a conventional spa weekend, although individual itinerary details should be confirmed before booking.
 - **Best for lakeside activities:** Lake Austin Spa Resort includes dining, wellness activities and selected water-based experiences within its overnight resort model; hands-on treatments can cost extra.
-- **Best for meditation and yoga immersion:** Mount Madonna, Kripalu and Art of Living offer retreat-centre formats rather than primarily luxury-resort stays.
+- **Best for meditation and yoga immersion:** Mount Madonna, Kripalu and Art of Living offer retreat-center formats rather than primarily luxury-resort stays.
 - **Do not compare headline room rates alone:** A package with food, classes, taxes and gratuities included may differ substantially from one where treatments and workshops are separately charged.
 - **A retreat is not medical treatment:** Activities and wellness marketing claims should be evaluated separately from evidence of clinical benefit.
 
 ## How These Wellness Retreats Were Selected
 
-The list prioritises US-based destinations with published information about overnight retreats, regular wellness programming or retreat-centre experiences. It intentionally includes several operating models so readers can compare a personalised resort stay against a scheduled yoga, meditation or fitness programme. Programmes designed specifically for women are compared separately in [wellness retreats for women](/travel-retreats/wellness-retreats-for-women-us/).
+The list prioritises US-based destinations with published information about overnight retreats, regular wellness programming or retreat-center experiences. It intentionally includes several operating models so readers can compare a personalised resort stay against a scheduled yoga, meditation or fitness program. Programs designed specifically for women are compared separately in [wellness retreats for women](/travel-retreats/wellness-retreats-for-women-us/).
 
-This is an editorial comparison based on publicly available descriptions, not a ranking from personal visits, mystery shopping or clinical testing. Properties are included for distinct programme types, while inclusion rules, dates and prices should be rechecked directly with the operator before payment.
+This is an editorial comparison based on publicly available descriptions, not a ranking from personal visits, mystery shopping or clinical testing. Properties are included for distinct program types, while inclusion rules, dates and prices should be rechecked directly with the operator before payment.
 
-| Retreat or provider | Location | Programme emphasis | Package model |
+| Retreat or provider | Location | Program emphasis | Package model |
 |---|---|---|---|
 | Canyon Ranch Tucson | Tucson, Arizona | Fitness, nutrition, spa and expert-led sessions | Inclusive stays; selected services/packages differ |
 | Miraval Arizona | Tucson area, Arizona | Mindfulness, movement and spa | Inclusive packages with credits and paid options |
-| Golden Door | San Marcos, California | Structured fitness, hiking and spa | Residential programme; confirm weekly inclusions |
-| The Ranch Malibu | Malibu area, California | Hiking and structured fitness | Scheduled multi-day programme |
+| Golden Door | San Marcos, California | Structured fitness, hiking and spa | Residential program; confirm weekly inclusions |
+| The Ranch Malibu | Malibu area, California | Hiking and structured fitness | Scheduled multi-day program |
 | Lake Austin Spa Resort | Austin, Texas | Spa, fitness and lakeside activities | Inclusive overnight resort packages |
 | Miraval Berkshires | Lenox, Massachusetts | Mindfulness, seasonal outdoor activities | Inclusive packages with credits and paid options |
 | Canyon Ranch Lenox | Lenox, Massachusetts | Broad fitness and wellness programming | Multiple inclusive stay formats |
-| Mount Madonna Center | Watsonville, California | Yoga, meditation and community practice | Programmes or personal retreats |
-| Kripalu Center | Stockbridge, Massachusetts | Yoga, meditation and learning retreats | Scheduled programmes and accommodations |
-| Art of Living Retreat Center | Boone, North Carolina | Meditation, yoga and guided retreats | Programme-based stays |
+| Mount Madonna Center | Watsonville, California | Yoga, meditation and community practice | Programs or personal retreats |
+| Kripalu Center | Stockbridge, Massachusetts | Yoga, meditation and learning retreats | Scheduled programs and accommodations |
+| Art of Living Retreat Center | Boone, North Carolina | Meditation, yoga and guided retreats | Program-based stays |
 
 *The table shows programme categories, not guaranteed inclusions for specific dates. No affiliate links appear in the table.*
 
@@ -61,7 +61,7 @@ Canyon Ranch Tucson brings together fitness classes, nutrition guidance, spa fac
 
 ### Who the Resort Is Best Suited For
 
-The wide activity schedule makes the property a reasonable option for travellers who want flexibility to combine movement, mindfulness and education. Someone looking for one very specialised goal should compare the relevant designed experience against the flexible stay, because the included sessions and costs will differ.
+The wide activity schedule makes the property a reasonable option for travelers who want flexibility to combine movement, mindfulness and education. Someone looking for one very specialized goal should compare the relevant designed experience against the flexible stay, because the included sessions and costs will differ.
 
 ### What to Check Before Booking
 
@@ -75,7 +75,7 @@ Miraval Arizona is part of the Miraval resort collection, which emphasises mindf
 
 ![Miraval Resorts homepage reading Life in Balance over a palm-shaded pool terrace](shot-miraval-resorts-website "Screenshot: Miraval Resorts homepage, captured December 2026.")
 
-### How Its Flexible Programme Works
+### How Its Flexible Program Works
 
 This format suits guests who prefer choosing among several activities rather than following a fixed itinerary from morning to evening. The practical distinction is between included group sessions and private treatments, which may draw down a credit or create additional charges.
 
@@ -85,7 +85,7 @@ Do not interpret an advertised resort credit as cash savings unless you would ot
 
 Official provider: [Miraval Resorts](https://www.miravalresorts.com/).
 
-## 3. Golden Door, California: A Structured Residential Programme
+## 3. Golden Door, California: A Structured Residential Program
 
 Golden Door in San Marcos promotes a residential wellness experience combining fitness classes, private hiking trails, personal training, meals and spa services. Its own site describes 80 rejuvenating classes, 30 miles of private hiking trails and a massage each day as elements of the experience.
 
@@ -93,27 +93,27 @@ Golden Door in San Marcos promotes a residential wellness experience combining f
 
 ### Why It Differs From a Standard Spa Stay
 
-The emphasis is on a sustained programme rather than a room with optional wellness amenities. That may appeal to travellers who want their daily activities organised, but the experience is less appropriate if the main goal is an unstructured sightseeing holiday.
+The emphasis is on a sustained program rather than a room with optional wellness amenities. That may appeal to travelers who want their daily activities organized, but the experience is less appropriate if the main goal is an unstructured sightseeing holiday.
 
 ### Questions About Schedule and Suitability
 
-Ask about the current residential programme, its length, optional activities and any accommodations for mobility limitations or dietary needs. Provider descriptions establish that activities are offered, but they do not establish medical outcomes for individual guests.
+Ask about the current residential program, its length, optional activities and any accommodations for mobility limitations or dietary needs. Provider descriptions establish that activities are offered, but they do not establish medical outcomes for individual guests.
 
 Official provider: [Golden Door](https://goldendoor.com/).
 
 ## 4. The Ranch Malibu, California: Fitness and Hiking Focus
 
-The Ranch is associated with structured wellness retreats centred on outdoor movement, fitness and dietary programming. A schedule-based fitness retreat differs from a spa resort because the activities, exertion and group expectations may shape much of the day.
+The Ranch is associated with structured wellness retreats centered on outdoor movement, fitness and dietary programming. A schedule-based fitness retreat differs from a spa resort because the activities, exertion and group expectations may shape much of the day.
 
 ![The Ranch homepage reading A Return to What Matters over a close-up of lavender](shot-the-ranch-malibu-website "Screenshot: The Ranch homepage, captured December 2026.")
 
-### Choosing an Intensive Activity Programme
+### Choosing an Intensive Activity Program
 
-For readers seeking organised exercise, that structure may be part of the attraction. However, the intensity of hikes and workouts, available modifications and any pre-arrival requirements deserve more scrutiny than the aesthetics of the property. If you plan to hike independently before or after a retreat, our comparison of the [best hiking apps](/travel-retreats/best-hiking-apps/) covers offline maps and trail navigation.
+For readers seeking organized exercise, that structure may be part of the attraction. However, the intensity of hikes and workouts, available modifications and any pre-arrival requirements deserve more scrutiny than the aesthetics of the property. If you plan to hike independently before or after a retreat, our comparison of the [best hiking apps](/travel-retreats/best-hiking-apps/) covers offline maps and trail navigation.
 
 ### Booking Information to Confirm
 
-Confirm the exact location and duration of the currently offered programme, what food and transport are included, and whether the operator can accommodate personal health or mobility considerations. Published programme variations can change, so do not assume a schedule from an older article still applies.
+Confirm the exact location and duration of the currently offered program, what food and transport are included, and whether the operator can accommodate personal health or mobility considerations. Published program variations can change, so do not assume a schedule from an older article still applies.
 
 Official provider: [The Ranch](https://www.theranchlife.com/).
 
@@ -125,7 +125,7 @@ Lake Austin Spa Resort offers a different model, combining a lakeside setting wi
 
 ### What Makes the Stay Distinct
 
-The property provides opportunities for guests who want an active day involving yoga, guided outings or time on the water without committing to a rigid fitness programme. This breadth may be more appealing to mixed-interest groups than a retreat where every participant follows the same demanding schedule.
+The property provides opportunities for guests who want an active day involving yoga, guided outings or time on the water without committing to a rigid fitness program. This breadth may be more appealing to mixed-interest groups than a retreat where every participant follows the same demanding schedule.
 
 ### Included Activities Versus Spa Treatments
 
@@ -141,7 +141,7 @@ Miraval Berkshires places resort-style wellness programming in the wooded landsc
 
 ### Seasonal Activities Make a Difference
 
-A hiking-focused visit in autumn is a different experience from a winter stay centred on indoor classes and spa use. Travellers should inspect the calendar for their particular dates rather than assume every advertised activity operates year-round.
+A hiking-focused visit in autumn is a different experience from a winter stay centered on indoor classes and spa use. Travelers should inspect the calendar for their particular dates rather than assume every advertised activity operates year-round.
 
 ### Compare Package Credits Carefully
 
@@ -155,9 +155,9 @@ Canyon Ranch's Lenox resort offers another approach to wellness travel in the Be
 
 ![Canyon Ranch homepage reading Your Journey to Wellness, with a couple on a terrace overlooking woodland](shot-canyon-ranch-website "Screenshot: Canyon Ranch homepage, captured December 2026.")
 
-### A Useful Choice for Returning Retreat Travellers
+### A Useful Choice for Returning Retreat Travelers
 
-The opportunity to select from different scheduled events can suit people interested in a specific programme as well as those who prefer a flexible stay. However, the list of activities available on the main website should not replace the schedule and package terms for the actual booking period.
+The opportunity to select from different scheduled events can suit people interested in a specific program as well as those who prefer a flexible stay. However, the list of activities available on the main website should not replace the schedule and package terms for the actual booking period.
 
 ### Evaluate the Complete Experience
 
@@ -165,61 +165,61 @@ Check which scheduled classes are part of the rate, whether particular services 
 
 Official provider: [Canyon Ranch resort collection](https://www.canyonranch.com/).
 
-## 8. Mount Madonna Center, California: Yoga and Retreat-Centre Practice
+## 8. Mount Madonna Center, California: Yoga and Retreat-Center Practice
 
-Mount Madonna Center sits in the Santa Cruz Mountains near Watsonville and offers yoga retreats, personal retreats, residential programmes and day visits. Its site describes a 380-acre environment with organised practice and community-led educational activities.
+Mount Madonna Center sits in the Santa Cruz Mountains near Watsonville and offers yoga retreats, personal retreats, residential programs and day visits. Its site describes a 380-acre environment with organized practice and community-led educational activities.
 
 ![Mount Madonna Center Visit page showing its hilltop campus and a Plan Your Visit heading](shot-mount-madonna-visit-website "Screenshot: Mount Madonna Center Visit page, captured December 2026.")
 
-### How the Retreat-Centre Model Differs
+### How the Retreat-Center Model Differs
 
-This is better approached as a learning and practice experience than as a premium spa-hotel comparison. Travellers may find greater value in the teaching, schedule and residential community than in luxury amenities or cosmetic services.
+This is better approached as a learning and practice experience than as a premium spa-hotel comparison. Travelers may find greater value in the teaching, schedule and residential community than in luxury amenities or cosmetic services.
 
-### Check the Programme Rather Than the Property Alone
+### Check the Program Rather Than the Property Alone
 
-Some events are one-day visits, while others involve overnight stays or multi-day study. Confirm who can attend, whether a programme has prerequisites and how lodging, food and teaching fees are billed.
+Some events are one-day visits, while others involve overnight stays or multi-day study. Confirm who can attend, whether a program has prerequisites and how lodging, food and teaching fees are billed.
 
 Official provider: [Mount Madonna visits and retreats](https://mountmadonna.org/visit/).
 
 ## 9. Kripalu Center, Massachusetts: Yoga and Educational Retreats
 
-Kripalu Center for Yoga & Health in Stockbridge is known for yoga-oriented learning, mindfulness and residential educational programmes. Its retreat model centres on enrolling in a specific course or stay format instead of choosing only from a menu of spa treatments.
+Kripalu Center for Yoga & Health in Stockbridge is known for yoga-oriented learning, mindfulness and residential educational programs. Its retreat model centers on enrolling in a specific course or stay format instead of choosing only from a menu of spa treatments.
 
 ![Kripalu homepage reading Reset. Renew. Return. over a woman in a yoga pose by a lake](shot-kripalu-website "Screenshot: Kripalu homepage, captured December 2026.")
 
-### Programme Fit Comes Before Resort Style
+### Program Fit Comes Before Resort Style
 
-An intensive yoga course may be valuable to someone seeking structured study but unsuitable for a traveller who wants a flexible leisure schedule. The teacher, skill level, participation expectations and accessibility information are therefore important selection criteria.
+An intensive yoga course may be valuable to someone seeking structured study but unsuitable for a traveler who wants a flexible leisure schedule. The teacher, skill level, participation expectations and accessibility information are therefore important selection criteria.
 
-### Review Accommodation and Programme Fees
+### Review Accommodation and Program Fees
 
-Course tuition, accommodation and meal arrangements may depend on the selected offering. Rather than relying on a published starting figure from a travel roundup, obtain the total checkout amount for the date, programme and accommodation type.
+Course tuition, accommodation and meal arrangements may depend on the selected offering. Rather than relying on a published starting figure from a travel roundup, obtain the total checkout amount for the date, program and accommodation type.
 
 Official provider: [Kripalu](https://kripalu.org/).
 
-## 10. Art of Living Retreat Center, North Carolina: Guided Meditation Programmes
+## 10. Art of Living Retreat Center, North Carolina: Guided Meditation Programs
 
-Art of Living Retreat Center in Boone offers organised yoga, meditation and retreat experiences in a mountain environment. The centre's calendar includes courses with specific dates and, in some cases, stated prerequisites.
+Art of Living Retreat Center in Boone offers organized yoga, meditation and retreat experiences in a mountain environment. The center's calendar includes courses with specific dates and, in some cases, stated prerequisites.
 
 ![Art of Living Retreat Center homepage with an aerial view of its campus in the Blue Ridge Mountains](shot-art-of-living-retreat-center-website "Screenshot: Art of Living Retreat Center homepage, captured December 2026.")
 
-### Best for Travellers Seeking a Defined Course
+### Best for Travelers Seeking a Defined Course
 
-The structured format is most relevant when the visitor is interested in the particular teaching offered, rather than booking a generic wellness break. It is important to check the programme content and teacher rather than assume different courses provide interchangeable experiences.
+The structured format is most relevant when the visitor is interested in the particular teaching offered, rather than booking a generic wellness break. It is important to check the program content and teacher rather than assume different courses provide interchangeable experiences.
 
 ### Verify Eligibility, Length and Inclusions
 
-Some courses require completion of earlier programmes, and durations differ. Confirm current programme availability, arrival and departure rules, food, accommodation, cancellation terms and whether fees cover the full residential experience.
+Some courses require completion of earlier programs, and durations differ. Confirm current program availability, arrival and departure rules, food, accommodation, cancellation terms and whether fees cover the full residential experience.
 
 Official provider: [Art of Living Retreat Center](https://artoflivingretreatcenter.org/).
 
 ## How to Compare Wellness Retreat Costs
 
-The phrase all-inclusive can conceal substantial differences between operators. Some include meals, scheduled group activities, gratuities and amenities, while private wellness services, premium workshops or specialised consultations may still attract charges.
+The phrase all-inclusive can conceal substantial differences between operators. Some include meals, scheduled group activities, gratuities and amenities, while private wellness services, premium workshops or specialized consultations may still attract charges.
 
 Before paying, compare the full cost of a realistic itinerary that includes the activities you actually want. A lower room rate can be offset by additional classes, meals, private sessions, transport and service fees.
 
-1. **Length and schedule:** Decide whether you want a flexible stay, a weekend workshop or a multi-day structured programme.
+1. **Length and schedule:** Decide whether you want a flexible stay, a weekend workshop or a multi-day structured program.
 2. **Included meals:** Verify how many meals and drinks are covered, especially on arrival and departure days.
 3. **Included activity access:** Check whether the experiences of interest are group classes, private sessions or separately priced treatments.
 4. **Physical demands:** Review hiking distances, intensity, prerequisites and possible modifications before booking.
@@ -240,11 +240,11 @@ Inclusions depend on the operator and package. Many properties include accommoda
 
 ### How Long Should a Wellness Retreat Be?
 
-A weekend may be enough to experience classes and a change of setting, while a longer stay allows more time for a structured programme. The appropriate duration depends on travel time, physical demands, budget, course prerequisites and the activities you hope to attend.
+A weekend may be enough to experience classes and a change of setting, while a longer stay allows more time for a structured program. The appropriate duration depends on travel time, physical demands, budget, course prerequisites and the activities you hope to attend.
 
 ### Are US Wellness Retreats Only for Experienced Fitness Enthusiasts?
 
-No. Some retreats emphasise strenuous hiking or intensive exercise, but others centre on meditation, gentle movement, learning and spa experiences. Readers should confirm activity levels, accessibility provisions and any health requirements rather than assuming every advertised wellness retreat is suitable for all participants.
+No. Some retreats emphasise strenuous hiking or intensive exercise, but others center on meditation, gentle movement, learning and spa experiences. Readers should confirm activity levels, accessibility provisions and any health requirements rather than assuming every advertised wellness retreat is suitable for all participants.
 
 ### Are Wellness Retreats Medically Proven to Improve Health?
 
@@ -252,13 +252,13 @@ A particular retreat's advertised outcome is not proof of clinical effectiveness
 
 ### Can I Book a Wellness Resort Through an Affiliate Travel Site?
 
-Sometimes, but the reservation listing may cover accommodations without including the retreat's specialist programme. Before booking through a third party, compare the advertised inclusions with the operator's official package details and confirm cancellations, taxes, credits and treatment eligibility.
+Sometimes, but the reservation listing may cover accommodations without including the retreat's specialist program. Before booking through a third party, compare the advertised inclusions with the operator's official package details and confirm cancellations, taxes, credits and treatment eligibility.
 
-## Choosing a Retreat by Programme Rather Than Reputation
+## Choosing a Retreat by Program Rather Than Reputation
 
-A good retreat choice starts with the experience the traveller intends to have. A fixed hiking schedule, mindfulness workshop and inclusive spa stay can all be worthwhile, but they ask different things of guests and include different services.
+A good retreat choice starts with the experience the traveler intends to have. A fixed hiking schedule, mindfulness workshop and inclusive spa stay can all be worthwhile, but they ask different things of guests and include different services.
 
-The most practical comparison is the current programme schedule and full price for a particular date. Treat promotional health claims cautiously, and confirm the exact package with the provider before booking.
+The most practical comparison is the current program schedule and full price for a particular date. Treat promotional health claims cautiously, and confirm the exact package with the provider before booking.
 
 ## Sources and Verification
 
@@ -271,4 +271,4 @@ The most practical comparison is the current programme schedule and full price f
 - [Kripalu](https://kripalu.org/).
 - [Art of Living Retreat Center](https://artoflivingretreatcenter.org/).
 
-**Editorial methodology:** Official provider information was checked in October 2026. No first-hand visits, comparative quality testing or verified live package quotes are claimed. Programme calendars, pricing and availability can change, so the article deliberately does not invent fixed nightly rates or unsupported rankings.
+**Editorial methodology:** Official provider information was checked in October 2026. No first-hand visits, comparative quality testing or verified live package quotes are claimed. Program calendars, pricing and availability can change, so the article deliberately does not invent fixed nightly rates or unsupported rankings.

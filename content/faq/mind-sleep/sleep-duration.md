@@ -100,7 +100,7 @@ The clearest sign is a pattern of fewer than 7 hours on most nights. Track a nor
 2. **Find your average.** Add the hours and divide by seven.
 3. **Compare with the guideline.** Under 7 hours on average means you're short.
 
-The [Sleep Debt Calculator](/sleep-debt-calculator/) does the maths for you and charts each night.
+The [Sleep Debt Calculator](/sleep-debt-calculator/) does the math for you and charts each night.
 
 ### When should I talk to a doctor about my sleep?
 

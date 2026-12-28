@@ -59,7 +59,7 @@ At unchanged list prices, five annual payments would total $995 for One, $1,195 
 
 ## What Happens When Membership Ends
 
-WHOOP's cancellation guidance states that the device stops collecting, uploading and analysing biometric data after membership access expires. Customers need to consider that restriction when comparing the service with wearables offering independent basic functionality.
+WHOOP's cancellation guidance states that the device stops collecting, uploading and analyzing biometric data after membership access expires. Customers need to consider that restriction when comparing the service with wearables offering independent basic functionality.
 
 ### Contract Commitments and Monthly Billing
 

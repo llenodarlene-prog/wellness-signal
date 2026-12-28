@@ -68,7 +68,7 @@ If you split time between Pilates and lifting, the article on [Pilates vs streng
 
 The calculator assumes your attendance stays steady and that every class is priced the same. It does not include taxes, late-cancel or no-show fees, contract terms, cancellation notice periods or price changes. It also does not account for classes that expire before you use them.
 
-Results are estimates based on the numbers you enter. They are not a quote and do not reflect any specific studio's pricing. Nothing you enter is stored or sent anywhere; the maths runs in your browser.
+Results are estimates based on the numbers you enter. They are not a quote and do not reflect any specific studio's pricing. Nothing you enter is stored or sent anywhere; the math runs in your browser.
 
 ## FAQs
 

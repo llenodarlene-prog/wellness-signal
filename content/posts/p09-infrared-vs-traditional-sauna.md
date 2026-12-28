@@ -209,11 +209,11 @@ Thinking about an evening session? Read what research says about using a [sauna 
 
 ### Is an Infrared Sauna Better Than a Traditional Sauna?
 
-Neither is proven superior for every person or health goal. Infrared equipment generally uses radiant heaters and lower room temperatures, while traditional saunas use hotter air and often heated stones. Comfort and home installation may favour different options, but health claims need evidence specific to the treatment studied.
+Neither is proven superior for every person or health goal. Infrared equipment generally uses radiant heaters and lower room temperatures, while traditional saunas use hotter air and often heated stones. Comfort and home installation may favor different options, but health claims need evidence specific to the treatment studied.
 
 ### Do Infrared Saunas Have the Same Heart Benefits as Traditional Saunas?
 
-It has not been established that the two formats deliver identical long-term cardiovascular outcomes. Much of the frequently cited mortality research follows people using Finnish-style saunas, while infrared studies include smaller or more specialised interventions. Findings from one exposure should not automatically be transferred to another device.
+It has not been established that the two formats deliver identical long-term cardiovascular outcomes. Much of the frequently cited mortality research follows people using Finnish-style saunas, while infrared studies include smaller or more specialized interventions. Findings from one exposure should not automatically be transferred to another device.
 
 ### Are Infrared Saunas Cheaper to Run?
 

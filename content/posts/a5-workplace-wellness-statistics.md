@@ -3,7 +3,7 @@ content_id: WS-A5
 type: Article
 title: Workplace Wellness Statistics: Availability Versus Outcomes
 seo_title: Workplace Wellness Statistics on Access and Participation
-description: Review employer wellness programme availability, screening benefits, participation and measured outcomes.
+description: Review employer wellness program availability, screening benefits, participation and measured outcomes.
 primary_keyword: workplace wellness statistics
 keywords: workplace wellness statistics, employer wellness programs, wellness program participation, kff wellness
 category: work-wellness
@@ -18,25 +18,25 @@ draft: false
 
 # Workplace Wellness Statistics: Availability Versus Outcomes
 
-An employer can offer a wellness programme without many employees using it. That distinction is central to workplace wellness statistics, which may measure programme availability, employee eligibility, participation or actual outcomes.
+An employer can offer a wellness program without many employees using it. That distinction is central to workplace wellness statistics, which may measure program availability, employee eligibility, participation or actual outcomes.
 
 KFF's 2025 employer survey and the CDC's earlier worksite survey provide relevant but different benchmarks. They should not be merged into a single time series, because their populations and definitions vary.
 
 ## Key Takeaways
 
-- Among firms offering health benefits, KFF found **83% of larger firms** and **56% of smaller firms** provided at least one specified wellness programme in 2025.
+- Among firms offering health benefits, KFF found **83% of larger firms** and **56% of smaller firms** provided at least one specified wellness program in 2025.
 - Health risk assessments were offered by **53% of larger** and **35% of smaller** firms in the relevant KFF group.
 - Biometric screenings were offered by **43% of larger** and **22% of smaller** firms.
 - The CDC found **46.1%** of eligible worksites offered health promotion activities in 2017.
-- Programme availability is not the same as employee engagement or improved health.
+- Program availability is not the same as employee engagement or improved health.
 
 ## Employer Wellness Availability in 2025
 
-KFF's published comparison applies to firms offering health benefits. KFF's 2026 survey, published in October 2026, did not repeat its wellness programme questions, so the 2025 figures remain its latest. Its smaller group includes firms with 10–199 workers, while larger firms have 200 or more workers.
+KFF's published comparison applies to firms offering health benefits. KFF's 2026 survey, published in October 2026, did not repeat its wellness program questions, so the 2025 figures remain its latest. Its smaller group includes firms with 10–199 workers, while larger firms have 200 or more workers.
 
 | Measure | Smaller firms | Larger firms |
 |---|---:|---:|
-| At least one specified wellness programme | 56% | 83% |
+| At least one specified wellness program | 56% | 83% |
 | Health risk assessments | 35% | 53% |
 | Biometric screening | 22% | 43% |
 
@@ -44,15 +44,15 @@ KFF's published comparison applies to firms offering health benefits. KFF's 2026
 
 ### Why Employer Size Changes Access
 
-Larger firms more frequently offer the programmes assessed by KFF, but that finding does not show how frequently employees use the benefits. Spending on these services is sized separately in our [corporate wellness market](/work-wellness/corporate-wellness-market-size-employer-spending/) comparison. Cost, administration and employee needs can influence what employers provide.
+Larger firms more frequently offer the programs assessed by KFF, but that finding does not show how frequently employees use the benefits. Spending on these services is sized separately in our [corporate wellness market](/work-wellness/corporate-wellness-market-size-employer-spending/) comparison. Cost, administration and employee needs can influence what employers provide.
 
 ## Historical CDC Worksite Data
 
-The CDC's Workplace Health in America survey found that 46.1% of eligible US worksites provided some form of health promotion programme in 2017. Availability was substantially higher among larger worksites.
+The CDC's Workplace Health in America survey found that 46.1% of eligible US worksites provided some form of health promotion program in 2017. Availability was substantially higher among larger worksites.
 
 ### Why Older Data Must Stay Dated
 
-The CDC measure offers historical context rather than a current 2026 participation estimate. Its sampling frame and programme categories differ from KFF's, so the two surveys should not be interpreted as direct before-and-after observations.
+The CDC measure offers historical context rather than a current 2026 participation estimate. Its sampling frame and program categories differ from KFF's, so the two surveys should not be interpreted as direct before-and-after observations.
 
 ## Availability, Participation and Outcomes
 
@@ -60,29 +60,29 @@ An employee completing a screening, attending a class or enrolling in coaching r
 
 ### Evidence From a Randomised Trial
 
-A 2019 JAMA trial included 32,974 employees across 160 worksites. Researchers found changes in some self-reported behaviours after 18 months but no statistically significant effects on measured clinical markers, healthcare spending or employment outcomes.
+A 2019 JAMA trial included 32,974 employees across 160 worksites. Researchers found changes in some self-reported behaviors after 18 months but no statistically significant effects on measured clinical markers, healthcare spending or employment outcomes.
 
 Environmental changes show a similar gap between engagement and outcomes. Reviews find that [standing desk benefits](/work-wellness/standing-desk-benefits/) are mostly about less sitting rather than more exercise, which is worth knowing before an employer buys [desk exercise equipment](/work-wellness/best-desk-exercise-equipment/) for every workstation.
 
-## Measuring Programme Performance
+## Measuring Program Performance
 
-Employers can distinguish eligible employees, first-time users, ongoing participants and measurable outcomes. A programme's purpose should determine the appropriate success metric rather than relying exclusively on enrolment totals. Small employers can start with low-cost [employee wellness challenges](/work-wellness/employee-wellness-challenges-small-teams/) before comparing [employee wellness software](/work-wellness/employee-wellness-software-small-teams/) for small teams.
+Employers can distinguish eligible employees, first-time users, ongoing participants and measurable outcomes. A program's purpose should determine the appropriate success metric rather than relying exclusively on enrollment totals. Small employers can start with low-cost [employee wellness challenges](/work-wellness/employee-wellness-challenges-small-teams/) before comparing [employee wellness software](/work-wellness/employee-wellness-software-small-teams/) for small teams.
 
 {{calc:wellness-cost-participant}}
 
 ## FAQs
 
-### What Percentage of Employers Offer Wellness Programmes?
+### What Percentage of Employers Offer Wellness Programs?
 
-KFF reported 83% of larger and 56% of smaller firms offered at least one specified programme in 2025, among firms offering health benefits. These figures should not be described as percentages of every US company.
+KFF reported 83% of larger and 56% of smaller firms offered at least one specified program in 2025, among firms offering health benefits. These figures should not be described as percentages of every US company.
 
-### Does Programme Availability Mean Employees Participate?
+### Does Program Availability Mean Employees Participate?
 
 No. Availability indicates that a service is offered, while participation requires evidence that eligible workers actually use it. Survey figures about employer benefits cannot be converted into employee attendance percentages without separate engagement data.
 
-### Do Workplace Wellness Programmes Reduce Employer Costs?
+### Do Workplace Wellness Programs Reduce Employer Costs?
 
-Not necessarily. The result depends on programme design, population and evaluation methods. A large randomised trial found no statistically significant healthcare-spending improvements after 18 months, despite changes in selected reported behaviours.
+Not necessarily. The result depends on program design, population and evaluation methods. A large randomised trial found no statistically significant healthcare-spending improvements after 18 months, despite changes in selected reported behaviors.
 
 ### How Common Are Health Risk Assessments at Work?
 
@@ -98,7 +98,7 @@ Yes. The CDC's Workplace Health in America survey found 46.1% of eligible US wor
 
 ## Conclusion
 
-Workplace wellness research is clearest when availability, engagement and measurable outcomes are reported separately. Employer adoption rates provide useful context, but they cannot demonstrate programme effectiveness on their own.
+Workplace wellness research is clearest when availability, engagement and measurable outcomes are reported separately. Employer adoption rates provide useful context, but they cannot demonstrate program effectiveness on their own.
 
 ## Sources
 

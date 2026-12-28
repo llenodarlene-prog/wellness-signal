@@ -24,7 +24,7 @@ The distance updates as you type, and the route line shows how far your steps ca
 
 ## How Steps Convert to Distance
 
-The maths is simple once you know your step length.
+The math is simple once you know your step length.
 
 | Result | Formula |
 |---|---|
