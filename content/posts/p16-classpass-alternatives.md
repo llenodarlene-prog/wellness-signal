@@ -1,8 +1,8 @@
 ---
 type: Blog
 title: 8 ClassPass Alternatives and How Their Membership Models Differ
-seo_title: 8 ClassPass Alternatives Compared by Cost and Access
-description: Compare ClassPass alternatives including Wellhub, One Pass Select, Active&Fit, Apple Fitness+ and FitOn by eligibility, gym access and pricing.
+seo_title: "8 ClassPass Alternatives: Gym Networks, Perks and Free Apps"
+description: "Compare 8 ClassPass alternatives, from Wellhub and One Pass Select to free apps like Nike Training Club and FitOn, by price, eligibility and gym access."
 primary_keyword: classpass alternatives
 keywords: classpass alternatives, apps like classpass, classpass competitors, multi-gym membership
 category: fitness
