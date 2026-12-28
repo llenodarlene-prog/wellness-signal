@@ -6,7 +6,7 @@ slug: running-pace-calculator
 calc: running-pace
 category: fitness
 image: women-home-workouts
-updated: 2026-10-31
+updated: 2026-12-28
 related_tools: heart-rate-zone-calculator, steps-to-miles-calculator, walking-calories-burned-calculator
 ---
 
@@ -60,6 +60,17 @@ Some practical tips:
 One mile equals 1.609344 kilometers. To convert a pace per mile to pace per kilometer, divide by 1.609. To go the other way, multiply. For example, a 10:00 per mile pace is about 6:13 per kilometer, and a 5:00 per kilometer pace is about 8:03 per mile.
 
 The calculator handles both directions, so you can enter a race measured in kilometers and still see your pace per mile.
+
+### How Many Miles Is a 5K, 10K, Half Marathon and Marathon?
+
+| Race | Kilometers | Miles |
+|---|---|---|
+| 5K | 5 | 3.11 |
+| 10K | 10 | 6.21 |
+| Half marathon | 21.0975 | 13.11 |
+| Marathon | 42.195 | 26.22 |
+
+Enter 3.11 miles or 5 km for a 5K. For goal times over the two longer distances, the [Marathon Pace Calculator](/marathon-pace-calculator/) and [Half Marathon Pace Calculator](/half-marathon-pace-calculator/) add split tables.
 
 ## Walking and Running
 

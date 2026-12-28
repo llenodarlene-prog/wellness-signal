@@ -6,7 +6,7 @@ slug: steps-to-miles-calculator
 calc: steps-to-miles
 category: fitness
 image: fitness-wristband
-updated: 2026-10-31
+updated: 2026-12-28
 related_tools: steps-to-calories-calculator, walking-calories-burned-calculator, running-pace-calculator
 ---
 
@@ -41,6 +41,26 @@ When you choose "My height", the calculator estimates step length as about 41% o
 ### A Worked Example
 
 Someone 5 feet 6 inches tall (66 inches) has an estimated step length of about 27.3 inches. Ten thousand steps at that length covers about 4.3 miles, or 6.9 kilometers. That works out to roughly 2,320 steps per mile.
+
+### Steps to Miles Chart
+
+Distances for common step counts at three step lengths. A 27.3-inch step is the height estimate for someone 5 feet 6 inches tall.
+
+| Steps | 25-inch step | 27.3-inch step | 30-inch step |
+|---|---|---|---|
+| 5,000 | 2.0 mi | 2.2 mi | 2.4 mi |
+| 6,000 | 2.4 mi | 2.6 mi | 2.8 mi |
+| 8,000 | 3.2 mi | 3.4 mi | 3.8 mi |
+| 10,000 | 3.9 mi | 4.3 mi | 4.7 mi |
+| 11,000 | 4.3 mi | 4.7 mi | 5.2 mi |
+| 12,000 | 4.7 mi | 5.2 mi | 5.7 mi |
+| 14,000 | 5.5 mi | 6.0 mi | 6.6 mi |
+| 15,000 | 5.9 mi | 6.5 mi | 7.1 mi |
+| 20,000 | 7.9 mi | 8.6 mi | 9.5 mi |
+| 25,000 | 9.9 mi | 10.8 mi | 11.8 mi |
+| 30,000 | 11.8 mi | 12.9 mi | 14.2 mi |
+
+For any other count, multiply the steps by your step length in inches and divide by 63,360.
 
 ## How to Measure Your Own Step Length
 
