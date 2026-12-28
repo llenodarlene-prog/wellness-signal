@@ -1,6 +1,6 @@
 ---
 title: Safe Listening Time Calculator
-seo_title: "Safe Listening Time Calculator: Hours per Week by Decibel Level"
+seo_title: "Safe Listening Calculator: Weekly Hours by Decibel Level"
 description: Find how many hours a week you can listen at a given decibel level using WHO safe listening limits, and how much of your weekly allowance you use.
 slug: safe-listening-calculator
 calc: safe-listening

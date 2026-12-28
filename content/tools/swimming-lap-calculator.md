@@ -6,7 +6,7 @@ slug: swimming-lap-calculator
 calc: swimming-laps
 category: fitness
 image: retreat-pool-terrace
-updated: 2026-12-08
+updated: 2026-12-28
 related_tools: swim-pace-calculator, heart-rate-zone-calculator, mets-calculator
 ---
 
@@ -56,6 +56,14 @@ Figures are lengths, rounded to one decimal place.
 - **Assumes full lengths.** Pools that aren't the stated size change the count.
 - **Partial lengths are rounded up.** Swim the next whole length to cover the full distance.
 
+## What the Calculator Accepts
+
+- **Two modes:** turn a distance into lengths, or turn lengths you swam into a distance.
+- **Standard pools or a custom length** in meters, yards or feet.
+- **A lap definition.** Choose whether a lap means one length or there and back.
+
+If a distance isn't a whole number of lengths, the calculator rounds up and says how many lengths to swim. A mile in a 25-yard pool is 70.4 lengths, so you'd swim 71.
+
 ## FAQs
 
 ### How Many Laps Is a Mile in a 25-Meter Pool?
@@ -69,6 +77,10 @@ Figures are lengths, rounded to one decimal place.
 ### Is a Lap One Length or Two?
 
 Both are used. Competitive swimming usually counts one length as a lap. Ask your pool or coach which they mean.
+
+### How Many Lengths Is a Mile in a 25-Meter Pool?
+
+About 64.4, so swim 65 lengths to cover it.
 
 ### Is My Information Stored?
 

@@ -6,7 +6,7 @@ slug: fiber-calculator
 calc: fiber
 category: wellness
 image: breakfast-bowl
-updated: 2026-11-23
+updated: 2026-12-28
 related_tools: macro-calculator, calorie-deficit-calculator, water-intake-calculator
 ---
 
@@ -45,6 +45,12 @@ If you track macros, the [Macro Calculator](/macro-calculator/) splits your calo
 - **Some conditions call for different advice.** People with digestive disorders or kidney disease should ask a clinician.
 - **Increase gradually.** A sudden jump in fiber can cause bloating and gas. Drink enough fluid as you add more.
 
+## What the Calculator Accepts
+
+- **Sex and age group.** These pick the Adequate Intake: 25 g for women and 38 g for men aged 19 to 50, and 21 g and 30 g from age 51.
+- **Daily calories, optional.** Enter 800 to 6,000 to scale the target at 14 g per 1,000 calories. Leave it blank to see only the Adequate Intake.
+- **A per-meal split.** The daily target divided across three meals.
+
 ## FAQs
 
 ### How Much Fiber Should I Eat a Day?
@@ -58,6 +64,10 @@ Multiply your daily calories by 14 and divide by 1,000. At 2,000 calories a day,
 ### Can You Eat Too Much Fiber?
 
 Adding a lot of fiber quickly can cause bloating, gas and discomfort. Increase it gradually and drink enough fluid. If you have a digestive condition, ask a clinician what's right for you.
+
+### How Much Fiber Is That per Meal?
+
+Split over three meals, 25 g is about 8 g a meal and 38 g is about 13 g.
 
 ### Is My Information Stored?
 
