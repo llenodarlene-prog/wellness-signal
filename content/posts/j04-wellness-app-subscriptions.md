@@ -56,7 +56,7 @@ These are illustrative prices, not current vendor quotes.
 
 ## The Cancellation Test
 
-Most app reviews stop at sign-up. The more useful test is what happens when you stop paying:
+Most app reviews stop at sign-up, even though [fitness app business models](/fitness/fitness-app-business-models/) depend on who keeps paying. The more useful test is what happens when you stop paying:
 1. Can you still open your existing plan or program?
 2. Can you see and export your history?
 3. Can you still edit custom workouts or routines?

@@ -53,6 +53,17 @@ Off-peak classes often fill less, so the real usable capacity can be lower. Rent
 
 Mat classes work differently: a 12-person room running 20 classes a week offers 240 places, and selling 168 is 70% occupancy. These are illustrative numbers, not industry averages.
 
+## Yoga and Barre Studios Work Differently
+
+ACSM's category also covers yoga and barre, but their business models differ from reformer Pilates:
+- **Yoga** usually needs little fixed equipment, so rooms can hold larger mat classes.
+- **Barre** sits in between, with a barre, light weights and set choreography, and class size depends on wall space.
+- **Reformer Pilates** is capped by the number of machines.
+
+**A worked example:** two hypothetical studios each record 1,000 bookings a month. At one, 250 members come four times each. At the other, 500 people come twice. Bookings are identical, but the first studio relies on keeping regulars and the second on attracting new clients.
+
+No source here separates yoga or barre growth from the combined category, so treat any modality-specific growth claim with care.
+
 ## What Operators Should Track
 
 - Unique active clients and bookings per client
