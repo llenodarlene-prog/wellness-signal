@@ -5,7 +5,7 @@ seo_title: How Much Sleep Do You Need? Sleep Duration FAQ
 description: How much sleep do you need? Sourced answers on 6, 7 and 8 hours, sleep by age, catching up on weekends and sleeping too much, from NIH and sleep experts.
 icon: bed
 category: mind-sleep
-updated: 2026-11-02
+updated: 2026-12-28
 group_icons: The Basics=bulb | Is My Sleep Enough?=clock | Sleep by Age=users | Too Much or Too Little=alert-circle
 related_tools: sleep-debt-calculator, sleep-cycle-calculator, water-intake-calculator
 ---
@@ -55,7 +55,7 @@ Yes. Eight hours sits comfortably inside the 7 to 9 hour range the NHLBI recomme
 
 ### Can I catch up on sleep at the weekend?
 
-Only partly. Plenty of people try to catch up on weekends. The National Institute of Neurological Disorders and Stroke (NINDS) addresses this. Depending on how short they've been, extra weekend sleep may not replace what they missed. A regular schedule with enough sleep each night works better. You can total your shortfall with the [Sleep Debt Calculator](/sleep-debt-calculator/).
+Only partly. The AASM and SRS say sleeping more than 9 hours can be appropriate while you recover from sleep debt, so a longer night does help. But the same statement counts a regular schedule as part of healthy sleep. Short weeknights followed by long weekends still miss that, so enough sleep each night works better. You can total your shortfall with the [Sleep Debt Calculator](/sleep-debt-calculator/).
 
 ## Sleep by Age
 
@@ -74,7 +74,7 @@ Sleep needs change a lot from infancy to old age. Here are the NHLBI's recommend
 
 ### How much sleep do teenagers need?
 
-The NHLBI says teens aged 13 to 18 need 8 to 10 hours a day. That's more than adults need. NINDS adds that school-age children and teens need about 9.5 hours a night on average. Early school start times can make this hard, so a steady bedtime helps.
+The NHLBI says teens aged 13 to 18 need 8 to 10 hours a day. That's more than adults need. Early school start times can make this hard, so a steady bedtime helps.
 
 ### Do naps count toward a child's sleep?
 
@@ -82,7 +82,7 @@ Yes, for young children. The NHLBI's recommended hours include naps, and sleep e
 
 ### Do older adults need less sleep?
 
-No. NINDS says most adults need 7 to 9 hours a night, even older people. What changes is how easy it is to get. Older adults often have more trouble sleeping. They're also more likely to take medicines that disrupt sleep. The type of sleep also shifts with age, which we explain in the [sleep stages FAQ](/faq/mind-sleep/sleep-stages/).
+The NHLBI's 7 to 9 hours applies to all adults and sets no upper age limit. The AASM and SRS statement covered adults aged 18 to 60, so it doesn't give a separate figure for older adults. If sleep gets harder to come by with age, a clinician can check for causes. How sleep itself is structured is covered in the [sleep stages FAQ](/faq/mind-sleep/sleep-stages/).
 
 ## Too Much or Too Little
 
@@ -114,4 +114,3 @@ Knowing your number is the first step. Our [Sleep Cycle Calculator](/sleep-cycle
 
 1. [Watson NF et al., *Recommended Amount of Sleep for a Healthy Adult*, Sleep 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/). AASM and SRS consensus statement.
 2. [NHLBI, *How Much Sleep Is Enough?*](https://www.nhlbi.nih.gov/health/sleep/how-much-sleep). Last updated March 24, 2022.
-3. [NINDS, *Brain Basics: Understanding Sleep*](https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep).

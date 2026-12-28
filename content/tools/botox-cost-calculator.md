@@ -6,7 +6,7 @@ slug: botox-cost-calculator
 calc: botox-cost
 category: wellness
 image: wellness-essentials-table
-updated: 2026-12-08
+updated: 2026-12-28
 related_tools: sunscreen-amount-calculator, classpass-cost-calculator, pilates-class-cost-calculator
 ---
 
@@ -49,6 +49,12 @@ For other skin treatments, see how [microneedling compares with a chemical peel]
 - **It's not a dose guide.** Only a licensed provider can decide your units.
 - **Tax rules differ.** Check your quote for whether tax applies.
 
+## What the Calculator Accepts
+
+- **Per-unit or per-area pricing.** Choose the one that matches your quote. Units and unit price are needed for per-unit pricing. A single area price is needed for per-area pricing.
+- **Optional fees and tax.** Fees are added before tax, and tax is applied to the whole subtotal.
+- **Treatments per year.** This only multiplies the per-treatment total. It doesn't change the price per visit.
+
 ## FAQs
 
 ### How Do I Calculate the Cost of Botox?
@@ -62,6 +68,14 @@ Both are common. Ask your clinic which it uses and get the total in writing.
 ### Can I Compare a Botox Unit Price With Dysport or Xeomin?
 
 No. FDA labeling says units of different botulinum toxin products aren't interchangeable.
+
+### How Do I Estimate My Yearly Botox Cost?
+
+Multiply the total for one treatment by the number of visits you plan. A $351 treatment repeated three times a year comes to $1,053.
+
+### Is Tax Charged on Consultation Fees?
+
+That depends on where you live and how your clinic bills. The calculator applies your tax rate to the full subtotal, fees included. Leave the tax field at 0 if your quote already includes tax.
 
 ### Is My Information Stored?
 

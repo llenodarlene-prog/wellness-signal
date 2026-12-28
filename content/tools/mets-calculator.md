@@ -6,7 +6,7 @@ slug: mets-calculator
 calc: mets
 category: fitness
 image: group-stretch-park
-updated: 2026-11-24
+updated: 2026-12-28
 related_tools: walking-calories-burned-calculator, treadmill-calorie-calculator, heart-rate-zone-calculator
 ---
 
@@ -52,6 +52,14 @@ MET-minutes put different activities on one scale. Thirty minutes at 4 METs and 
 - **Resting rates vary.** The 3.5 mL/kg/min standard doesn't fit everyone, especially older adults.
 - **Calories are estimates.** Fitness, effort and technique change the real energy cost.
 
+## What the Calculator Accepts
+
+- **MET values from 1 to 25.**
+- **Body weight is optional.** Without it you get MET-minutes and an intensity band. Add your weight to see estimated calories.
+- **Intensity bands:** under 3 METs is light, 3 to 5.9 is moderate and 6 or more is vigorous.
+
+An 80 kg person doing 45 minutes at 8 METs logs 360 MET-minutes and burns about 480 calories by this estimate.
+
 ## FAQs
 
 ### What Is a MET?
@@ -65,6 +73,10 @@ Multiply the MET value by your weight in kilograms and the hours of activity. 4 
 ### What Counts as Moderate Intensity?
 
 Activities from 3 to 5.9 METs are moderate, and 6 METs or more is vigorous. Below 3 METs is light activity.
+
+### How Many MET-Minutes Is 45 Minutes at 8 METs?
+
+8 × 45 = 360 MET-minutes of vigorous activity.
 
 ### Is My Information Stored?
 

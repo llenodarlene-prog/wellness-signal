@@ -6,7 +6,7 @@ slug: power-zone-calculator
 calc: power-zones
 category: fitness
 image: bike-fitness-test-trainer
-updated: 2026-12-08
+updated: 2026-12-28
 related_tools: ftp-calculator, heart-rate-zone-calculator, vo2-max-calculator
 ---
 
@@ -49,6 +49,14 @@ Power responds the moment you push harder, while heart rate lags behind. Many ri
 - **They're guides.** Fatigue, heat and altitude change how an effort feels.
 - **Get medical advice first** if you have a heart condition or other health concern.
 
+## What the Calculator Accepts
+
+- **An FTP of 50 watts or more.** Lower values return an error.
+- **Rounded watts.** Each zone edge is rounded to the nearest whole watt, with halves rounded up. Percentages come from Coggan's table.
+- **Open-ended zones.** Zone 1 shows everything up to 55% of FTP. Zone 6 starts at 121%. Zone 7 covers maximal sprints and has no fixed range.
+
+With a 250 W FTP, zone 2 runs 140 to 188 W, zone 4 runs 228 to 263 W and zone 5 runs 265 to 300 W.
+
 ## FAQs
 
 ### What Is Zone 2 in Cycling Power?
@@ -62,6 +70,10 @@ Coggan's system has seven. Some apps use five or six, so check which system your
 ### Do I Need a Power Meter?
 
 You need a power meter or smart trainer to ride by watts. Without one, train by heart rate or perceived effort.
+
+### What Are My Zones With a 200 W FTP?
+
+Zone 2 is 112 to 150 W, zone 4 is 182 to 210 W and zone 5 is 212 to 240 W. Zone 1 is anything up to 110 W, and zone 6 starts at 242 W.
 
 ### Is My Information Stored?
 
