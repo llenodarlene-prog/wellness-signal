@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Weighted Vest Walking Benefits: What the Research Shows"
-seo_title: "Weighted Vest Walking Benefits: Calories, Strength and Safety"
+seo_title: "Weighted Vest Walking Benefits: Calories, Strength, Safety"
 description: Weighted vest walking benefits: about 12% more energy per walk in one ACE study. What research shows on calories, older adults and bones, and safe vest weights.
 primary_keyword: weighted vest walking benefits
 keywords: weighted vest walking benefits, weighted vest walking, weighted vest calories, how heavy should a weighted vest be, walking with a weighted vest

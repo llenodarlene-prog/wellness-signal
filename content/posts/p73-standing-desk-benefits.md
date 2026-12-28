@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Standing Desk Benefits: What Research Shows About Sitting Less at Work"
-seo_title: "Standing Desk Benefits: What Studies Show (and What They Don't)"
+seo_title: "Standing Desk Benefits: What Studies Show and Don't"
 description: The main standing desk benefit in studies is sitting less, about an hour a day. What reviews found on activity, calories and productivity, and how to set up.
 primary_keyword: standing desk benefits
 keywords: standing desk benefits, sit stand desk, are standing desks worth it, standing desk research, sitting less at work

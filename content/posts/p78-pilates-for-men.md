@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Pilates for Men: A Beginner Guide to Strength and Mobility"
-seo_title: "Pilates for Men: Beginner Moves, Benefits and How It Fits Lifting"
+seo_title: "Pilates for Men: Beginner Moves, Benefits and Lifting"
 description: Pilates for men works like Pilates for anyone: control, breathing, progression. What studies show, six beginner moves, and how to fit Pilates around lifting.
 primary_keyword: pilates for men
 keywords: pilates for men, is pilates good for men, pilates for beginners men, pilates and weightlifting, mat pilates exercises

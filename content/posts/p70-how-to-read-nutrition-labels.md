@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "How to Read Nutrition Labels: Serving Size, %DV and Added Sugars"
-seo_title: "How to Read Nutrition Labels: A 5-Step Guide to Serving Size and %DV"
+seo_title: "How to Read Nutrition Labels: Serving Size and %DV"
 description: How to read nutrition labels in five steps, using the FDA's own examples for serving size, calories, added sugars and the 5% and 20% Daily Value rule.
 primary_keyword: how to read nutrition labels
 keywords: how to read nutrition labels, nutrition facts label, percent daily value, serving size, added sugars on label

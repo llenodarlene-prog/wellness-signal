@@ -1,6 +1,6 @@
 ---
 title: Microneedling Cost Calculator
-seo_title: "Microneedling Cost Calculator: Plan Price, Add-Ons and Upkeep"
+seo_title: "Microneedling Cost Calculator: Plan Price and Upkeep"
 description: Add up a microneedling quote from the number of sessions and price per session, plus add-ons, aftercare and tax, and see your yearly maintenance cost.
 slug: microneedling-cost-calculator
 calc: microneedling-cost
