@@ -5,7 +5,7 @@ seo_title: Running FAQ: How to Start Running and Build Endurance
 description: How do you start running? Sourced answers on beginner plans, run-walk training, the 10% rule, endurance, cadence and choosing running shoes.
 icon: run
 category: fitness
-updated: 2026-11-06
+updated: 2026-12-28
 group_icons: Getting Started=walk | Building Endurance=trending-up | Cadence and Form=stopwatch | Shoes and Gear=shield-check
 related_tools: running-pace-calculator, heart-rate-zone-calculator, walking-calories-burned-calculator
 ---
@@ -56,7 +56,7 @@ To see what your easy and hard efforts look like in heart rate terms, try the [H
 
 Not on its own, based on the best trial so far. In a Dutch randomized trial of 532 novice runners, a 13-week plan built on the 10% rule gave the same injury rate as a standard 8-week plan. Injuries hit 20.8% of the graded group and 20.3% of the standard group.
 
-That doesn't make big jumps safe. A Danish study followed 874 novice runners with GPS watches. Those who increased their distance by more than 30% over two weeks seemed more prone to overuse injuries such as runner's knee and shin splints. The authors called the finding exploratory. A practical takeaway is to avoid sudden spikes rather than treat 10% as a magic number.
+That doesn't make big jumps safe. A Danish study followed 874 novice runners with GPS watches. Those who increased their distance by more than 30% over two weeks seemed more prone to overuse injuries such as runner's knee and shin splints. Across all injury types, though, the groups didn't differ significantly, and the authors called the finding exploratory. A practical takeaway is to avoid sudden spikes rather than treat 10% as a magic number.
 
 ### How long does it take to build running endurance?
 

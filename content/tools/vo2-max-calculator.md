@@ -6,7 +6,7 @@ slug: vo2-max-calculator
 calc: vo2-max
 category: fitness
 image: park-runner-phone
-updated: 2026-11-18
+updated: 2026-12-28
 related_tools: running-pace-calculator, heart-rate-zone-calculator, treadmill-calorie-calculator
 ---
 
@@ -41,6 +41,12 @@ A field estimate and a lab measurement aren't the same thing, so compare with ca
 - **Conditions change the result.** Wind, heat, hills and surface all affect distance.
 - **It's an all-out effort.** Check with a clinician first if you have a heart condition, symptoms such as chest pain, or are new to exercise.
 
+## What the Calculator Accepts
+
+- **A 12-minute distance from 800 to 5,500 meters**, about 0.5 to 3.4 miles. Values outside that range return an error, which is often a unit mix-up.
+- **Miles, kilometers or meters.** The calculator converts everything to meters before applying the formula.
+- **One decimal place.** Covering 2,400 m gives 42.4 mL/kg/min, and 3,000 m gives 55.8.
+
 ## FAQs
 
 ### How Do I Calculate My VO2 Max?
@@ -50,6 +56,10 @@ Run as far as you can in 12 minutes, then use Cooper's formula: subtract 504.9 f
 ### Is the Cooper Test Accurate?
 
 It's a reasonable estimate for people who can pace a hard 12-minute run. A lab test that measures oxygen directly is more accurate. Treat the result as a benchmark to retest over time.
+
+### How Far Do I Need to Run in 12 Minutes for a VO2 Max of 40?
+
+About 2,294 meters, or 1.43 miles, using the Cooper formula.
 
 ### Is My Information Stored?
 

@@ -6,7 +6,7 @@ slug: treadmill-calorie-calculator
 calc: treadmill-calories
 category: fitness
 image: bike-fitness-test-trainer
-updated: 2026-11-18
+updated: 2026-12-28
 related_tools: walking-calories-burned-calculator, vo2-max-calculator, steps-to-calories-calculator
 ---
 
@@ -42,6 +42,14 @@ A 160-pound person (72.6 kg) walks at 3 mph on a flat treadmill for 30 minutes.
 
 A 2021 study in *Medicine & Science in Sports & Exercise* found the ACSM walking equation is most accurate at about 1.9 to 3.7 mph. A 2013 study in *Hippokratia* found the running equation inaccurate for predicting VO2 max in trained athletes. Don't hold the handrails, since that lowers your real effort. For outdoor walks, try the [Walking Calories Burned Calculator](/walking-calories-burned-calculator/), or turn a step count into calories with the [Steps to Calories Calculator](/steps-to-calories-calculator/).
 
+## What the Calculator Accepts
+
+- **Speed from 0.5 to 15 mph** and **incline from 0% to 15%.**
+- **Walking or running.** Each uses its own ACSM equation. The calculator flags a walking speed outside about 1.9 to 3.7 mph, where the walking equation is less accurate. It also flags running below 4 mph.
+- **Gross and net calories.** Gross includes what your body burns at rest. Net removes it, so it shows only the cost of the exercise.
+
+For a 70 kg (154 lb) runner at 6 mph, 30 minutes burns about 375 gross calories on a flat belt and about 405 at a 2% incline.
+
 ## FAQs
 
 ### How Many Calories Does 30 Minutes on a Treadmill Burn?
@@ -51,6 +59,10 @@ It depends on your weight, speed and incline. A 160-pound person walking at 3 mp
 ### Does Incline Burn More Calories?
 
 Yes. In the walking equation, each percent of grade adds oxygen cost on top of speed. Walking at 3 mph on a 5% incline uses about 63% more oxygen than walking on the flat.
+
+### What Is the Difference Between Gross and Net Calories?
+
+Gross calories include your resting burn. Net calories count only the extra energy used by the exercise. A 70 kg person walking 3 mph at a 5% incline for 30 minutes burns about 197 gross and 161 net calories.
 
 ### Is My Information Stored?
 

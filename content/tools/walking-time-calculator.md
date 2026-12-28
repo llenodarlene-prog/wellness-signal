@@ -6,7 +6,7 @@ slug: walking-time-calculator
 calc: walking-time
 category: fitness
 image: brisk-walk-tree-path
-updated: 2026-11-23
+updated: 2026-12-28
 related_tools: steps-to-miles-calculator, walking-calories-burned-calculator, steps-to-calories-calculator
 ---
 
@@ -49,6 +49,12 @@ To turn steps into distance first, use the [Steps to Miles Calculator](/steps-to
 - **Real walks have stops.** Crossings, traffic lights and crowds add time. Add them as breaks.
 - **Speed estimates vary.** Phone and watch speeds can be off, especially in cities with tall buildings.
 
+## What the Calculator Accepts
+
+- **Miles or kilometers.** Kilometers are converted to miles before the time is worked out.
+- **Any speed above zero.** The results also show the same walk at 2.5 mph, the CDC's brisk threshold, and at 3.5 mph.
+- **Breaks in minutes.** Breaks are added to the total time but not to moving time or pace.
+
 ## FAQs
 
 ### How Long Does It Take to Walk a Mile?
@@ -62,6 +68,10 @@ At 3 mph, a mile takes 20 minutes. At the CDC's brisk-walking threshold of 2.5 m
 ### What Is a Normal Walking Speed?
 
 Speeds vary with age, fitness and terrain. The CDC counts 2.5 mph or faster as brisk walking, which is moderate-intensity exercise.
+
+### How Long Does It Take to Walk 3 Miles?
+
+At 3 mph, 1 hour. At 2.5 mph, 1 hour 12 minutes.
 
 ### Is My Information Stored?
 

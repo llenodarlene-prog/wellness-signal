@@ -6,7 +6,7 @@ slug: swim-pace-calculator
 calc: swim-pace
 category: fitness
 image: retreat-pool-terrace
-updated: 2026-11-23
+updated: 2026-12-28
 related_tools: running-pace-calculator, heart-rate-zone-calculator, vo2-max-calculator
 ---
 
@@ -47,6 +47,14 @@ Runners can compare their pace with the [Running Pace Calculator](/running-pace-
 - **Projections are not predictions.** Holding the same pace over a longer distance is harder.
 - **Pool lengths affect times.** Short-course and long-course paces aren't directly comparable.
 
+## What the Calculator Accepts
+
+- **Distance in yards or meters**, and a time as mm:ss or h:mm:ss.
+- **A realistic pace.** A pace faster than 0:40 or slower than 10:00 per 100 m returns an error, which usually means the time or distance has a typo.
+- **Three pool sizes:** 25 yards, 25 meters and 50 meters. If your distance isn't a whole number of lengths, the calculator says so.
+
+The 400 m and 1,500 m projections hold your current pace. They don't allow for fatigue over the longer distance.
+
 ## FAQs
 
 ### How Do I Calculate My Swim Pace per 100?
@@ -60,6 +68,10 @@ Multiply yards by 0.9144. 1,000 yards is 914.4 meters. Pace per 100 m is slower 
 ### How Many Lengths Is a Mile in a 25-Yard Pool?
 
 A mile is 1,760 yards, so it's 70.4 lengths of a 25-yard pool.
+
+### How Long Would 1,500 Meters Take at 1:45 per 100 Meters?
+
+At a steady pace, 26:15. Most swimmers slow over longer distances, so treat that as a best case.
 
 ### Is My Information Stored?
 

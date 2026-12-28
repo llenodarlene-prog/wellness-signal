@@ -6,7 +6,7 @@ slug: half-marathon-pace-calculator
 calc: half-marathon-pace
 category: fitness
 image: park-runner-phone
-updated: 2026-11-18
+updated: 2026-12-28
 related_tools: marathon-pace-calculator, running-pace-calculator, vo2-max-calculator
 ---
 
@@ -38,6 +38,12 @@ For a 2-hour half marathon, which is 7,200 seconds:
 
 Treat even splits as a baseline. Courses, weather and race-day nerves change real pacing. Moving up to the full distance? The [Marathon Pace Calculator](/marathon-pace-calculator/) gives splits to 40K, and the [Running Pace Calculator](/running-pace-calculator/) covers any distance.
 
+## What the Calculator Accepts
+
+- **Goal times from 0:57:00 to 5:00:00.** A time outside that range returns an error. Enter hours as well, such as 1:45:00.
+- **Even pace only.** Splits are shown at 5K, 10K, 15K and 20K, and all assume the same pace throughout.
+- **Rounding.** Paces and splits are rounded to the nearest second for display. The math keeps full precision.
+
 ## FAQs
 
 ### What Pace Do I Need for a 2-Hour Half Marathon?
@@ -47,6 +53,14 @@ About 9:09 per mile, or 5:41 per kilometer, held the whole way. You'd pass 10K i
 ### How Long Is a Half Marathon?
 
 21.0975 kilometers, or about 13.1 miles, which is exactly half the 42.195-kilometer marathon.
+
+### What Pace Do I Need for a 1:45 Half Marathon?
+
+About 8:01 per mile, or 4:59 per kilometer. For 2:30, the pace is 11:27 per mile, or 7:07 per kilometer.
+
+### What Should My 10K Split Be for a 2-Hour Half Marathon?
+
+At an even pace, about 56:53.
 
 ### Is My Information Stored?
 
