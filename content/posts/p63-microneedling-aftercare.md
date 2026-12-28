@@ -89,6 +89,10 @@ Skin that looks smoother right after a session isn't proof that scars have chang
 
 Only what your provider approves, usually a gentle cleanser and moisturizer. The FDA notes microneedling devices aren't approved for pushing cosmetics, medicines or other products into the skin.
 
+### Is It Normal to Peel After Microneedling?
+
+Yes. The FDA lists peeling among the common effects of microneedling, along with redness, tightness and itching. It says these usually go away without treatment within a few days or weeks. Call your provider if peeling comes with worsening redness, pain, pus or fever.
+
 ### How Long Does Redness Last After Microneedling?
 
 The FDA says effects like redness, tightness, itching and peeling typically go away without treatment after a few days or weeks. Redness that gets worse, especially with pain, pus or fever, needs prompt attention.
