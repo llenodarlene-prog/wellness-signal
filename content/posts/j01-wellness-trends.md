@@ -43,6 +43,8 @@ GWI's report came out on November 11, 2026, but its latest measured year is 2025
 
 *Source: GWI, Global Wellness Economy Monitor 2026, released November 11, 2026. The first column is measured growth; the second is GWI's forecast.*
 
+![Bar chart of the global wellness economy: $7.5 trillion measured in 2025 and $10.9 trillion forecast for 2030](chart-wellness-economy-2030 "Chart: WellSignal, using Global Wellness Institute figures. The 2030 value is a forecast.")
+
 The fastest percentage growth isn't the same as the most money added. A smaller sector can grow quickly and still add fewer dollars than a slower giant like beauty and personal care. Before calling any sector a winner, say which you mean: percentage growth, dollars added, market size, profit or a measured benefit to people.
 
 At the other end, GWI calls workplace wellness the only stagnant market, at 1.3% annual growth.
@@ -77,7 +79,7 @@ These figures count different things. Wellness tourism includes lodging, food, t
 
 ## Fitness Technology: What the ACSM Ranking Measures
 
-The [American College of Sports Medicine's 2027 fitness trends](https://acsm.org/2027-fitness-trends/) rank wearable technology first and mobile exercise apps second. More than 1,400 fitness professionals rated 50 possible trends by how widely they see them in the industry.
+The [American College of Sports Medicine's 2027 fitness trends](https://acsm.org/2027-fitness-trends/) rank wearable technology first, mobile exercise apps second and balance, flow and core strength third. More than 1,400 fitness professionals rated 50 possible trends by how widely they see them in the industry.
 
 That makes it a measure of what professionals notice. It isn't a measure of device sales, market share or whether a device is medically accurate. A download isn't an active user, and a smartwatch's heart rate reading isn't a diagnosis. ACSM says the same: a high ranking reflects visibility, not proof that a product works.
 
@@ -128,7 +130,7 @@ Wellness tourism is travel to maintain or improve wellbeing, such as a spa or re
 
 ### What Does the ACSM 2027 Fitness Trends Survey Measure?
 
-More than 1,400 fitness professionals rated 50 possible trends by how widely they see them in the industry. It shows what professionals notice, with wearable technology first and mobile exercise apps second. It isn't a sales ranking or evidence that a trend improves health.
+More than 1,400 fitness professionals rated 50 possible trends by how widely they see them in the industry. It shows what professionals notice, with wearable technology first, mobile exercise apps second and balance, flow and core strength third. It isn't a sales ranking or evidence that a trend improves health.
 
 ### Are 2030 Forecasts Useful in 2027?
 
