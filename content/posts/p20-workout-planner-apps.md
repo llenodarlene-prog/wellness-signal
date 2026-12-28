@@ -184,7 +184,7 @@ The free version suits people who want to build their own training without hitti
 
 ## 8. StrongLifts: The Program Decided for You
 
-![StrongLifts workout summary after a completed 5x5 workout with squat and bench press sets](shot-stronglifts-app-store "Image: StrongLifts workout summary screen, from StrongLifts, captured December 2026.")
+![StrongLifts 5x5 home screen with the next workout and upcoming workouts with planned weights](shot-stronglifts-app-store "Image: StrongLifts app screen, published by StrongLifts, captured December 2026.")
 
 StrongLifts is the least general-purpose app here, which is exactly why some beginners like it. It's built around the 5x5 barbell system and its variations. The exercises, sets and progression are mostly decided for you.
 

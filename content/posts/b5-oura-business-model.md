@@ -32,7 +32,7 @@ This combination defines the Oura business model, producing a potential hardware
 
 ## The Hardware Plus Membership Model
 
-![Oura homepage showing the smart ring on a hand](shot-oura-website "Screenshot: Oura homepage, captured November 2026.")
+![Oura app screens for daytime stress, Symptom Radar, the Today view, heart health and sleep details](shot-oura-website "Image: Oura app screens, published by Oura, captured December 2026.")
 
 The ring collects physiological signals while Oura's software converts supported measurements into app-based metrics. Initial hardware revenue depends on device sales and channel pricing, while recurring membership depends on customers continuing to pay.
 

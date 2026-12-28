@@ -47,7 +47,7 @@ The useful question isn't whether an app has more buttons. It's whether its appr
 
 ## 1. Opal: Best for Structured Focus Sessions and Schedules
 
-![Opal app screens showing a focus timer and screen time summary on a dark background](shot-opal-product-image "Image: Opal official brand kit, November 2026.")
+![Hand holding an iPhone with the Opal app showing a focus score, screen time and pickups](shot-opal-product-image "Image: Opal app screen, published by Opal, captured December 2026.")
 
 Opal combines app blocking, app limits, scheduled focus sessions, screen time reports and stricter modes. Those modes make impulsive overrides harder. It runs on iPhone and Mac, and the company has documented plans for more platforms.
 
@@ -75,7 +75,7 @@ This suits people who don't want to quit social media entirely. The pause interr
 
 ## 3. ScreenZen: Best Free Customizable Option
 
-![ScreenZen settings for social media apps with open limits and delays](shot-screenzen-app-store "Screenshot: ScreenZen app screen, cropped from the ScreenZen listing on the Apple App Store, captured December 2026.")
+![ScreenZen schedule with daily break, block and limit time windows](shot-screenzen-app-store "Image: ScreenZen app screen, published by ScreenZen, captured December 2026.")
 
 ScreenZen gives you several ways to cut back. You can add delays before opening, short access windows, daily goals, open limits, strict blocks and locked settings. Rules can differ by app, day and time.
 
@@ -117,7 +117,7 @@ Roots works for people who respond to streaks and visible progress. If gamified 
 
 ## 6. Jomo: Best for Flexible Rules on Apple Devices
 
-![Hand holding an iPhone with the Jomo app pausing an Instagram launch](shot-jomo-product-image "Image: Jomo official website, November 2026.")
+![Jomo app home screen showing daily screen time and time spent on chosen activities](shot-jomo-product-image "Image: Jomo app screen, published by Jomo, captured December 2026.")
 
 Jomo lets you block apps and websites, set schedules and limits, and take mindful breaks. It runs on iPhone, iPad and Mac, which helps if you live mostly in Apple's ecosystem.
 

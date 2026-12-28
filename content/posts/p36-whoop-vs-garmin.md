@@ -54,7 +54,7 @@ Garmin watches are designed to show you information while you train. Depending o
 
 WHOOP removes the screen on purpose. You check everything in the app afterward.
 
-![Garmin Connect home screen with today's run and sleep score](shot-garmin-connect-app-store "Screenshot: Garmin Connect app screen, cropped from the Garmin Connect listing on Google Play, captured December 2026.")
+![Garmin Connect run summary on a phone and on the web, with distance, pace, heart rate and a route map](shot-garmin-connect-app-store "Image: Garmin Connect app and web screens, published by Garmin, captured December 2026.")
 
 ## 3. WHOOP Keeps Recovery Simple
 

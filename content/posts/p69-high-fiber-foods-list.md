@@ -66,7 +66,7 @@ With grains, go by the fiber figure on the label rather than brown packaging or 
 
 US Nutrition Facts labels use 28 grams a day as the Daily Value for dietary fiber, based on a 2,000-calorie diet. The FDA says 5% DV or less per serving is low and 20% DV or more is high. For fiber, 20% DV is 5.6 grams.
 
-The Daily Value is a labeling benchmark, not a personal prescription. Needs vary with age and calorie intake. The [Fiber Calculator](/fiber-calculator/) works out a daily target from your age, sex or calorie intake using the National Academies' 14 grams per 1,000 calories.
+The Daily Value is a labeling benchmark, not a personal prescription. Needs vary with age and calorie intake, and test-based [personalized nutrition](/wellness/personalized-nutrition/) plans often land on the same advice to eat more fiber. The [Fiber Calculator](/fiber-calculator/) works out a daily target from your age, sex or calorie intake using the National Academies' 14 grams per 1,000 calories.
 
 If you're following a low-fiber diet for a bowel condition, or a doctor has told you to limit fiber, follow that advice rather than a general list.
 
