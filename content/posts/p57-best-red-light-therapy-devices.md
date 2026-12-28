@@ -17,7 +17,7 @@ draft: false
 
 # Best Red Light Therapy Devices: 4 Home Options and What the Evidence Says
 
-The best red light therapy devices tell you exactly what you're getting: the wavelengths, the power at a stated distance and what the device is meant to treat. Marketing often promises much more than research supports. So before comparing products, it helps to know what the evidence actually says.
+The best red light therapy devices tell you exactly what you're getting: the wavelengths, the power at a stated distance and what the device is meant to treat. Marketing often promises much more than research supports. So before comparing products, it helps to know what the evidence actually says, and how FDA terms work for [at-home beauty devices](/beauty-aesthetics/at-home-beauty-devices/).
 
 We compared four popular home devices using the makers' official product pages, checked in November 2026, along with two 2026 research reviews and the FDA's guidance on these devices. This is a research-based comparison, not a hands-on test, and no brand paid to be included.
 

@@ -22,7 +22,6 @@ Preventive diagnostics can find some problems early, but more tests don't automa
 
 ## What the FDA Approved
 
-![FDA announcement explaining how Galleri works and that a No Cancer Signal Detected result does not rule out cancer](shot-fda-galleri-approval "FDA, First FDA Approval for Multi-Cancer Detection Blood Test. Captured December 28, 2026.")
 
 According to the FDA:
 - Galleri looks for cancer-specific methylation patterns in cell-free DNA from a blood sample.
