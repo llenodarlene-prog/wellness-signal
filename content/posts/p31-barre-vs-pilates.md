@@ -21,7 +21,7 @@ Barre and Pilates often get lumped together. Both use controlled, low-impact mov
 
 Barre borrows from ballet. Classes lean on small pulses, long holds and lots of repetitions. Pilates is its own movement system, built around control, breathing and trunk stability, on a mat or on equipment.
 
-So the barre vs Pilates choice is mostly about which style suits you. Here's how they differ.
+So is barre or Pilates better? Neither wins outright. Pilates has a clearer system and more research behind it, and it puts the core at the center. Barre often adds more balance work and high-repetition pulses. Neither replaces heavy strength training. The barre vs Pilates choice is mostly about which style suits you. Here's how they differ.
 
 ## Barre vs Pilates at a Glance
 
