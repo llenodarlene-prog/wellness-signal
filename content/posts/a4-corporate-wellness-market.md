@@ -44,7 +44,7 @@ The reports are research estimates, not an audited global ledger of employer pur
 
 ### Why Definitions Change Market Size
 
-Corporate wellness can encompass screenings, coaching, digital services, fitness access and other programs. GWI's narrower workplace wellness figure sits within its [global wellness industry statistics by sector](/wellness/global-wellness-industry-statistics-by-sector/). Including or excluding specific provider revenue will change a market estimate, and the publicly available summaries do not fully reconcile all differences between research methods.
+Corporate wellness can encompass screenings, coaching, digital services, fitness access and other programs. GWI's narrower workplace wellness figure sits within its [global wellness industry statistics by sector](/wellness/global-wellness-industry-statistics-by-sector/). Including or excluding specific provider revenue will change a market estimate, and the publicly available summaries do not fully reconcile all differences between research methods. GWI's 2026 report calls workplace wellness the only stagnant wellness market, at 1.3% annual growth, as our [wellness trends for 2027](/wellness/wellness-trends/) explains.
 
 ## Corporate Wellness by Region
 
