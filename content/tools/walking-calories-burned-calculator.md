@@ -78,6 +78,10 @@ No. The ACSM walking equation estimates average energy use, and research has fou
 
 The ACSM walking equation is most accurate at about 1.9 to 3.7 mph, according to published validation research. Above that range, many people break into a jog and different equations apply. Keeping the pace cards inside the validated range keeps the estimate more reliable.
 
+### How many calories does a 3-mile walk burn?
+
+At 3 mph on flat ground, a 3-mile walk takes an hour. By the ACSM equation, that's about 236 calories for a 150 lb person and about 314 for someone weighing 200 lb. The same figures answer how many calories an hour of walking at that pace burns.
+
 ### Is my information stored?
 
 No. The calculator runs entirely in your browser. It needs no account, does not save your entries and does not send them to analytics or any other service. Closing or refreshing the page clears everything you entered.

@@ -70,6 +70,10 @@ Divide your waist measurement by your hip measurement, using the same unit. A 32
 
 WHO's method places the tape midway between your lowest rib and the top of your hip bone, measured after a normal breath out. This isn't always at your belly button.
 
+### Is a 0.7 Waist-to-Hip Ratio Good?
+
+A ratio of 0.7 is below the WHO cut-offs for both women (0.85) and men (0.90), so it isn't in the range WHO links to substantially increased risk. It's still one measure, so read it alongside other health information.
+
 ### Is My Information Stored?
 
 No. The calculator runs entirely in your browser. It needs no account, doesn't save your entries and doesn't send them anywhere. Closing or refreshing the page clears everything you entered.
