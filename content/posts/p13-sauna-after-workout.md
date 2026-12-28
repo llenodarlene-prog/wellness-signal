@@ -39,7 +39,7 @@ Heart rate and skin blood flow may remain elevated during heat exposure, and swe
 
 A warm environment may feel pleasant after training, particularly when a person enjoys a quiet period away from exercise. Perceived relaxation is a legitimate experience, but research needs separate measurements to demonstrate changes in soreness, force production or athletic performance.
 
-The 2025 systematic review in *Sports Medicine - Open* included 14 trials with 194 participants and reported both favourable and unfavourable acute findings. That inconsistency is a reason to avoid promising that a sauna will accelerate recovery after every workout.
+The 2025 systematic review in *Sports Medicine - Open* included 14 trials with 194 participants and reported both favorable and unfavourable acute findings. That inconsistency is a reason to avoid promising that a sauna will accelerate recovery after every workout.
 
 ## Seven Potential Benefits and Their Evidence
 
@@ -71,7 +71,7 @@ The 2025 *Sports Medicine - Open* review did not establish a consistent short-te
 
 ### 5. Potential Training Adaptations With Repeated Exposure
 
-Researchers have investigated whether adding heat to a training programme changes strength, power or body composition. A 2025 study involving 40 female team-sport athletes examined repeated post-exercise infrared sauna exposure alongside six weeks of strength and power training.
+Researchers have investigated whether adding heat to a training program changes strength, power or body composition. A 2025 study involving 40 female team-sport athletes examined repeated post-exercise infrared sauna exposure alongside six weeks of strength and power training.
 
 That study contributes to a small and developing literature, but one controlled sample cannot establish benefits across sexes, sports, ages or sauna formats. Claims of improved muscle hypertrophy or strength should therefore be tied to the exact study outcome rather than attributed to sauna use generally.
 
@@ -159,7 +159,7 @@ It may be enjoyable and can produce measurable heat-related physiological respon
 
 ### Does a Sauna Reduce Muscle Soreness After Lifting?
 
-Some people find warmth comfortable, but clinical research has not established a reliable reduction in post-exercise soreness for all lifters. The result may depend on the training programme, timing, sauna format and the way soreness is measured.
+Some people find warmth comfortable, but clinical research has not established a reliable reduction in post-exercise soreness for all lifters. The result may depend on the training program, timing, sauna format and the way soreness is measured.
 
 ### Can Sitting in a Sauna After Exercise Burn Body Fat?
 

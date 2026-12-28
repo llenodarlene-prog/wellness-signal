@@ -168,7 +168,7 @@ The reviewed research does not establish a universal permanent result across all
 
 ## What the Current Literature Supports
 
-Glans augmentation is a specialist research topic with documented short-term outcomes and recognised complications. Hyaluronic acid studies provide more specific evidence than broad cosmetic claims, but the available literature is not strong enough to guarantee lasting results or a uniform safety profile.
+Glans augmentation is a specialist research topic with documented short-term outcomes and recognized complications. Hyaluronic acid studies provide more specific evidence than broad cosmetic claims, but the available literature is not strong enough to guarantee lasting results or a uniform safety profile.
 
 Wellness Signal presents these findings for informational and research purposes only. This article has not been reviewed by a urologist and is not a recommendation to undergo an elective procedure.
 

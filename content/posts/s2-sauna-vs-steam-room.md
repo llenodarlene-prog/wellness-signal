@@ -79,7 +79,7 @@ Anyone with asthma, chronic lung disease or breathing difficulty should check wi
 
 Heat exposure can raise heart rate and increase blood flow toward the skin as the body works to release heat. Harvard Health describes these acute responses in conventional saunas and advises extra caution for people with certain cardiovascular conditions.
 
-Long-term sauna research has sometimes associated frequent use with favourable cardiovascular outcomes. However, association is not proof that the sauna itself caused the difference, especially when users may differ in exercise, income, underlying health and other behaviours.
+Long-term sauna research has sometimes associated frequent use with favorable cardiovascular outcomes. However, association is not proof that the sauna itself caused the difference, especially when users may differ in exercise, income, underlying health and other behaviors.
 
 ### What Randomised Trials Show
 

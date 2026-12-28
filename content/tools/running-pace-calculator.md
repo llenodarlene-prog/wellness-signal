@@ -74,7 +74,7 @@ Enter 3.11 miles or 5 km for a 5K. For goal times over the two longer distances,
 
 ## Walking and Running
 
-Walking and running use the same pace maths. If you walk a mile in 20 minutes, your pace is 20:00 per mile, or 3 mph. For walking-specific energy estimates, the [Walking Calories Burned Calculator](/walking-calories-burned-calculator/) uses walking speed and incline. The CDC says adults need 150 minutes of moderate-intensity activity a week, or 75 minutes of vigorous activity, or an equivalent mix, and running at most paces counts toward the vigorous side.
+Walking and running use the same pace math. If you walk a mile in 20 minutes, your pace is 20:00 per mile, or 3 mph. For walking-specific energy estimates, the [Walking Calories Burned Calculator](/walking-calories-burned-calculator/) uses walking speed and incline. The CDC says adults need 150 minutes of moderate-intensity activity a week, or 75 minutes of vigorous activity, or an equivalent mix, and running at most paces counts toward the vigorous side.
 
 ## FAQs
 

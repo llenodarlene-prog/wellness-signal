@@ -18,7 +18,7 @@ draft: false
 
 # Global Wellness Industry Statistics by Sector
 
-The estimated [$6.8 trillion global wellness economy](/wellness/wellness-statistics-participation-spending/) contains industries with widely different growth rates and customer behaviour. Beauty, nutrition, physical activity, travel and wellness real estate contribute to the same overall framework but should not be treated as one uniform market.
+The estimated [$6.8 trillion global wellness economy](/wellness/wellness-statistics-participation-spending/) contains industries with widely different growth rates and customer behavior. Beauty, nutrition, physical activity, travel and wellness real estate contribute to the same overall framework but should not be treated as one uniform market.
 
 The Global Wellness Institute's 2025 Global Wellness Economy Monitor provides the most useful common basis for global wellness industry statistics by sector. Its estimates cover 2024 market values, historical changes and forecasts through 2029.
 

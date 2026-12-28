@@ -25,7 +25,7 @@ The following nine checks draw on guidance from the American Academy of Dermatol
 
 ## Key Takeaways
 
-- Verify the clinician's active professional licence and whether the applicable state's scope-of-practice rules permit them to administer botulinum toxin.
+- Verify the clinician's active professional license and whether the applicable state's scope-of-practice rules permit them to administer botulinum toxin.
 - Ask who will personally perform the injection, what relevant training they have, and who is responsible for assessment and complication management.
 - Confirm that the treatment takes place in an appropriately licensed or medical setting, with prescription products obtained from authorised suppliers.
 - Ask for the exact product name; Botox is a specific brand, while other approved botulinum toxin products have different names and product-specific prescribing information.
@@ -35,15 +35,15 @@ The following nine checks draw on guidance from the American Academy of Dermatol
 
 ## What Makes a Botox Injector Qualified?
 
-There is no single nationwide U.S. credential called “certified Botox injector” that substitutes for an underlying professional licence and state-authorised scope of practice. A useful starting point is to identify the clinician's profession, check their licence with the relevant state board, and determine which treatments that credential permits.
+There is no single nationwide U.S. credential called “certified Botox injector” that substitutes for an underlying professional license and state-authorised scope of practice. A useful starting point is to identify the clinician's profession, check their license with the relevant state board, and determine which treatments that credential permits.
 
 The AAD recommends treatment from a board-certified dermatologist or an appropriately trained member of the dermatologist's medical team. Professional titles alone, however, do not disclose procedure-specific competence, supervision arrangements, or whether a practice follows its state's requirements.
 
 ### Licensing and Training Answer Different Questions
 
-A valid medical or nursing licence establishes that a professional holds a recognised credential, but it does not independently document how many facial aesthetic injections they have performed. Experience with facial anatomy, patient selection, correct product use, and identifying complications requires additional training and practice.
+A valid medical or nursing license establishes that a professional holds a recognized credential, but it does not independently document how many facial aesthetic injections they have performed. Experience with facial anatomy, patient selection, correct product use, and identifying complications requires additional training and practice.
 
-Patients should ask which clinician will do the injection, how that clinician was trained, and how frequently they perform the relevant procedure. They should also verify the status of the licence independently rather than relying only on a website biography or a certificate displayed in the clinic.
+Patients should ask which clinician will do the injection, how that clinician was trained, and how frequently they perform the relevant procedure. They should also verify the status of the license independently rather than relying only on a website biography or a certificate displayed in the clinic.
 
 ### Medical Oversight Is Not the Same as an Injector's Skill
 
@@ -55,9 +55,9 @@ A credible practice should be able to explain who evaluates patients, who author
 
 These checks can be used during an initial call and consultation. They are not a substitute for state-specific professional guidance, but they help reveal whether a practice is transparent about how it delivers care.
 
-### 1. Verify the Clinician's Active Licence
+### 1. Verify the Clinician's Active License
 
-Ask for the legal name and professional credential of the person who will administer the injection, not only the name of the clinic or its medical director. Search the relevant state medical, nursing, or other licensing board's public lookup tool to confirm that the licence is active and matches the individual.
+Ask for the legal name and professional credential of the person who will administer the injection, not only the name of the clinic or its medical director. Search the relevant state medical, nursing, or other licensing board's public lookup tool to confirm that the license is active and matches the individual.
 
 State rules may distinguish prescribing, patient assessment, delegation, supervision, and administration. A person being legally allowed to carry out one part of treatment does not necessarily mean they can independently perform every part of the process.
 
@@ -125,7 +125,7 @@ These investigations do **not** provide a nationwide complication rate for legit
 
 A clinic may state that it uses FDA-approved products or that an experienced medical director supervises care. Those are relevant assertions, but they should be accompanied by clear information about who treats patients and which product is being used.
 
-Independent licence verification and transparent clinical discussion are more useful than badges that have no identifiable issuing body. The same caution applies to newer elective procedures with limited evidence, such as those covered in our review of [glans augmentation](/beauty-aesthetics/glans-augmentation-trends-clinical-research/) research. Patients can also consult authoritative professional and drug information rather than relying solely on a practice's sales materials.
+Independent license verification and transparent clinical discussion are more useful than badges that have no identifiable issuing body. The same caution applies to newer elective procedures with limited evidence, such as those covered in our review of [glans augmentation](/beauty-aesthetics/glans-augmentation-trends-clinical-research/) research. Patients can also consult authoritative professional and drug information rather than relying solely on a practice's sales materials.
 
 ## Botox Injectors and Peptide Providers Are Not Interchangeable
 
@@ -150,7 +150,7 @@ Our guide to medical director responsibilities adds that context. It explains go
 A short checklist can make it easier to compare providers after an online search. The questions should produce specific answers about the clinician, the product, and the care process rather than generic reassurance.
 
 1. Who will personally evaluate me and administer the injections?
-2. What licence do they hold, and where can I independently verify it?
+2. What license do they hold, and where can I independently verify it?
 3. What training and experience do they have with the intended procedure?
 4. Which exact FDA-approved product will be used, and where is it sourced?
 5. What medical history or medications could affect my suitability?
@@ -167,11 +167,11 @@ The same questions apply to other treatments. See our guides to [retinol vs reti
 
 ### How Do I Check Whether a Botox Injector Is Qualified?
 
-Start by identifying the clinician who will personally administer treatment and checking their active licence through the relevant state professional board. Ask about specific botulinum toxin training and experience, then confirm that the setting, prescribing arrangements, and supervision meet applicable requirements.
+Start by identifying the clinician who will personally administer treatment and checking their active license through the relevant state professional board. Ask about specific botulinum toxin training and experience, then confirm that the setting, prescribing arrangements, and supervision meet applicable requirements.
 
 ### Is a Botox Injector Required to Be a Doctor?
 
-The answer depends on the jurisdiction and the professional role involved. State laws can permit appropriately authorised clinicians other than physicians to administer botulinum toxin under defined conditions, so patients should verify the person's licence, scope of practice, supervision requirements, and actual training rather than rely on a universal rule.
+The answer depends on the jurisdiction and the professional role involved. State laws can permit appropriately authorised clinicians other than physicians to administer botulinum toxin under defined conditions, so patients should verify the person's license, scope of practice, supervision requirements, and actual training rather than rely on a universal rule.
 
 ### What Is the Difference Between Botox and Other Wrinkle-Relaxing Injectables?
 
@@ -197,7 +197,7 @@ A reliable choice comes from verifying information yourself, allowing for differ
 
 ## Sources and Methodology
 
-This article is a research-based patient-safety reference, not a provider ranking or an evaluation of any named clinic. It relies on guidance from professional and public health organisations; it does not claim original clinical testing or direct audits of individual practitioners.
+This article is a research-based patient-safety reference, not a provider ranking or an evaluation of any named clinic. It relies on guidance from professional and public health organizations; it does not claim original clinical testing or direct audits of individual practitioners.
 
 1. American Academy of Dermatology. [Botulinum toxin therapy: Preparation](https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-preparation). Guidance on clinician experience and questions to ask before treatment.
 2. American Academy of Dermatology. [Botulinum toxin therapy: FAQs](https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs). Information about treatment settings and safety.

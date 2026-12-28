@@ -63,7 +63,7 @@ The findings come from a wider survey of more than 9,000 consumers across China,
 
 Wellness purchases include both physical products and services. A consumer might buy nutritional products, pay for fitness classes, use a meditation app, or book a wellness treatment, with each purchase contributing to a different part of the market.
 
-McKinsey's six dimensions help organise these purchasing patterns, although individual products and services may serve more than one purpose. The categories also show why consumer wellness spending cannot be represented by gym memberships or supplement sales alone.
+McKinsey's six dimensions help organize these purchasing patterns, although individual products and services may serve more than one purpose. The categories also show why consumer wellness spending cannot be represented by gym memberships or supplement sales alone.
 
 For businesses, this distinction affects how markets are assessed. A company selling [sleep technology](/wellness/oura-business-model-ring-membership/) serves different consumer needs from a boutique fitness studio, even though both operate within the wider wellness sector.
 
@@ -73,7 +73,7 @@ Higher spending does not necessarily mean more people are participating in welln
 
 For example, a person who regularly walks or exercises at home may spend very little on fitness. Another consumer may maintain an expensive gym membership without attending consistently, which demonstrates why purchasing data and participation research should be examined separately.
 
-Participation figures also require clear definitions. Researchers may measure whether someone has tried an activity, how often they participate, or whether they meet recommended physical activity levels, and those measurements describe different behaviours.
+Participation figures also require clear definitions. Researchers may measure whether someone has tried an activity, how often they participate, or whether they meet recommended physical activity levels, and those measurements describe different behaviors.
 
 ## Wellness Spending by Generation
 
@@ -95,7 +95,7 @@ Consumers aged 58 and older account for approximately 35% of the US adult popula
 
 Growing interest in healthy aging also creates opportunities for businesses serving different life stages. However, researchers and marketers should avoid assuming that older consumers share identical preferences or that longevity-related products are relevant only to older adults.
 
-Product relevance depends on consumer needs and credible evidence, not simply a generational label. For this reason, market segmentation based on age is most useful when combined with research into actual purchasing behaviour.
+Product relevance depends on consumer needs and credible evidence, not simply a generational label. For this reason, market segmentation based on age is most useful when combined with research into actual purchasing behavior.
 
 ### Comparing Population Share and Spending Share
 
@@ -164,7 +164,7 @@ Growth has not been even across sectors. GWI identifies wellness real estate as 
 
 ### How the Global Wellness Institute Measures the Market
 
-The institute organises the wellness economy into 11 distinct sectors rather than treating wellness as one uniform consumer market. This approach captures industries whose products and services contribute to wellness-related activities, including sectors not usually included in consumer shopping surveys.
+The institute organizes the wellness economy into 11 distinct sectors rather than treating wellness as one uniform consumer market. This approach captures industries whose products and services contribute to wellness-related activities, including sectors not usually included in consumer shopping surveys.
 
 Market size therefore depends partly on the definition used. A figure that includes wellness real estate will be significantly different from one focused on personal fitness, sleep, and nutrition purchases.
 
@@ -188,7 +188,7 @@ Wellness market figures can help businesses evaluate consumer groups, identify a
 
 Before using broad industry figures for planning, businesses should check the scope and quality of the underlying research.
 
-1. **Check the population.** Identify the countries, age groups, and consumer segments represented. A survey from four countries cannot automatically describe worldwide consumer behaviour.
+1. **Check the population.** Identify the countries, age groups, and consumer segments represented. A survey from four countries cannot automatically describe worldwide consumer behavior.
 2. **Review the measurement.** Determine whether the report covers purchases, stated preferences, participation, market revenue, or health outcomes.
 3. **Confirm the reporting year.** A recently published report may rely on data collected in an earlier period.
 4. **Compare market definitions.** Different publishers may include different industries or use different methods to estimate spending.
@@ -210,7 +210,7 @@ McKinsey's 2025 research found that Gen Z and millennials generated more than 41
 
 ### What Is the Difference Between Wellness Spending and Participation?
 
-Wellness spending measures expenditure on products and services, while participation measures engagement in activities or practices. A consumer may exercise regularly without spending money, while another may purchase services they rarely use. The two measurements should be examined separately when evaluating consumer behaviour.
+Wellness spending measures expenditure on products and services, while participation measures engagement in activities or practices. A consumer may exercise regularly without spending money, while another may purchase services they rarely use. The two measurements should be examined separately when evaluating consumer behavior.
 
 ### Is the Wellness Industry Expected to Keep Growing?
 

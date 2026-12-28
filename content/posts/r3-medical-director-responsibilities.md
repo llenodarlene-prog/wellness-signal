@@ -34,7 +34,7 @@ The following seven areas provide a research-led framework for examining medical
 
 ## What Does a Medical Director Do?
 
-A medical director is a clinician in a medical leadership role within an organisation, but the meaning of the title varies among hospitals, health plans, laboratories, outpatient clinics, and aesthetic practices. In a medical spa, the role often relates to the medical services offered and the supervision arrangements required by applicable rules.
+A medical director is a clinician in a medical leadership role within an organization, but the meaning of the title varies among hospitals, health plans, laboratories, outpatient clinics, and aesthetic practices. In a medical spa, the role often relates to the medical services offered and the supervision arrangements required by applicable rules.
 
 The American Med Spa Association (AmSpa) describes the medical director as a person involved in medical operations, treatment protocols, and appropriate delegation of procedures. It also warns that the nature of oversight depends on the local practice structure and the professional authority of the people treating patients.
 
@@ -48,7 +48,7 @@ Medical and business responsibilities can overlap, but a commercial owner's pref
 
 Clinical governance concerns how a facility sets standards, supervises care, reviews problems, and improves safety. A medical director may help establish the framework for services that constitute medical practice, but the allocation of responsibilities must follow local requirements.
 
-Clear governance is especially important when a business offers several services that differ in risk and regulatory status. A cosmetic consultation, elective injection, or prescription-related programme may require different assessment and oversight processes.
+Clear governance is especially important when a business offers several services that differ in risk and regulatory status. A cosmetic consultation, elective injection, or prescription-related program may require different assessment and oversight processes.
 
 ### Protocols Must Reflect the Actual Service
 
@@ -62,11 +62,11 @@ State practice acts and professional board rules control who may diagnose, presc
 
 AmSpa's 2026 state-law summaries examine who can perform particular categories of treatment and when a supervising provider is required. That is why the same staffing model may be permissible in one jurisdiction but not another.
 
-### Delegation Does Not Create a New Licence
+### Delegation Does Not Create a New License
 
 An agreement with a medical director does not automatically qualify an unlicensed person to perform a medical procedure. Delegation needs to be consistent with the clinician's authority and the recipient's licensed scope, training, and relevant supervision rules.
 
-It is also important to distinguish general business training from recognised clinical credentials. A short manufacturer course may teach equipment features without satisfying licensing requirements for a regulated treatment.
+It is also important to distinguish general business training from recognized clinical credentials. A short manufacturer course may teach equipment features without satisfying licensing requirements for a regulated treatment.
 
 ## 3. Patient Assessment and Informed Consent
 
@@ -106,7 +106,7 @@ In 2026 the FDA continued publishing compounding guidance and warning about misl
 
 ## 6. Complication Management and Patient Safety
 
-A clinical service needs an appropriate plan for recognising, documenting, and responding to adverse events. The complexity of that plan depends on the intervention and the emergency resources available, but it should not be deferred until an incident occurs.
+A clinical service needs an appropriate plan for recognizing, documenting, and responding to adverse events. The complexity of that plan depends on the intervention and the emergency resources available, but it should not be deferred until an incident occurs.
 
 Medical directors or responsible licensed clinicians may participate in designing escalation protocols, ensuring appropriate training, and reviewing adverse events. A clinic must also know when a patient requires referral or emergency care beyond the facility's capabilities.
 
@@ -140,11 +140,11 @@ The following questions are useful for consumers and business owners examining p
 6. Are products, devices, and advertising claims consistent with their regulatory status?
 7. Do the facility's supervision and ownership arrangements comply with the relevant state rules?
 
-A credible organisation should be willing to address these questions factually. Answers should be supported by licensing information and current policy rather than promotional statements alone.
+A credible organization should be willing to address these questions factually. Answers should be supported by licensing information and current policy rather than promotional statements alone.
 
 ## Medical Director Oversight in Peptide and Aesthetic Research
 
-The role becomes especially relevant when a clinic introduces services promoted as innovative but supported by limited human research. Experimental peptides and specialised elective procedures such as [glans augmentation](/beauty-aesthetics/glans-augmentation-trends-clinical-research/) illustrate why product-level evidence and practitioner qualifications need independent scrutiny.
+The role becomes especially relevant when a clinic introduces services promoted as innovative but supported by limited human research. Experimental peptides and specialized elective procedures such as [glans augmentation](/beauty-aesthetics/glans-augmentation-trends-clinical-research/) illustrate why product-level evidence and practitioner qualifications need independent scrutiny.
 
 When reading clinical claims, look for who conducted the study, the intervention's legal status, and its safety limitations. A medical director's name is useful only where the clinician's actual scope and review can be verified.
 

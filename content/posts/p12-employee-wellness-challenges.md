@@ -16,32 +16,32 @@ draft: false
 
 # 10 Employee Wellness Challenges for Small Teams and How to Measure Participation
 
-A small business does not need a company gym or an expensive software platform to offer voluntary wellness activities. However, a challenge that employees can join is different from a programme that measurably improves health, attendance, or business results.
+A small business does not need a company gym or an expensive software platform to offer voluntary wellness activities. However, a challenge that employees can join is different from a program that measurably improves health, attendance, or business results.
 
 These ten employee wellness challenges focus on practical formats that can work across small teams and mixed schedules. Each includes a suggested participation measure, an accessibility consideration, and a realistic limit on what the results can show.
 
 ## Key Takeaways
 
-- Short, voluntary challenges can be organised around movement, breaks, social connection, and everyday routines without collecting sensitive health data.
+- Short, voluntary challenges can be organized around movement, breaks, social connection, and everyday routines without collecting sensitive health data.
 - The CDC recommends **150 minutes of moderate-intensity aerobic activity per week** for adults, alongside muscle-strengthening activity on two days. A workplace challenge should not make those guidelines mandatory performance targets.
-- KFF's **2025 Employer Health Benefits Survey** found that 56% of smaller firms offering health benefits provided at least one specified wellness programme, compared with 83% of larger firms.
-- Randomised workplace wellness research found improvements in some self-reported behaviours but did not demonstrate significant healthcare spending or employment benefits over the studied periods.
+- KFF's **2025 Employer Health Benefits Survey** found that 56% of smaller firms offering health benefits provided at least one specified wellness program, compared with 83% of larger firms.
+- Randomised workplace wellness research found improvements in some self-reported behaviors but did not demonstrate significant healthcare spending or employment benefits over the studied periods.
 - Measure **eligible employees, voluntary participation, and repeat engagement** separately, rather than treating signups as completed activities.
 - Privacy, accessibility, and consent should shape the design before selecting rewards, leaderboards, or software.
 
 ## Why Wellness Challenges Need Realistic Goals
 
-A wellness challenge is a time-limited activity that invites employees to participate in a defined behaviour or experience. It could involve regular breaks, trying a new movement activity, sharing a healthy meal idea, or participating in a team walk.
+A wellness challenge is a time-limited activity that invites employees to participate in a defined behavior or experience. It could involve regular breaks, trying a new movement activity, sharing a healthy meal idea, or participating in a team walk.
 
 The intended outcome must be clear. A four-week walking challenge may show how many employees joined and completed sessions, but it cannot independently demonstrate lower healthcare costs or improved clinical health.
 
 ### What Workplace Research Shows
 
-KFF reports that among businesses offering health benefits, 56% of firms with 10–199 workers and 83% of firms with at least 200 workers offered one or more selected wellness programmes in 2025. These [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/) describe employer availability, not the proportion of workers who used the services. KFF's 2026 survey, published in October 2026, did not repeat its wellness programme questions, so the 2025 figures remain its latest.
+KFF reports that among businesses offering health benefits, 56% of firms with 10–199 workers and 83% of firms with at least 200 workers offered one or more selected wellness programs in 2025. These [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/) describe employer availability, not the proportion of workers who used the services. KFF's 2026 survey, published in October 2026, did not repeat its wellness program questions, so the 2025 figures remain its latest.
 
-A 2019 randomised trial involving 32,974 employees found improvements in selected self-reported health behaviours after 18 months. It did not find statistically significant differences in clinical measures, healthcare expenditures, or employment outcomes, and a later three-year follow-up reported similar limitations.
+A 2019 randomised trial involving 32,974 employees found improvements in selected self-reported health behaviors after 18 months. It did not find statistically significant differences in clinical measures, healthcare expenditures, or employment outcomes, and a later three-year follow-up reported similar limitations.
 
-The evidence does not mean workplace activities are pointless. It means programmes should describe achievable objectives and evaluate the outcomes they actually measure instead of promising savings or health changes in advance.
+The evidence does not mean workplace activities are pointless. It means programs should describe achievable objectives and evaluate the outcomes they actually measure instead of promising savings or health changes in advance.
 
 ## Ten Employee Wellness Challenges at a Glance
 
@@ -78,7 +78,7 @@ Employees choose brief opportunities to step away from work tasks when their rol
 
 A team can record whether employees had a reasonable opportunity to take their scheduled breaks, without demanding proof of exactly what they did. Workers handling customer calls or time-sensitive services may need alternative break windows.
 
-This programme is particularly useful as an operational question: does the workplace permit staff to take breaks already available to them? It should not shift responsibility to workers when staffing or workload prevents those breaks.
+This program is particularly useful as an operational question: does the workplace permit staff to take breaks already available to them? It should not shift responsibility to workers when staffing or workload prevents those breaks.
 
 For desk, chair and monitor setup that makes breaks easier to take, see our [ergonomics FAQ](/faq/work-wellness/ergonomics/).
 
@@ -86,7 +86,7 @@ For desk, chair and monitor setup that makes breaks easier to take, see our [erg
 
 A hydration challenge can focus on access to drinking water and optional reminders rather than individual consumption quotas. Water needs differ according to health, activity, climate, and other circumstances.
 
-### Measure Access, Not Medical Behaviour
+### Measure Access, Not Medical Behavior
 
 Ask whether team members can reach suitable drinking water during their workday, and invite optional feedback about facilities. Recording litres consumed or requiring a fixed intake target is unnecessary for evaluating workplace access.
 
@@ -114,13 +114,13 @@ A screen-free lunch should be optional and never used to criticise individuals w
 
 ## 6. Team Walking and Rolling Challenge
 
-A team can organise short voluntary outdoor walks or accessible movement sessions at convenient times. Remote participants can use an equivalent locally suitable activity, and wheelchair users should be able to participate on equal terms.
+A team can organize short voluntary outdoor walks or accessible movement sessions at convenient times. Remote participants can use an equivalent locally suitable activity, and wheelchair users should be able to participate on equal terms.
 
 ### Avoid Step-Count Leaderboards
 
-Measure how many participants attended one or more sessions and whether they returned during the programme. Step counts are not directly comparable across different devices, mobility aids, or individual circumstances.
+Measure how many participants attended one or more sessions and whether they returned during the program. Step counts are not directly comparable across different devices, mobility aids, or individual circumstances.
 
-Before scheduling group walks, check physical accessibility, weather, route safety, and whether participation occurs during paid working time. The activity should never become a condition of favourable employee treatment.
+Before scheduling group walks, check physical accessibility, weather, route safety, and whether participation occurs during paid working time. The activity should never become a condition of favorable employee treatment.
 
 ## 7. Strength and Mobility Exploration
 
@@ -156,7 +156,7 @@ A positive experience may encourage future participation, but a single activity 
 
 Let employees choose among several optional activities rather than expecting everyone to complete the same task. A participant might select a brief walk, a protected break, a cooking activity, or a quiet reflection session.
 
-### Use Participation as Feedback for Future Programmes
+### Use Participation as Feedback for Future Programs
 
 A simple anonymous survey can ask which options people tried and whether the timing or format was workable. The purpose is to learn what employees can realistically access, not to identify individuals as more or less committed to wellness.
 
@@ -164,23 +164,23 @@ This format is useful for mixed-role teams because it avoids a single standard b
 
 ## What Can Small Teams Measure Without Collecting Health Data?
 
-Useful metrics should correspond to the programme's original purpose. For most short challenges, an employer can reasonably track registration, participation, completion, employee feedback, and whether the activities were accessible.
+Useful metrics should correspond to the program's original purpose. For most short challenges, an employer can reasonably track registration, participation, completion, employee feedback, and whether the activities were accessible.
 
 | Measure | Calculation or method | What it can show | What it cannot show |
 |---|---|---|---|
 | Participation rate | Participants ÷ eligible employees × 100 | Reach of the optional activity | Clinical benefit |
 | Repeat-engagement rate | Repeat participants ÷ initial participants × 100 | Continued interest | Long-term habit formation |
-| Completion rate | Participants meeting the stated optional activity threshold ÷ joiners × 100 | Programme follow-through | Productivity improvement |
+| Completion rate | Participants meeting the stated optional activity threshold ÷ joiners × 100 | Program follow-through | Productivity improvement |
 | Accessibility feedback | Anonymous questions about schedule and format | Operational barriers | Individual medical needs |
-| Programme cost | Vendor fees + staff time + supplies | Financial inputs | Return on investment alone |
+| Program cost | Vendor fees + staff time + supplies | Financial inputs | Return on investment alone |
 
-For example, if 12 of 30 eligible employees opt into a programme, the participation rate is **40%**. This is a hypothetical calculation, not a published national average. If eight participants return for another session, repeat engagement among initial joiners is **66.7%**.
+For example, if 12 of 30 eligible employees opt into a program, the participation rate is **40%**. This is a hypothetical calculation, not a published national average. If eight participants return for another session, repeat engagement among initial joiners is **66.7%**.
 
 ### Should Employers Offer Rewards?
 
-KFF's 2025 survey found that **23% of smaller firms** offering the selected wellness programmes used incentives, compared with **46% of larger firms**. The measures apply to firms offering health benefits and the programme categories surveyed, rather than all US workplaces.
+KFF's 2025 survey found that **23% of smaller firms** offering the selected wellness programmes used incentives, compared with **46% of larger firms**. The measures apply to firms offering health benefits and the program categories surveyed, rather than all US workplaces.
 
-Low-pressure recognition may be appropriate, but employers should avoid rewards tied to sensitive health disclosures or compulsory achievement. Laws and benefit-plan rules can apply to wellness programme incentives, so any financial design needs appropriate HR and legal review.
+Low-pressure recognition may be appropriate, but employers should avoid rewards tied to sensitive health disclosures or compulsory achievement. Laws and benefit-plan rules can apply to wellness program incentives, so any financial design needs appropriate HR and legal review.
 
 {{calc:wellness-cost-participant}}
 
@@ -191,15 +191,15 @@ A small employer can start with one optional activity and a simple participation
 1. **Week 1:** Ask staff anonymously which activities and times would be workable, and announce the opt-in rules.
 2. **Week 2:** Run one chosen challenge with several accessible participation options.
 3. **Week 3:** Continue the activity, address scheduling barriers, and avoid public individual performance rankings.
-4. **Week 4:** Collect aggregate participation and optional feedback, then decide whether to revise or discontinue the programme.
+4. **Week 4:** Collect aggregate participation and optional feedback, then decide whether to revise or discontinue the program.
 
 An employer should decide in advance what information will be collected, who can view it, and when it will be deleted. Personal health data is rarely necessary to evaluate a small workplace activity challenge.
 
 ## Employee Wellness Challenges and the Business Case
 
-Workplace wellness activities are often marketed as tools for reducing absence, healthcare expenditure, or staff turnover. The causal evidence behind such claims is substantially more limited than the prevalence of wellness programmes might suggest.
+Workplace wellness activities are often marketed as tools for reducing absence, healthcare expenditure, or staff turnover. The causal evidence behind such claims is substantially more limited than the prevalence of wellness programs might suggest.
 
-The Song and Baicker randomised trial reported improved selected health behaviours but no statistically significant healthcare cost or employment differences after 18 months. Its three-year follow-up likewise did not find significant differences in clinical markers, health spending, absenteeism, tenure, or job performance.
+The Song and Baicker randomised trial reported improved selected health behaviors but no statistically significant healthcare cost or employment differences after 18 months. Its three-year follow-up likewise did not find significant differences in clinical markers, health spending, absenteeism, tenure, or job performance.
 
 That does not prevent small employers from offering optional activities for connection, access, or enjoyment. It simply means those goals should be stated and measured on their own terms, rather than supported by unverified promises of financial savings.
 
@@ -215,11 +215,11 @@ A one- to four-week pilot can provide enough time to observe initial signups, re
 
 ### What Is a Good Employee Wellness Challenge Participation Rate?
 
-There is no universal participation rate that defines success for all employers. A team should calculate joiners as a share of eligible staff, then compare repeated participation and accessibility feedback against its own baseline rather than borrowing a figure from unrelated programmes or organisations.
+There is no universal participation rate that defines success for all employers. A team should calculate joiners as a share of eligible staff, then compare repeated participation and accessibility feedback against its own baseline rather than borrowing a figure from unrelated programs or organizations.
 
 ### Do Employee Wellness Challenges Reduce Healthcare Costs?
 
-Not necessarily. Randomised studies of broader workplace wellness programmes have observed some improvements in self-reported behaviours without statistically significant healthcare spending reductions over studied periods. A short team challenge should not promise cost savings unless a suitable evaluation demonstrates them for that programme.
+Not necessarily. Randomised studies of broader workplace wellness programs have observed some improvements in self-reported behaviors without statistically significant healthcare spending reductions over studied periods. A short team challenge should not promise cost savings unless a suitable evaluation demonstrates them for that program.
 
 ### Should Employers Use Step Competitions or Weight-Loss Contests?
 
@@ -233,15 +233,15 @@ Not for a simple pilot. Anonymous surveys, a calendar, and aggregated participat
 
 Small teams can run useful employee wellness challenges without expensive infrastructure, provided that the activities are voluntary, practical, and accessible. The strongest early measure is whether staff can and want to participate, not a speculative improvement in healthcare spending or productivity.
 
-Start with one small pilot, review the evidence and feedback, and adjust the programme around the workforce. The goal is a useful workplace activity, not a leaderboard that rewards the healthiest or most available employees.
+Start with one small pilot, review the evidence and feedback, and adjust the program around the workforce. The goal is a useful workplace activity, not a leaderboard that rewards the healthiest or most available employees.
 
 ## Sources
 
-- [KFF: 2025 Employer Health Benefits Survey](https://www.kff.org/health-costs/2025-employer-health-benefits-survey/): employer programme availability and incentives, Section 12.
+- [KFF: 2025 Employer Health Benefits Survey](https://www.kff.org/health-costs/2025-employer-health-benefits-survey/): employer program availability and incentives, Section 12.
 - [CDC: Adult Physical Activity Recommendations](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html): aerobic activity and strength recommendations.
 - [CDC: What Counts as Physical Activity](https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html): adaptable activity categories.
 - [Song and Baicker: JAMA Randomized Workplace Wellness Trial, 2019](https://pubmed.ncbi.nlm.nih.gov/30990549/): 18-month outcomes.
 - [Song and Baicker: Health Affairs, 2021](https://pubmed.ncbi.nlm.nih.gov/34097526/): three-year outcomes.
 - [Reif and colleagues: JAMA Internal Medicine, 2020](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2765690): 24-month trial and participation context.
 
-**Editorial note:** The ten challenges are proposed low-cost activities, not branded programmes independently tested by Wellness Signal. No affiliate links are included.
+**Editorial note:** The ten challenges are proposed low-cost activities, not branded programs independently tested by Wellness Signal. No affiliate links are included.

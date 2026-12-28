@@ -19,12 +19,12 @@ draft: false
 
 A free meditation app may offer a complete library without payment, a substantial selection of free sessions alongside paid courses, or only a temporary trial. Those differences are easy to miss when every app can be downloaded without an upfront charge.
 
-This guide compares seven free meditation apps for people who want to practise without paying, with attention to what remains available after registration and whether subscriptions are necessary. It relies on publicly documented features rather than claiming that the apps have been personally tested or that meditation software provides medical treatment.
+This guide compares seven free meditation apps for people who want to practice without paying, with attention to what remains available after registration and whether subscriptions are necessary. It relies on publicly documented features rather than claiming that the apps have been personally tested or that meditation software provides medical treatment.
 
 ## Key Takeaways
 
 - **Medito** publishes guided meditation, sleep stories and beginner courses without a premium tier, account requirement or advertising.
-- **Healthy Minds Program** offers a donation-supported public mindfulness programme rather than a conventional premium subscription.
+- **Healthy Minds Program** offers a donation-supported public mindfulness program rather than a conventional premium subscription.
 - **UCLA Mindful** provides free meditation resources and a timer through UCLA Health, although some separately advertised events can carry charges.
 - **Plum Village** offers free mindfulness teachings and guided meditations with a specific Buddhist tradition behind the content.
 - **Insight Timer** has substantial free content but also offers paid MemberPlus features, which means not everything on the platform is free.
@@ -32,9 +32,9 @@ This guide compares seven free meditation apps for people who want to practise w
 
 ## How We Compared the Free Meditation Apps
 
-The most important selection criterion is whether someone can continue practising without paying after any introductory period ends. We also considered whether the official provider describes free guided content, sleep recordings, a meditation timer, a structured beginner route or paid upgrades.
+The most important selection criterion is whether someone can continue practicing without paying after any introductory period ends. We also considered whether the official provider describes free guided content, sleep recordings, a meditation timer, a structured beginner route or paid upgrades.
 
-Some services are maintained by nonprofit organisations and supported by donations, while others combine free content with paid memberships. Neither business model proves that an individual app will improve sleep, anxiety or other health outcomes; this comparison is about access and product features.
+Some services are maintained by nonprofit organizations and supported by donations, while others combine free content with paid memberships. Neither business model proves that an individual app will improve sleep, anxiety or other health outcomes; this comparison is about access and product features.
 
 | App | Free access model | Main focus | Paid upgrades |
 |---|---|---|---|
@@ -44,7 +44,7 @@ Some services are maintained by nonprofit organisations and supported by donatio
 | Plum Village | Free app | Buddhist-inspired mindfulness | Donation-supported; check additional offerings |
 | Insight Timer | Large free library | Diverse teachers, meditation and sleep | MemberPlus subscription |
 | Mindfulness Coach | Free public app | Guided self-study and practice tracking | No standard paid tier |
-| 1 Giant Mind | Free learn-to-meditate app | Structured 12-step programme | Separate teacher training is paid |
+| 1 Giant Mind | Free learn-to-meditate app | Structured 12-step program | Separate teacher training is paid |
 
 *The comparison table contains no affiliate links. Free-tier details can change.*
 
@@ -52,7 +52,7 @@ Some services are maintained by nonprofit organisations and supported by donatio
 
 ![Medito Foundation homepage stating the app has no paywalls and no ads](shot-medito-website "Screenshot: Medito Foundation homepage, captured November 2026.")
 
-Medito is developed by a nonprofit foundation that describes the entire meditation app as free, without advertising, paywalls or subscriptions. Its official pages list guided meditations, beginner programmes, daily sessions, breathing exercises, sleep stories and meditation timers.
+Medito is developed by a nonprofit foundation that describes the entire meditation app as free, without advertising, paywalls or subscriptions. Its official pages list guided meditations, beginner programs, daily sessions, breathing exercises, sleep stories and meditation timers.
 
 ### What Remains Free
 
@@ -70,17 +70,17 @@ Official app: [Medito Foundation](https://meditofoundation.org/free-meditation-a
 
 ![Humin website introducing its wellbeing tools, including the free Healthy Minds Program app, shown on phone, tablet and laptop](shot-healthy-minds-humin-website "Screenshot: Humin website, home of the Healthy Minds Program app, captured November 2026.")
 
-Healthy Minds Program is presented by Healthy Minds Innovations as a donation-supported public offering. The organisation's documentation distinguishes the free public subscription from institutional access arrangements, making the individual programme an alternative to commercial subscription-first apps.
+Healthy Minds Program is presented by Healthy Minds Innovations as a donation-supported public offering. The organization's documentation distinguishes the free public subscription from institutional access arrangements, making the individual program an alternative to commercial subscription-first apps.
 
 ### Why Its Curriculum Is Different
 
-Rather than simply organising individual recordings by a mood or time of day, Healthy Minds Program focuses on developing a continuing practice and learning relevant skills. This structure can appeal to users who want a sequence rather than endlessly browsing a large content catalogue.
+Rather than simply organizing individual recordings by a mood or time of day, Healthy Minds Program focuses on developing a continuing practice and learning relevant skills. This structure can appeal to users who want a sequence rather than endlessly browsing a large content catalogue.
 
-The important editorial distinction is between a programme informed by research and proof that the app will achieve a particular outcome for each user. Research findings about a programme or study group should not become promises about personal medical or psychological improvement.
+The important editorial distinction is between a program informed by research and proof that the app will achieve a particular outcome for each user. Research findings about a program or study group should not become promises about personal medical or psychological improvement.
 
 ### Free Access and Optional Donations
 
-The publisher's public terms describe the Healthy Minds Program as available without a paid public subscription and supported by donors. Institutional offerings can have different conditions, so readers should select the public programme rather than assume organisation-level licensing applies to personal use.
+The publisher's public terms describe the Healthy Minds Program as available without a paid public subscription and supported by donors. Institutional offerings can have different conditions, so readers should select the public program rather than assume organization-level licensing applies to personal use.
 
 Official provider: [Healthy Minds Innovations](https://hminnovations.org/).
 
@@ -96,7 +96,7 @@ This is particularly relevant to people who want an accessible introduction with
 
 ### What the Free Claim Does Not Cover
 
-UCLA explicitly notes that separately listed classes or events may have fees even though the app's meditations are free. Readers should distinguish a no-cost meditation library from in-person or scheduled education offered elsewhere within the organisation.
+UCLA explicitly notes that separately listed classes or events may have fees even though the app's meditations are free. Readers should distinguish a no-cost meditation library from in-person or scheduled education offered elsewhere within the organization.
 
 Official app: [UCLA Mindful](https://www.uclahealth.org/uclamindful/ucla-mindful-app).
 
@@ -142,7 +142,7 @@ Mindfulness Coach is a free public mobile app developed by the US Department of 
 
 ### Guided Exercises and Self-Study Tools
 
-The VA lists a gradual self-guided training programme, twelve guided audio exercises, additional downloadable practices, reminders, practice logs and educational resources. This makes the product useful for someone who wants to learn the mechanics of practice and monitor consistency without browsing an enormous catalogue.
+The VA lists a gradual self-guided training program, twelve guided audio exercises, additional downloadable practices, reminders, practice logs and educational resources. This makes the product useful for someone who wants to learn the mechanics of practice and monitor consistency without browsing an enormous catalogue.
 
 The structure also sets the app apart from entertainment-style meditation libraries. The emphasis is education and regular practice rather than a subscription to new celebrity content or exclusive courses.
 
@@ -156,9 +156,9 @@ Official provider: [VA Mindfulness Coach](https://mobile.va.gov/app/mindfulness-
 
 ![1 Giant Mind homepage describing its mission to teach the world to meditate](shot-1-giant-mind-website "Screenshot: 1 Giant Mind homepage, captured November 2026.")
 
-1 Giant Mind offers a free Learn Meditation app organised around a twelve-step introductory programme. Its official website describes additional practice tools such as session reminders, a journal and a thirty-day challenge.
+1 Giant Mind offers a free Learn Meditation app organized around a twelve-step introductory program. Its official website describes additional practice tools such as session reminders, a journal and a thirty-day challenge.
 
-### How the Programme Works
+### How the Program Works
 
 Each introductory step builds on the previous lesson, with instructional videos and suggested practice rather than hundreds of unrelated recordings. This can work for beginners who want one clearly defined technique and a repeatable daily routine.
 
@@ -166,7 +166,7 @@ The app also includes timer options and guided sessions, but it is not presented
 
 ### What Is Free and What Is Separate
 
-The company states that its Learn Meditation app remains free, even though it also operates separate paid meditation-teacher training programmes. The existence of a paid professional certification does not mean users need to pay to follow the app's introductory course.
+The company states that its Learn Meditation app remains free, even though it also operates separate paid meditation-teacher training programs. The existence of a paid professional certification does not mean users need to pay to follow the app's introductory course.
 
 Official provider: [1 Giant Mind: Learn to Meditate](https://www.1giantmind.com/learn-to-meditate).
 
@@ -202,7 +202,7 @@ Not every free meditation app requires the same data, payment details or ongoing
 
 The links above are regular editorial links to providers and do not include affiliate tracking codes. Any future affiliate partnership will be disclosed near the beginning of the article and will not influence the criteria or order of recommendations.
 
-Several free nonprofit apps have no commission programme, and that has not affected their inclusion. We choose free tools for reader suitability and verifiable access, not monetisation.
+Several free nonprofit apps have no commission program, and that has not affected their inclusion. We choose free tools for reader suitability and verifiable access, not monetisation.
 
 If noise or heat is what keeps you awake, two related guides may help: the [best sleep headphones](/mind-sleep/best-sleep-headphones/) for side sleepers, and [Eight Sleep alternatives](/mind-sleep/eight-sleep-alternatives/) for cooling your bed. If you're weighing a sound machine, our [white noise vs brown noise](/mind-sleep/white-noise-vs-brown-noise/) guide covers what the research shows. And if worry about sleeping is the problem, [sleep anxiety](/mind-sleep/sleep-anxiety/) explains why CBT-I is the recommended first treatment.
 
@@ -212,7 +212,7 @@ Meditation is one part of a good night. Our guide on [how to improve deep sleep]
 
 ### Are There Meditation Apps That Remain Free Forever?
 
-Yes. Medito explicitly offers its guided meditations, beginner programmes and sleep recordings without a premium subscription, while UCLA Mindful and Plum Village publish free meditation resources. Healthy Minds Program also provides a free public offering supported by donations, although offerings should be checked periodically.
+Yes. Medito explicitly offers its guided meditations, beginner programs and sleep recordings without a premium subscription, while UCLA Mindful and Plum Village publish free meditation resources. Healthy Minds Program also provides a free public offering supported by donations, although offerings should be checked periodically.
 
 ### Is Insight Timer Completely Free?
 
@@ -234,7 +234,7 @@ No. Several nonprofit or educational publishers provide complete free meditation
 
 Read the current provider's help page and app-store description, then check if the service requires payment details, a trial or an automatic renewal. Look separately at guided sessions, structured courses, sleep recordings and offline listening, because an app may make some features free while charging for others.
 
-## The Best Free App Depends on What You Want to Practise
+## The Best Free App Depends on What You Want to Practice
 
 A permanent no-cost library, a structured research-informed course and a large teacher marketplace serve different needs. Medito, Healthy Minds Program, UCLA Mindful, Plum Village, Insight Timer, VA Mindfulness Coach and 1 Giant Mind illustrate those differences without requiring every app to use the same subscription model.
 

@@ -19,6 +19,8 @@ draft: false
 
 WHOOP and Garmin both track recovery, sleep, heart rate and training load. They aren't swapped as easily as two smartwatches, though. WHOOP is a screen-free band sold as a membership and built around recovery. Garmin makes GPS and sports watches that also include recovery metrics.
 
+So is WHOOP better than Garmin? Neither is better for everyone. WHOOP suits you if you want a screen-free band centered on recovery and sleep, and you're happy to pay an annual membership. Garmin suits you if you want GPS, real-time workout data on your wrist and no required ongoing fee.
+
 That difference shapes nearly everything else in the WHOOP vs Garmin decision. Here's how they compare on recovery, training, accuracy, battery and cost.
 
 ## WHOOP vs Garmin at a Glance
