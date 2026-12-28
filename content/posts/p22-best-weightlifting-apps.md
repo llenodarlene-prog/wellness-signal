@@ -170,7 +170,7 @@ Caliber Plus brings coach-designed plans and extra tracking. Premium Coaching is
 
 ## 7. StrongLifts: Best for Simple Barbell Progression
 
-![StrongLifts workout summary after a completed 5x5 workout with squat and bench press sets](shot-stronglifts-app-store "Image: StrongLifts workout summary screen, from StrongLifts, captured December 2026.")
+![StrongLifts 5x5 home screen with the next workout and upcoming workouts with planned weights](shot-stronglifts-app-store "Image: StrongLifts app screen, published by StrongLifts, captured December 2026.")
 
 StrongLifts is more prescriptive than the others. Its core is a set barbell program with automatic weight increases, failure handling and deloads.
 

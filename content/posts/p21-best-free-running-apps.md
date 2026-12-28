@@ -53,7 +53,7 @@ Search results often mix free trackers, paid coaching services and device compan
 
 ## 1. Nike Run Club: Guided Runs Without a Subscription
 
-![Nike Run Club activity screen with weekly miles, pace and recent runs](shot-nike-run-club-phone "Screenshot: Nike Run Club app screen, cropped from the Nike Run Club listing on the Apple App Store, captured December 2026.")
+![Nike Run Club Guided Runs tab with a 15K run and a Get Started collection](shot-nike-run-club-phone "Image: Nike Run Club app screen, published by Nike, captured December 2026.")
 
 Nike Run Club stands out because its core experience isn't built around a paid tier. It combines GPS tracking with Guided Runs, coaching prompts and plans for goals from getting started to 5K, 10K, half marathon and marathon.
 

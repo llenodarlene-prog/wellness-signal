@@ -61,7 +61,7 @@ Members receive eligible software, tracking and device access during the subscri
 
 ### Oura Sells the Ring Before Charging for Detailed Features
 
-![Oura homepage showing the smart ring on a hand](shot-oura-website "Screenshot: Oura homepage, captured November 2026.")
+![Oura app screens for daytime stress, Symptom Radar, the Today view, heart health and sleep details](shot-oura-website "Image: Oura app screens, published by Oura, captured December 2026.")
 
 Oura lists Ring 5 from $399, depending on finish, and Ring 4 from $349. The standard US membership costs $69.99 annually or $5.99 monthly, with the first month included for new members under current terms.
 

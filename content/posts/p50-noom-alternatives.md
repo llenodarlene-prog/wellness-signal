@@ -46,7 +46,7 @@ Like Noom, WeightWatchers now offers clinical support. Weight Watchers Med+ give
 
 **Choose WeightWatchers if** you want structure, a community and access to human coaches.
 
-![WeightWatchers app home screen showing daily Points beside a plated meal](shot-weightwatchers-app "Image: WeightWatchers app artwork from weightwatchers.com, captured November 2026.")
+![Hand holding a phone with the WeightWatchers app asking for a weight loss goal](shot-weightwatchers-app "Image: WeightWatchers app screen, published by WeightWatchers, captured December 2026.")
 
 ## 2. Lose It!: The Easiest Calorie Budget
 

@@ -62,7 +62,7 @@ For subscription-free rings, see our full guide to [Oura Ring alternatives](/lon
 
 **Choose Oura if** you want ring-based tracking and don't mind a smaller membership fee.
 
-![Oura homepage showing the smart ring on a hand](shot-oura-website "Screenshot: Oura homepage, captured November 2026.")
+![Oura app screens for daytime stress, Symptom Radar, the Today view, heart health and sleep details](shot-oura-website "Image: Oura app screens, published by Oura, captured December 2026.")
 
 ## What About a Garmin Watch?
 

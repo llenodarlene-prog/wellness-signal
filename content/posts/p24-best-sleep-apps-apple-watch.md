@@ -70,7 +70,7 @@ Audio features can record snoring and sleep talking, which the developer says is
 
 ## 3. SleepWatch: Best for Coaching and Trend Reports
 
-![SleepWatch sleep report on Apple Watch showing 7 hours 15 minutes of sleep](shot-sleepwatch-app-store "Screenshot: SleepWatch Apple Watch app, from the SleepWatch listing on the Apple App Store, captured December 2026.")
+![SleepWatch sleep report on iPhone with a sleep score and sleep pattern, beside its Apple Watch app](shot-sleepwatch-app-store "Image: SleepWatch iPhone and Apple Watch screens, published by SleepWatch, captured December 2026.")
 
 SleepWatch pairs automatic Watch tracking with reports, trends and optional coaching. Depending on your hardware and permissions, it can show sleep time, heart rate, disruptions, rhythm and other data from Apple Health.
 

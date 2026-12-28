@@ -41,7 +41,7 @@ Garmin's strength is sport-specific structure. Many of its watches support worko
 
 Fitbit has always focused on clear daily health summaries. Under Google Health, that now means activity, readiness, sleep, health metrics and coaching in one consumer app.
 
-![Garmin Connect home screen with today's run and sleep score](shot-garmin-connect-app-store "Screenshot: Garmin Connect app screen, cropped from the Garmin Connect listing on Google Play, captured December 2026.")
+![Garmin Connect run summary on a phone and on the web, with distance, pace, heart rate and a route map](shot-garmin-connect-app-store "Image: Garmin Connect app and web screens, published by Garmin, captured December 2026.")
 
 ## 2. Garmin's Readiness Score Is Built Around Training
 
