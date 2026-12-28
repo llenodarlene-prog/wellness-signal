@@ -10,7 +10,7 @@ slug: best-weightlifting-apps
 image: gym-bench-phone-squat-rack
 image_alt: A woman on a gym bench reviews her lifting log on her phone in front of a squat rack
 published: 2026-11-07
-updated: 2026-12-21
+updated: 2026-12-28
 role: supporting
 draft: false
 ---
@@ -59,18 +59,30 @@ We didn't score "ease of use," because that would imply hands-on testing we didn
 
 Before you commit years of training to one app, export one short workout and open the file. Check that it includes the exercise name, sets, reps, load and units. If you also record effort or notes, check those fields separately. A readable export alone doesn't show what the next app can import.
 
-The table below lists what each publisher documents, not what we observed. We checked help centers and US App Store listings on December 21, 2026. "Not documented" means we couldn't find the feature in official sources, not that the app lacks it.
+The table below lists what each publisher documents, not what we observed. We checked help centers and US App Store listings on December 21, 2026. We added Liftin's effort and warm-up details from its App Store listing on December 28. "Not documented" means we couldn't find the feature in official sources, not that the app lacks it.
 
 | App | Data export | Edit a past workout | Effort and notes | Units and warm-ups |
 |---|---|---|---|---|
 | Strong | CSV from Settings on iPhone and Android. The file can't be imported back into Strong | Yes, from History at any time | RPE on a 6 to 10 scale, workout and exercise notes | Warm-up sets can be tagged and are left out of charts and metrics |
 | Alpha Progression | CSV export, included in the free version | Not documented. Plan details stay editable | RIR and notes | Logs in kg and lb, even mixed |
-| Liftin' | CSV export at any time. Imports history from Hevy | Not documented | Notes | Warm-up sets |
+| Liftin' | CSV export at any time. Imports history from Hevy | Not documented | RPE and RIR, plus notes | Warm-up sets and a warm-up calculator |
 | StrongLifts | CSV from Settings. If you're stuck on the paywall, Contact Support emails you the file | A workout ended early can be reopened from History | Workout notes, listed in History > Notes | Switching units converts all past weights. Warm-up calculator can be turned off |
 | Boostcamp | Not documented | Mid-set exercise swaps keep your numbers | RPE and RIR | Warm-up templates |
 | Hevy | Not confirmed in December 2026 | Not documented | RPE | Warm-up, drop and failure sets |
 
 Hevy, JEFIT and Caliber may offer more than this table shows. We list only what we could confirm in December 2026.
+
+These images come from each publisher's help center or App Store listing. They show the documented features, not our own test data.
+
+![Strong set entry for an example exercise with a pinned note, a 25 kg by 5 previous set, and an RPE picker from 6 to 10](shot-strong-rpe-note-help "Image: Strong help center, RPE entry with a pinned note, captured December 2026.")
+
+![Strong set-type menu offering Warm-up, Drop Set and Failure tags on a front squat set logged in pounds](shot-strong-set-tags-help "Image: Strong help center, set tags for warm-up, drop and failure sets, captured December 2026.")
+
+![Alpha Progression upper-body plan listing sets, reps and a target RIR from 3 to 0 across a four-week block](shot-alpha-progression-rir-app-store "Image: Alpha Progression App Store screenshot, periodization with RIR targets, captured December 2026.")
+
+![StrongLifts History calendar showing a year of completed workouts, with Workouts, Calendar and Notes tabs](shot-stronglifts-history-app-store "Image: StrongLifts App Store screenshot, workout history calendar with a Notes tab, captured December 2026.")
+
+![Liftin' feature list including import your history, RPE and RIR, warm-up calculator, personal records and workout calendar](shot-liftin-features-app-store "Image: Liftin' App Store screenshot, feature list, captured December 2026.")
 
 ### A Worked Example to Run Yourself
 
