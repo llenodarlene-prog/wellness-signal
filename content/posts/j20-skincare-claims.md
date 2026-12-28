@@ -24,7 +24,7 @@ The biggest skincare trends for 2027 are about ingredients and how people find p
 
 ![FDA page explaining that whether a product is a cosmetic or a drug is determined by its intended use](shot-fda-cosmetic-or-drug "FDA, Is It a Cosmetic, a Drug, or Both? Captured December 28, 2026.")
 
-The [FDA](https://www.fda.gov/cosmetics/cosmetics-laws-regulations/it-cosmetic-drug-or-both-it-soap) says a product's legal category is determined by its **intended use**:
+The [FDA](https://www.fda.gov/cosmetics/cosmetics-laws-regulations/it-cosmetic-drug-or-both-or-it-soap) says a product's legal category is determined by its **intended use**:
 - **Cosmetics** are for cleansing, beautifying or changing appearance.
 - **Drugs** are for treating or preventing disease, or affecting the body's structure or function.
 - **Some products are both**, such as a moisturizer with sunscreen, and must meet both sets of rules.
@@ -81,5 +81,5 @@ No. Concentration, formulation and other ingredients can change how well a produ
 
 ## Sources
 
-- [FDA, Is It a Cosmetic, a Drug, or Both? (Or Is It Soap?)](https://www.fda.gov/cosmetics/cosmetics-laws-regulations/it-cosmetic-drug-or-both-it-soap). Checked December 28, 2026.
+- [FDA, Is It a Cosmetic, a Drug, or Both? (Or Is It Soap?)](https://www.fda.gov/cosmetics/cosmetics-laws-regulations/it-cosmetic-drug-or-both-or-it-soap). Checked December 28, 2026.
 - [FDA, Modernization of Cosmetics Regulation Act of 2022 (MoCRA)](https://www.fda.gov/cosmetics/cosmetics-laws-regulations/modernization-cosmetics-regulation-act-2022-mocra).
