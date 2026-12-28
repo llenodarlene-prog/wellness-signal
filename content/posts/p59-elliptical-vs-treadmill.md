@@ -88,6 +88,10 @@ It may feel better because there's no landing impact, but the fixed path bothers
 
 For general fitness, often yes. For race pace, running mechanics and getting your body used to landing, the elliptical is a supplement, not a substitute.
 
+### Is Walking on a Treadmill Better Than the Elliptical?
+
+For walking practice, yes: a treadmill lets you walk naturally and add incline. The elliptical guides your feet along a fixed oval, so it doesn't train a normal walking stride. If you want low-impact cardio and like the elliptical's movement, it's a reasonable alternative. Calories still depend on how hard you work.
+
 ### Does the Treadmill Burn More Calories Than the Elliptical?
 
 In a 2024 lab study of 30 men, the treadmill produced the highest energy expenditure of seven machines, with the elliptical third. At a matched effort the gap may be small, and a harder elliptical session can beat an easy treadmill walk.
