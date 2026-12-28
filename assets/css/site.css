@@ -900,7 +900,7 @@ table { width: 100%; border-collapse: collapse; }
 
 /* Tall phone screenshots sit at phone width instead of filling the column */
 .post-shot.is-portrait { text-align: center; }
-.post-shot.is-portrait img { width: auto; max-width: min(340px, 90%); max-height: 640px; object-fit: contain; }
+.post-shot.is-portrait img { width: min(340px, 90%); max-width: none; height: auto; }
 .post-shot.is-portrait figcaption { text-align: center; }
 
 /* Recipe nutrition ingredient list */
