@@ -136,7 +136,7 @@ Consumer survey results may show interest in particular services, but purchasing
 
 ### In-Person Wellness Experiences
 
-Fitness classes, spa services, and other in-person experiences represent a service-based part of the wellness market. The [spa industry](/wellness/spa-industry/) alone earned $23.5 billion in the US in 2025. Their performance depends on factors such as location, available appointments, staffing, customer retention, and capacity.
+Fitness classes, spa services, and other in-person experiences represent a service-based part of the wellness market. The [spa industry](/wellness/spa-industry/) alone earned $23.5 billion in the US in 2025. Beauty spending is shifting too, with [skincare trends](/beauty-aesthetics/skincare-trends/) driven by ingredient names and online discovery. Their performance depends on factors such as location, available appointments, staffing, customer retention, and capacity.
 
 Unlike physical products, many appointments cannot be stored and sold later. An unused place in a scheduled fitness class, for example, has no remaining booking value after the session begins.
 

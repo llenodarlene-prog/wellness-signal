@@ -42,7 +42,21 @@ Ask which kind of evidence supports each claim:
 
 Only the last can show a service works.
 
+## Biohacking: One Label, Many Risks
+
+Cold plunges, red-light devices, supplements, glucose sensors and sleep trackers are often sold together as "biohacking." Their evidence and risks differ completely. A study on cold-water immersion says nothing about red-light panels, and a lab finding on one ingredient doesn't prove a blended supplement works.
+
+Before paying for any biohacking service, write down:
+- The exact outcome you want, such as better sleep or less soreness
+- The dose, device and how often you'd use it
+- Whether human trials tested that use, and what side effects were reported
+- The cheaper alternative, such as more consistent sleep or exercise
+
+Feeling more alert after a session isn't the same as a long-term health benefit.
+
 ## More Tests Aren't Always Better
+
+Our guide to [preventive diagnostics](/longevity-recovery/preventive-diagnostics/) explains how false positives add up.
 
 Testing healthy people for many markers can turn up borderline or false-positive results. Those can lead to more tests, cost and worry without improving health. A good clinic explains what it won't recommend, as well as what it will. The [WHO's guidance on screening ethics](https://tbksp.who.int/en/node/1395) stresses informed consent, false positives and follow-up. For evidence-based screening, the [US Preventive Services Task Force](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics) lists which tests are recommended for whom.
 

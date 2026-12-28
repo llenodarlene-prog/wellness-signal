@@ -199,7 +199,7 @@ Sweat does not provide a reliable measure of detoxification or medical benefit. 
 
 Saunas and steam rooms differ most clearly in air temperature, humidity and the practical experience of exposure. Claims about long-term cardiovascular benefits, exercise recovery and skin health require greater care, especially when results from observational studies are presented as proven effects.
 
-For gyms and wellness operators, safe facilities, transparent operating information and proper maintenance are more defensible selling points than unsupported health promises. For individuals, comfort and medical suitability should guide the choice.
+For gyms and wellness operators, safe facilities, transparent operating information and proper maintenance are more defensible selling points than unsupported health promises. For individuals, comfort and medical suitability should guide the choice. The same caution applies to [preventive diagnostics](/longevity-recovery/preventive-diagnostics/) sold to healthy people.
 
 ## Sources and Research Notes
 
