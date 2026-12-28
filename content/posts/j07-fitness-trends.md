@@ -28,7 +28,7 @@ The top fitness trends for 2027 are wearable technology, mobile exercise apps, a
 |---|---|---|
 | 1 | Wearable technology | Remains the leading trend |
 | 2 | Mobile exercise apps | Up two places |
-| 3 | Balance, flow and core strength | Into the top three, driven by Pilates, yoga and barre |
+| 3 | Balance, flow and core strength | Up from fifth, driven by Pilates, yoga and barre |
 | 4 | Fitness programs for older adults | Top five for a fifth year |
 | 5 | Traditional strength training | Up two places |
 | 6 | Exercise for weight management | |
@@ -41,7 +41,7 @@ The top fitness trends for 2027 are wearable technology, mobile exercise apps, a
 
 The list is ordinal. The gap between first and second isn't a dollar amount or a percentage of consumers. A trend rising two places shows professionals noticed it more, not that its sales rose by any particular amount.
 
-Some trends also group several activities. Balance, flow and core strength covers Pilates, yoga, barre and mobility work, so the ranking doesn't tell you which one drove the change.
+Some trends also group several activities. Balance, flow and core strength covers Pilates, yoga, barre and mobility work, so the ranking doesn't tell you which one drove the change. Our look at the [Pilates industry](/fitness/pilates-industry/) separates the growth signals.
 
 ## What Stands Out for 2027
 
@@ -58,7 +58,7 @@ Choosing a workout by its rank isn't very useful. Compare instead:
 - What you can afford and get to
 - What you'll enjoy enough to keep doing
 
-For a beginner, a supervised class may matter more than a new device. For more on apps, see our [workout planner apps comparison](/fitness/workout-planner-apps/).
+For a beginner, a supervised class may matter more than a new device. To see what Americans actually do, check our [fitness statistics by activity and age](/fitness/fitness-statistics-by-activity-and-age/).
 
 ## What It Means for Gyms and Studios
 
@@ -66,7 +66,7 @@ Treat the list as a research queue, not a business plan. Before adding a class, 
 
 **A worked example:** a club pilots a mobility class with 20 places. If 16 are booked, occupancy is 80% (16 ÷ 20). That alone doesn't show profit or whether members come back, so track repeat visits and instructor cost too. These numbers are illustrative.
 
-For actual participation data, see our [fitness statistics by activity and age](/fitness/fitness-statistics-by-activity-and-age/) and the [US gym industry](/fitness/us-gym-industry/) membership figures.
+For actual participation data, see the [US gym industry](/fitness/us-gym-industry/) membership figures.
 
 ## FAQs
 

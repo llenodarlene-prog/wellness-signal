@@ -49,11 +49,11 @@ You can't add members and nonmember users together to get a bigger customer coun
 
 ## Retention: When Members Leave
 
-HFA's separate [2026 Global Retention Report](https://athletechnews.com/gyms-face-2-high-risk-windows-for-cancellations-hfa-retention-data/) analyzed 12.4 million membership records from 38 countries, from January 2024 through April 2026. It found two high-risk windows for cancellations:
+HFA's separate [2026 Global Retention Report](https://athletechnews.com/gyms-face-2-high-risk-windows-for-cancellations-hfa-retention-data/) analyzed 12.4 million membership records from about 2,700 operators in 38 countries. It found that **54.4%** of memberships were still active after one year and **36.4%** after two. Cancellations cluster in two windows:
 - **The second month** of membership
 - **Just after the first anniversary**, when 8.6% of members who reach 12 months quit before month 13
 
-This is an international sample of membership records, not the US consumer survey, so the two datasets shouldn't be combined.
+This is an international sample of membership records, not the US consumer survey, so the two datasets shouldn't be combined. Our guide to [gym retention](/fitness/gym-retention/) shows how to calculate it for one club.
 
 ## What to Watch in 2027
 
