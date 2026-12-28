@@ -38,6 +38,19 @@ A 160-pound person (72.6 kg) walks at 3 mph on a flat treadmill for 30 minutes.
 3. **Per minute:** 11.5 × 72.6 ÷ 1,000 × 5 = 4.2 calories
 4. **Total:** 4.2 × 30 = about **126 calories**, or about 88 net
 
+## Calories Burned Walking on an Incline
+
+Incline raises the calorie cost of walking quickly, even at the same speed. The table shows 30 minutes of walking at 3 mph, worked out with the same ACSM walking equation the calculator uses. Figures are gross calories, rounded to the nearest whole number.
+
+| Incline | 150 lb (68 kg) | 200 lb (91 kg) | Intensity |
+|---|---|---|---|
+| 0% (flat) | 118 | 157 | 3.3 METs |
+| 5% | 192 | 256 | 5.4 METs |
+| 10% | 266 | 354 | 7.4 METs |
+| 15% | 340 | 453 | 9.5 METs |
+
+At 3 mph, each extra 5% of incline adds about 74 calories per half hour for a 150-pound walker. These are estimates. The equation assumes you walk without holding the handrails, so the numbers will run high if you lean on them.
+
 ## Getting a Better Estimate
 
 A 2021 study in *Medicine & Science in Sports & Exercise* found the ACSM walking equation is most accurate at about 1.9 to 3.7 mph. A 2013 study in *Hippokratia* found the running equation inaccurate for predicting VO2 max in trained athletes. Don't hold the handrails, since that lowers your real effort. For outdoor walks, try the [Walking Calories Burned Calculator](/walking-calories-burned-calculator/), or turn a step count into calories with the [Steps to Calories Calculator](/steps-to-calories-calculator/).
