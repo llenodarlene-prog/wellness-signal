@@ -43,7 +43,7 @@ The longer trend is even steeper. GWI says the sector grew 23.5% a year on avera
 
 ![Bar chart of wellness real estate growth: 23.5% average annual growth from 2019 to 2025 and a 15.3% forecast for 2025 to 2030](chart-wellness-real-estate-growth "Chart: WellSignal, using Global Wellness Institute figures. The 2025 to 2030 rate is a forecast.")
 
-GWI's [2026 economy report](https://globalwellnessinstitute.org/press-room/press-releases/global-wellness-economy-monitor-2026/) says wellness real estate is now the fifth-largest wellness market. It expects it to be second-largest by 2030, behind only beauty and personal care. For how it compares with the other sectors, see our [wellness trends for 2027](/wellness/wellness-trends/).
+GWI's [2026 economy report](https://globalwellnessinstitute.org/press-room/press-releases/global-wellness-economy-monitor-2026/) says wellness real estate is now the fifth-largest wellness market. It expects it to be second-largest by 2030, behind only beauty and personal care. Only the [mental wellness market](/wellness/mental-wellness-market/) is forecast to grow nearly as fast. For how it compares with the other sectors, see our [wellness trends for 2027](/wellness/wellness-trends/).
 
 ## Market Growth Isn't a Return on Your Purchase
 
