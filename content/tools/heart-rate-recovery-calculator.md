@@ -6,7 +6,7 @@ slug: heart-rate-recovery-calculator
 calc: heart-rate-recovery
 category: longevity-recovery
 image: pulse-check-park-bench
-updated: 2026-11-24
+updated: 2026-12-28
 related_tools: heart-rate-zone-calculator, vo2-max-calculator, mets-calculator
 ---
 
@@ -41,6 +41,12 @@ These were adults referred for heart imaging, not a general fitness population, 
 - **Readings depend on effort and cooldown.** Standing still, walking or lying down after exercise all change the result, so measure the same way each time.
 - **Some medicines affect heart rate,** including beta blockers.
 
+## What the Calculator Accepts
+
+- **A peak heart rate from 60 to 230 bpm** and a one-minute reading from 40 to 230 bpm.
+- **A one-minute reading below the peak.** If it's higher, the calculator asks you to check the numbers.
+- **The 12 bpm cut-off.** Results of 12 bpm or less are flagged, because that was the abnormal threshold in the 1999 study.
+
 ## FAQs
 
 ### What Is a Good Heart Rate Recovery?
@@ -54,6 +60,10 @@ Note your heart rate the moment you stop hard exercise, then again exactly one m
 ### Should I Worry About a Low Heart Rate Recovery?
 
 A single low reading can come from measuring differences. If your recovery is repeatedly 12 bpm or less, or you have symptoms such as chest pain or faintness, talk to a clinician.
+
+### Does It Matter if I Keep Walking After Exercise?
+
+Yes. Moving and stopping give different readings. Use the same cool-down each time so your results are comparable.
 
 ### Is My Information Stored?
 

@@ -1,12 +1,12 @@
 ---
 title: Microneedling Cost Calculator
-seo_title: "Microneedling Cost Calculator: Total Plan Price, Add-Ons and Upkeep"
+seo_title: "Microneedling Cost Calculator: Plan Price, Add-Ons and Upkeep"
 description: Add up a microneedling quote from the number of sessions and price per session, plus add-ons, aftercare and tax, and see your yearly maintenance cost.
 slug: microneedling-cost-calculator
 calc: microneedling-cost
 category: beauty-aesthetics
 image: microneedling-facial-spa
-updated: 2026-12-17
+updated: 2026-12-28
 published: 2026-12-17
 publish_time: "09:30"
 related_tools: botox-cost-calculator, sunscreen-amount-calculator, pilates-class-cost-calculator
@@ -57,6 +57,15 @@ Comparing options? See [microneedling vs chemical peel](/beauty-aesthetics/micro
 - **It's not a treatment plan.** Only a licensed provider can decide the number of sessions.
 - **Packages differ.** A bundle price may already include add-ons. Enter it as a per-session price.
 
+## What the Calculator Accepts
+
+- **Sessions and a price per session,** both required.
+- **Add-ons per session,** such as PRP or a serum, added to every session.
+- **Aftercare as a one-off amount,** and an optional tax rate applied to the whole plan.
+- **Maintenance sessions per year,** shown separately at the full session price including tax.
+
+Three sessions at $300 with a $50 add-on and $60 of aftercare comes to $1,110 before tax.
+
 ## FAQs
 
 ### How Do I Calculate the Cost of Microneedling?
@@ -70,6 +79,10 @@ Both are common. If you have a package price, divide it by the number of session
 ### Does the Price Include Numbing Cream?
 
 Not always. Ask whether numbing, serums and follow-up visits are included.
+
+### Are Maintenance Sessions Included in the Total?
+
+No. The plan total covers your initial sessions and aftercare. Maintenance appears on its own line as a yearly cost.
 
 ### Is My Information Stored?
 

@@ -6,7 +6,7 @@ slug: hiking-time-calculator
 calc: hiking-time
 category: fitness
 image: hiker-phone-map-lakes
-updated: 2026-11-24
+updated: 2026-12-28
 related_tools: hiking-calories-burned-calculator, walking-time-calculator, rucking-calorie-calculator
 ---
 
@@ -50,6 +50,14 @@ To estimate energy use on the same trail, try the [Hiking Calories Burned Calcul
 - **Fitness and load matter.** A heavy pack, altitude or tired legs slow you down.
 - **Terrain varies.** Scrambling, snow, mud and river crossings take longer than any rule predicts.
 
+## What the Calculator Accepts
+
+- **Miles and feet, or kilometers and meters.**
+- **Three flat-ground paces:** Naismith's 3 mph, 2.5 mph for off-path walking and 2 mph for a relaxed pace.
+- **Breaks in minutes,** added to the total.
+
+A 6-mile hike with 1,500 feet of climbing takes about 1 hour 56 minutes for the distance plus 46 minutes for the climb, or about 2 hours 42 minutes before breaks.
+
 ## FAQs
 
 ### How Long Does It Take to Hike a Mile?
@@ -63,6 +71,10 @@ It's a hiking-time rule from 1892: an hour for every 3 miles on the map, plus an
 ### Does Naismith's Rule Account for Going Downhill?
 
 No. It adds no time for descents, which is its best-known weakness. Allow extra time on steep descents.
+
+### How Much Time Does Elevation Gain Add?
+
+Naismith's rule adds 1 hour for every 600 meters of climbing, which is about 10 minutes per 330 feet.
 
 ### Is My Information Stored?
 

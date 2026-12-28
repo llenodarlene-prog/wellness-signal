@@ -6,7 +6,7 @@ slug: ftp-calculator
 calc: ftp
 category: fitness
 image: bike-fitness-test-trainer
-updated: 2026-12-08
+updated: 2026-12-28
 related_tools: power-zone-calculator, heart-rate-zone-calculator, vo2-max-calculator
 ---
 
@@ -49,6 +49,14 @@ Once you have it, the [Power Zone Calculator](/power-zone-calculator/) turns FTP
 - **Power meters differ.** Test on the same device each time.
 - **It's an estimate.** Lab testing gives a direct measure.
 
+## What the Calculator Accepts
+
+- **A 20-minute average of 50 W or more.**
+- **A rider level.** This sets the factor: 95% is the classic default, with 88% for recreational, 92% for trained and 96% for professional riders. The other factors are shown for comparison.
+- **Body weight, optional.** Add it to see watts per kilogram.
+
+A 250 W test gives 238 W at 95%, 230 W at 92% and 220 W at 88%.
+
 ## FAQs
 
 ### How Do I Calculate FTP From a 20-Minute Test?
@@ -62,6 +70,10 @@ It depends on your weight and goals, so riders compare watts per kilogram. Track
 ### How Often Should I Retest FTP?
 
 Many coaches retest every 6 to 8 weeks or after a training block.
+
+### Why Does the Factor Change My FTP?
+
+Shorter tests overstate what you can hold for an hour, so the 20-minute number is scaled down. The calculator lets you pick a lower factor if you think your test overstates your hour power.
 
 ### Is My Information Stored?
 
