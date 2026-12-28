@@ -33,7 +33,7 @@ Every number on a Nutrition Facts label describes one stated serving, not necess
 
 ## Step 1: The Serving Size Isn't a Recommendation
 
-By law, serving sizes are based on how much people typically eat or drink, not how much they should. A package that looks like one snack can hold several servings.
+By law, serving sizes are based on how much people typically eat or drink, not how much they should. A package that looks like one snack can hold several servings, which matters when comparing the protein and fiber claims behind [functional food trends](/wellness/functional-food-trends/).
 
 The FDA's sample label for frozen lasagna lists a 1-cup serving with **280 calories and 4 servings per container**. Eat the whole package and you've had 4 servings, or **1,120 calories**.
 
