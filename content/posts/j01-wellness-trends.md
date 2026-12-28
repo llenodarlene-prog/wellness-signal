@@ -59,19 +59,19 @@ Buildings sold on wellness may offer natural light, better air filtration, space
 - Accessibility features and ongoing maintenance costs
 - Any independent building certification
 
-A brochure is evidence of a promise. It isn't evidence of better health or a higher resale price.
+Our guide to [wellness real estate](/wellness/wellness-real-estate/) lists the documents to ask for. A brochure is evidence of a promise. It isn't evidence of better health or a higher resale price.
 
 ## Mental Wellness: More Spending Doesn't Mean It Works
 
 GWI forecasts mental wellness to grow 12.6% a year through 2030, faster than any sector except wellness real estate. The category mixes very different things: meditation apps, stress workshops, sleep products and more.
 
-Each needs its own test. For an app, check the price after the trial, which features stay free, whether you can export your data and what evidence exists for it. For a clinical service, check the provider's qualifications and measured patient outcomes. Rising spending shows demand. It doesn't show that anxiety or insomnia is becoming less common. Our [mental wellness apps comparison](/mind-sleep/mental-wellness-apps/) shows how much those features actually cost.
+Each needs its own test. For an app, check the price after the trial, which features stay free, whether you can export your data and what evidence exists for it. For a clinical service, check the provider's qualifications and measured patient outcomes. Rising spending shows demand. It doesn't show that anxiety or insomnia is becoming less common.
 
 ## Tourism, Spas and Thermal Springs: Different Kinds of Spending
 
 GWI calls the travel-related sectors three of the five fastest-growing wellness markets from 2024 to 2025. It forecasts 8.0% annual growth for spas, 7.1% for wellness tourism and 9.8% for thermal and mineral springs through 2030. The US accounts for 36% of global wellness tourism spending.
 
-These figures count different things. Wellness tourism includes lodging, food, transport and activities on a wellness-motivated trip, not just spa treatments. A hotel may bundle wellness into the room rate, a day spa earns from treatments and retail, and a hot spring from admissions. Adding them together risks counting the same spending twice. If you're planning a trip, our [US wellness retreats guide](/travel-retreats/wellness-retreats-in-the-us/) compares what packages include.
+These figures count different things. Wellness tourism includes lodging, food, transport and activities on a wellness-motivated trip, not just spa treatments. A hotel may bundle wellness into the room rate, a day spa earns from treatments and retail, and a hot spring from admissions. Adding them together risks counting the same spending twice.
 
 **A worked example:** two resort packages cost the same per night. Package A includes a daily fitness class and thermal pool access. Package B charges $40 a day for both. Over a four-night stay, Package B costs $160 more. Compare the final price for the same stay, including taxes, resort fees and cancellation terms. A global forecast can't answer that.
 
