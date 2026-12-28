@@ -6,7 +6,7 @@ slug: weight-loss-percentage-calculator
 calc: weight-loss-percentage
 category: wellness
 image: nutrition-table
-updated: 2026-11-18
+updated: 2026-12-28
 related_tools: calorie-deficit-calculator, bmi-calculator, tdee-calculator
 ---
 
@@ -41,6 +41,12 @@ The CDC notes that people who lose weight gradually, at about 1 to 2 pounds a we
 - **The scale doesn't show composition.** It can't separate fat, muscle and water.
 - **Weight isn't the whole picture.** Talk to a clinician about what change is healthy for you.
 
+## What the Calculator Accepts
+
+- **Any unit, as long as both weights match.** If one weight is more than three times the other, the calculator asks you to check the units instead of showing a result.
+- **Gains as well as losses.** A higher current weight shows the percentage gained.
+- **Rounding.** The headline figure has one decimal place. The percent-change row shows two, so 180 to 185 lb reads as 2.8% and +2.78%.
+
 ## FAQs
 
 ### How Do I Calculate Weight Loss Percentage?
@@ -50,6 +56,14 @@ Subtract your current weight from your starting weight, divide by your starting 
 ### Does It Matter Which Unit I Use?
 
 No, as long as both weights use the same unit. The percentage is the same in pounds or kilograms.
+
+### What If I Gained Weight?
+
+The calculator shows a gain instead. Going from 180 to 185 lb is a 2.78% gain.
+
+### Why Is the Percentage Based on My Starting Weight?
+
+Percent change always compares the difference with where you began. Losing 10 lb from 200 lb is 5%, but the same 10 lb from 150 lb is 6.67%.
 
 ### Is My Information Stored?
 
