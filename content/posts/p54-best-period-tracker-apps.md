@@ -66,7 +66,7 @@ The trade-off: with no cloud account, you're responsible for backups. Lose your 
 
 **Choose drip if** keeping cycle data off anyone's servers is your top priority.
 
-![drip website showing the open-source cycle tracking app on a phone](shot-drip-website "Screenshot: drip website, captured November 2026.")
+![drip app screen for logging bleeding, temperature, cervical mucus, mood and pain on a cycle day](shot-drip-website "Image: drip app screen, published by drip, captured December 2026.")
 
 ## Period Apps Are Not Birth Control
 

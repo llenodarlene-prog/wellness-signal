@@ -41,7 +41,7 @@ Garmin's strength is sport-specific structure. Many of its watches support worko
 
 Fitbit has always focused on clear daily health summaries. Under Google Health, that now means activity, readiness, sleep, health metrics and coaching in one consumer app.
 
-![Garmin Connect home screen with today's run and sleep score](shot-garmin-connect-app-store "Screenshot: Garmin Connect app screen, cropped from the Garmin Connect listing on Google Play, captured December 2026.")
+![Garmin Connect run summary on a phone and on the web, with distance, pace, heart rate and a route map](shot-garmin-connect-app-store "Image: Garmin Connect app and web screens, published by Garmin, captured December 2026.")
 
 ## 2. Garmin's Readiness Score Is Built Around Training
 
@@ -59,7 +59,7 @@ Google Health Premium starts at $9.99 a month and adds personalized coaching bui
 
 ## 4. Heart Rate Accuracy Depends on the Device
 
-There's no brand-wide guarantee. A 2026 study tested 10 wearables on 45 adults during rest, walking and other activities, in hot, cold and neutral rooms. The Fitbit Charge 6 and Google Pixel Watch 2 were the most accurate. The Fitbit Inspire 3 was among the least. Irregular movement cut accuracy for every device.
+There's no brand-wide guarantee, and research on [wearable accuracy](/fitness/wearable-accuracy/) shows results differ by metric. A 2026 study tested 10 wearables on 45 adults during rest, walking and other activities, in hot, cold and neutral rooms. The Fitbit Charge 6 and Google Pixel Watch 2 were the most accurate. The Fitbit Inspire 3 was among the least. Irregular movement cut accuracy for every device.
 
 A 2025 study looked at fast heart rate changes. The Fitbit Charge 5 and Sense 2 were the most accurate overall, while the Garmin Vivosmart 4 was steadier during transitions. Every wrist device got worse when heart rate changed quickly.
 

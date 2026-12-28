@@ -136,7 +136,7 @@ Consumer survey results may show interest in particular services, but purchasing
 
 ### In-Person Wellness Experiences
 
-Fitness classes, spa services, and other in-person experiences represent a service-based part of the wellness market. Their performance depends on factors such as location, available appointments, staffing, customer retention, and capacity.
+Fitness classes, spa services, and other in-person experiences represent a service-based part of the wellness market. The [spa industry](/wellness/spa-industry/) alone earned $23.5 billion in the US in 2025. Women's health is another growth area, from fertility to [menopause wellness](/wellness/menopause-wellness/). Beauty spending is shifting too, with [skincare trends](/beauty-aesthetics/skincare-trends/) driven by ingredient names and online discovery. Their performance depends on factors such as location, available appointments, staffing, customer retention, and capacity.
 
 Unlike physical products, many appointments cannot be stored and sold later. An unused place in a scheduled fitness class, for example, has no remaining booking value after the session begins.
 
@@ -178,7 +178,7 @@ The Global Wellness Institute projects the worldwide wellness economy will reach
 
 This projection represents expected future activity rather than guaranteed market revenue. Economic conditions, changes in consumer spending, industry investment, and other factors can influence how closely actual results follow the forecast.
 
-The 2029 estimate should therefore be identified as a projection whenever it is cited. Treating future market size as an established result would misrepresent the research.
+The 2029 estimate should therefore be identified as a projection whenever it is cited. Treating future market size as an established result would misrepresent the research. GWI's newer 2026 report, released in November 2026, puts the 2025 total at $7.5 trillion and forecasts $10.9 trillion by 2030. Our [wellness trends for 2027](/wellness/wellness-trends/) covers those figures, and our guide to [wellness real estate](/wellness/wellness-real-estate/) looks at the fastest-growing sector. Mental wellness, the second-fastest, has its own [mental wellness market](/wellness/mental-wellness-market/) outlook. Before paying for any wellness app, check how its [free trials and subscriptions](/wellness/wellness-app-subscriptions/) work. Food spending is shifting too, toward [personalized nutrition](/wellness/personalized-nutrition/) and [functional food trends](/wellness/functional-food-trends/) built around protein and fiber.
 
 Consumer wellness also shows up in small daily tools. Our comparison of [water reminder apps](/wellness/water-reminder-apps/) looks at one example: apps that prompt people to drink and log what they have.
 

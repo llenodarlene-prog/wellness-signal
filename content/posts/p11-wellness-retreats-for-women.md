@@ -19,7 +19,7 @@ draft: false
 
 A women's wellness retreat can mean a structured fitness stay, a yoga weekend, a discussion-led women's health program, or a quiet gathering in nature. Those experiences have different schedules, participation requirements, and price structures, despite appearing under the same wellness travel label.
 
-This comparison of wellness retreats for women examines seven **specific women's-focused programmes in the United States**, using organizers' published program descriptions. Some take place in late 2026; others have dates announced for 2027. A listed event is not a confirmation that a space remains available.
+This comparison of wellness retreats for women examines seven **specific women's-focused programmes in the United States**, using organizers' published program descriptions. Some take place in late 2026; others have dates announced for 2027. Programs that add medical tests or treatments call for the extra checks in our [medical wellness travel](/travel-retreats/medical-wellness-travel/) guide. A listed event is not a confirmation that a space remains available.
 
 ## Key Takeaways
 

@@ -37,7 +37,7 @@ Oura's 2026 buying guide lists Oura Ring 5 at $399 in silver or black and $499 i
 
 The membership is the key cost. It's $5.99 a month or $69.99 a year. Without it, Oura's guide says the app shows only your three daily scores, the ring's battery level and Explore content.
 
-![Oura homepage showing the smart ring on a hand](shot-oura-website "Screenshot: Oura homepage, captured November 2026.")
+![Oura app screens for daytime stress, Symptom Radar, the Today view, heart health and sleep details](shot-oura-website "Image: Oura app screens, published by Oura, captured December 2026.")
 
 ## 1. RingConn Gen 2 Air: Best Budget Pick
 

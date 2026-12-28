@@ -32,7 +32,7 @@ This guide compares seven free meditation apps for people who want to practice w
 
 ## How We Compared the Free Meditation Apps
 
-The most important selection criterion is whether someone can continue practicing without paying after any introductory period ends. We also considered whether the official provider describes free guided content, sleep recordings, a meditation timer, a structured beginner route or paid upgrades.
+The most important selection criterion is whether someone can continue practicing without paying after any introductory period ends. A free trial isn't a free tier, as our guide to [wellness app subscriptions](/wellness/wellness-app-subscriptions/) explains. We also considered whether the official provider describes free guided content, sleep recordings, a meditation timer, a structured beginner route or paid upgrades.
 
 Some services are maintained by nonprofit organizations and supported by donations, while others combine free content with paid memberships. Neither business model proves that an individual app will improve sleep, anxiety or other health outcomes; this comparison is about access and product features.
 
