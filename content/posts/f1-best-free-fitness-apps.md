@@ -33,7 +33,7 @@ These seven free fitness apps cover guided workouts, running and strength traini
 
 ## How These Free Fitness Apps Were Compared
 
-We checked publicly available app and support documentation for the difference between an ongoing free service and paid extras. The selection covers several exercise types rather than ranking applications on download counts, popularity or an unverified claim of superior training results.
+We checked publicly available app and support documentation for the difference between an ongoing free service and paid extras. For how trials convert to paid plans, see our guide to [wellness app subscriptions](/wellness/wellness-app-subscriptions/). The selection covers several exercise types rather than ranking applications on download counts, popularity or an unverified claim of superior training results.
 
 This is a feature-and-access comparison, not a hands-on performance test. We did not independently measure GPS accuracy, coaching effectiveness, accessibility or app reliability on specific phones, and we have not awarded numerical scores that would imply such testing.
 
