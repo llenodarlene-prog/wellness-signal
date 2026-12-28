@@ -1,5 +1,6 @@
 // Charts embedded in posts with a {{chart:id}} line. Every value must match
 // the cited source in the post; hypothetical figures must say so in `note`.
+const GWI_NOV_2026 = 'Global Wellness Institute, Global Wellness Economy Monitor 2026, November 11, 2026.';
 const GWI_NOV_2025 = 'Global Wellness Institute, "Wellness Market Hits Record $6.8 Trillion", November 25, 2025.';
 
 const CDC_2024 = 'CDC, NCHS Data Brief 555 (National Health Interview Survey 2024).';
@@ -71,6 +72,21 @@ export const charts = {
     source: GWI_2025,
     note: 'Sector estimates may overlap and should not be summed.',
   },
+  'gwi-2026-sector-growth': {
+    decimals: 1,
+    title: 'Sector growth: 2024 to 2025 vs projected annual growth 2025 to 2030',
+    unit: '%', max: 25,
+    series: [{ key: 'past', label: '2024–2025' }, { key: 'future', label: '2025–2030 (projected)' }],
+    rows: [
+      { label: 'Wellness real estate', past: 23.2, future: 15.3 },
+      { label: 'Spas', past: 12.8, future: 8 },
+      { label: 'Wellness tourism', past: 11.4, future: 7.1 },
+      { label: 'Mental wellness', past: 11, future: 12.6 },
+      { label: 'Thermal and mineral springs', past: 10.4, future: 9.8 },
+    ],
+    source: GWI_NOV_2026,
+    note: 'Future rates are GWI projections.',
+  },
   'gwi-sector-growth': {
     decimals: 1,
     title: 'Average annual growth by sector: 2019–2024 vs projected 2024–2029',
@@ -94,11 +110,11 @@ export const charts = {
     max: 12,
     series: [{ key: 'value', label: 'Market size' }],
     rows: [
-      { label: 'Pharmaceutical industry', value: 1.8 },
-      { label: 'Global wellness economy (2024)', value: 6.8 },
-      { label: 'Total global health expenditure', value: 11.2 },
+      { label: 'Pharmaceutical industry', value: 1.94 },
+      { label: 'Global wellness economy (2025)', value: 7.5 },
+      { label: 'Total global health expenditure', value: 12.3 },
     ],
-    source: GWI_NOV_2025,
+    source: GWI_NOV_2026,
     note: 'Markets are defined differently and partly overlap; figures show relative scale only.',
   },
   'wellness-growth-rates': {
@@ -107,24 +123,22 @@ export const charts = {
     max: 10,
     series: [{ key: 'value', label: 'Growth rate' }],
     rows: [
-      { label: 'Average annual growth, last five years', value: 6.2 },
-      { label: 'Growth, 2023 to 2024', value: 7.9 },
-      { label: 'Projected annual growth through 2029', value: 7.6, projected: true },
+      { label: 'Growth, 2024 to 2025', value: 8.9 },
+      { label: 'Projected annual growth, 2025 to 2030', value: 7.7, projected: true },
     ],
-    source: GWI_NOV_2025,
-    note: 'The 2029 rate is a projection.',
+    source: GWI_NOV_2026,
+    note: 'The 2030 rate is a projection.',
   },
   'wellness-fastest-sectors': {
-    title: 'Average annual growth over the last five years',
+    title: 'Average annual growth, 2019 to 2025',
     unit: '%',
-    max: 20,
+    max: 25,
     series: [{ key: 'value', label: 'Annual growth' }],
     rows: [
-      { label: 'Wellness real estate', value: 19.5 },
-      { label: 'Mental wellness', value: 12.4 },
-      { label: 'Wellness economy overall', value: 6.2 },
+      { label: 'Wellness real estate', value: 23.5 },
+      { label: 'Mental wellness', value: 11.9 },
     ],
-    source: GWI_NOV_2025,
+    source: GWI_NOV_2026,
   },
   'generation-share': {
     title: 'Share of US adults vs share of US wellness spending',
@@ -145,14 +159,15 @@ export const charts = {
     title: 'Global wellness economy, US$ trillions',
     unit: 'T',
     currency: '$',
-    max: 10,
+    max: 12,
     series: [{ key: 'value', label: 'Wellness economy' }],
     rows: [
       { label: '2024 (estimate)', value: 6.8 },
-      { label: '2029 (projection)', value: 9.8, projected: true },
+      { label: '2025 (estimate)', value: 7.5 },
+      { label: '2030 (projection)', value: 10.9, projected: true },
     ],
-    source: 'Global Wellness Institute, 2025 Global Wellness Economy Monitor.',
-    note: 'The 2029 figure is a forecast, not recorded spending.',
+    source: 'Global Wellness Institute, 2025 and 2026 Global Wellness Economy Monitors.',
+    note: 'The 2030 figure is a forecast, not recorded spending.',
   },
   'classpass-class-capacity': {
     title: 'A 12-place class with eight bookings',

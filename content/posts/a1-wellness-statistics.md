@@ -12,7 +12,7 @@ image: wellness-essentials-table
 image_alt: A smoothie bowl, water bottle, skincare, a smartwatch, and a rolled yoga mat on a sunlit marble counter
 published: 2026-10-14
 role: hub
-updated: 2026-10-18
+updated: 2026-12-28
 draft: false
 ---
 
@@ -26,13 +26,13 @@ Research published by McKinsey and the Global Wellness Institute offers two usef
 
 ## Key Takeaways
 
-- The global wellness economy reached an estimated **$6.8 trillion in 2024**, according to the Global Wellness Institute's 2025 report.
-- The global wellness economy grew **7.9% between 2023 and 2024**, based on GWI's market estimates.
+- The global wellness economy reached an estimated **$7.5 trillion in 2025**, according to the Global Wellness Institute's November 2026 report.
+- The global wellness economy grew **8.9% between 2024 and 2025**, and is up 49% since 2019, based on GWI's market estimates.
 - McKinsey's May 2025 research estimates that US consumers spend **more than $500 billion annually** on wellness.
 - Gen Z and millennials account for **36% of US adults but more than 41% of annual wellness spending** in McKinsey's analysis.
 - US consumers aged 58 and older account for **35% of the adult population and 28% of wellness spending**.
-- Wellness real estate and mental wellness were the **fastest-growing sectors**, expanding by **19.5% and 12.4% a year** over the last five years, according to GWI.
-- Global Wellness Institute projections place the wellness economy at approximately **$9.8 trillion by 2029**, although this remains a forecast rather than recorded spending.
+- Wellness real estate and mental wellness were the **fastest-growing sectors**, expanding by **23.5% and 11.9% a year** from 2019 to 2025, according to GWI.
+- Global Wellness Institute projections place the wellness economy at approximately **$10.9 trillion by 2030**, although this remains a forecast rather than recorded spending.
 
 ## Wellness Statistics at a Glance
 
@@ -40,10 +40,10 @@ Wellness research covers several types of economic activity, from consumer purch
 
 | Wellness metric | Figure | Source |
 | --- | --- | --- |
-| Global wellness economy, 2024 | $6.8 trillion | Global Wellness Institute |
-| Global wellness economy growth, 2023–2024 | 7.9% | Global Wellness Institute |
-| Global wellness economy as share of GDP, 2024 | 6.12% | Global Wellness Institute |
-| Projected global wellness economy, 2029 | $9.8 trillion | Global Wellness Institute |
+| Global wellness economy, 2025 | $7.5 trillion | Global Wellness Institute |
+| Global wellness economy growth, 2024–2025 | 8.9% | Global Wellness Institute |
+| Global wellness economy as share of GDP, 2025 | 6.36% | Global Wellness Institute |
+| Projected global wellness economy, 2030 | $10.9 trillion | Global Wellness Institute |
 | Estimated annual US wellness spending | More than $500 billion | McKinsey, 2025 |
 | Annual US consumer wellness spending growth estimate | 4%–5% | McKinsey, 2025 |
 | Gen Z and millennial share of US wellness spending | More than 41% | McKinsey, 2025 |
@@ -51,7 +51,7 @@ Wellness research covers several types of economic activity, from consumer purch
 
 These statistics come from different research frameworks, so they should not be combined into a single spending total. The Global Wellness Institute measures a broad collection of industries, while McKinsey focuses on six dimensions of consumer wellness.
 
-The reporting periods also need attention. For example, GWI's $6.8 trillion figure describes estimated market activity in 2024, even though the report was published in November 2025.
+The reporting periods also need attention. For example, GWI's $7.5 trillion figure describes estimated market activity in 2025, even though the report was published in November 2026.
 
 ## How Much Do Consumers Spend on Wellness?
 
@@ -144,21 +144,21 @@ This creates a different business challenge from selling consumer products. Plat
 
 ## How Large Is the Global Wellness Industry?
 
-The Global Wellness Institute estimates that the global wellness economy reached $6.8 trillion in 2024, following growth of 7.9% from the previous year. Its November 2025 Global Wellness Economy Monitor also reports that wellness represented 6.12% of global GDP in 2024.
+The Global Wellness Institute estimates that the global wellness economy reached $7.5 trillion in 2025, following growth of 8.9% from the previous year. Its November 2026 Global Wellness Economy Monitor also reports that wellness represented 6.36% of global GDP in 2025, up from 4.3% in 2013. The previous edition put 2024 at $6.8 trillion.
 
 The report tracks 11 sectors, providing a broader measure of wellness-related economic activity than consumer surveys focused on selected products and services. These sectors include personal care and beauty, physical activity, wellness tourism, wellness real estate, and other categories.
 
-For scale, GWI compares the $6.8 trillion wellness economy with the $1.8 trillion pharmaceutical industry and with $11.2 trillion in total global health expenditure, including consumer and government spending. Because these markets are defined differently, the comparison shows relative size rather than overlapping or competing spending.
+For scale, GWI compares the $7.5 trillion wellness economy with the $1.94 trillion pharmaceutical industry and with $12.3 trillion in total global health expenditure, including consumer and government spending. Because these markets are defined differently, the comparison shows relative size rather than overlapping or competing spending.
 
 {{chart:wellness-economy-scale}}
 
 ### Growth Across the Wellness Economy
 
-GWI reports average annual growth of 6.2% for the wellness economy over the last five years, followed by a 7.9% increase from 2023 to 2024. Its outlook projects a 7.6% annual growth rate through 2029.
+GWI reports that the wellness economy grew 49% from 2019 to 2025, including an 8.9% increase from 2024 to 2025. Its outlook projects 7.7% annual growth from 2025 to 2030.
 
 {{chart:wellness-growth-rates}}
 
-Growth has not been even across sectors. GWI identifies wellness real estate as the fastest-growing sector over the past five years, at 19.5% a year, followed by mental wellness at 12.4% a year. [Workplace wellness](/work-wellness/workplace-wellness-statistics-access-participation/) was the exception, with global spending declining between 2023 and 2024.
+Growth has not been even across sectors. GWI identifies wellness real estate as the fastest-growing sector from 2019 to 2025, at 23.5% a year, followed by mental wellness at 11.9% a year. [Workplace wellness](/work-wellness/workplace-wellness-statistics-access-participation/) was the exception: GWI calls it the only stagnant market, with 1.3% annual growth.
 
 {{chart:wellness-fastest-sectors}}
 
@@ -170,15 +170,15 @@ Market size therefore depends partly on the definition used. A figure that inclu
 
 For detailed sector-level figures, see our [global wellness industry statistics by sector](/wellness/global-wellness-industry-statistics-by-sector/), or consult the Global Wellness Institute's Global Wellness Economy Monitor. Its methodology provides essential context when comparing market estimates from different publishers.
 
-### Global Wellness Market Forecast Through 2029
+### Global Wellness Market Forecast Through 2030
 
-The Global Wellness Institute projects the worldwide wellness economy will reach approximately $9.8 trillion by 2029. Its 2025 report forecasts average annual growth of 7.6% over the following five years.
+The Global Wellness Institute projects the worldwide wellness economy will reach approximately $10.9 trillion by 2030. Its 2026 report forecasts average annual growth of 7.7% from 2025 to 2030, when wellness would make up 7.21% of global GDP.
 
 {{chart:wellness-economy-forecast}}
 
 This projection represents expected future activity rather than guaranteed market revenue. Economic conditions, changes in consumer spending, industry investment, and other factors can influence how closely actual results follow the forecast.
 
-The 2029 estimate should therefore be identified as a projection whenever it is cited. Treating future market size as an established result would misrepresent the research. GWI's newer 2026 report, released in November 2026, puts the 2025 total at $7.5 trillion and forecasts $10.9 trillion by 2030. Our [wellness trends for 2027](/wellness/wellness-trends/) covers those figures, and our guide to [wellness real estate](/wellness/wellness-real-estate/) looks at the fastest-growing sector. Mental wellness, the second-fastest, has its own [mental wellness market](/wellness/mental-wellness-market/) outlook. Before paying for any wellness app, check how its [free trials and subscriptions](/wellness/wellness-app-subscriptions/) work. Food spending is shifting too, toward [personalized nutrition](/wellness/personalized-nutrition/) and [functional food trends](/wellness/functional-food-trends/) built around protein and fiber.
+The 2030 estimate should therefore be identified as a projection whenever it is cited. Treating future market size as an established result would misrepresent the research. Our [wellness trends for 2027](/wellness/wellness-trends/) covers what is driving that growth, and our guide to [wellness real estate](/wellness/wellness-real-estate/) looks at the fastest-growing sector. Mental wellness, the second-fastest, has its own [mental wellness market](/wellness/mental-wellness-market/) outlook. Before paying for any wellness app, check how its [free trials and subscriptions](/wellness/wellness-app-subscriptions/) work. Food spending is shifting too, toward [personalized nutrition](/wellness/personalized-nutrition/) and [functional food trends](/wellness/functional-food-trends/) built around protein and fiber.
 
 Consumer wellness also shows up in small daily tools. Our comparison of [water reminder apps](/wellness/water-reminder-apps/) looks at one example: apps that prompt people to drink and log what they have.
 
@@ -202,7 +202,7 @@ Much of that spending now goes through apps. Our guides compare [Noom alternativ
 
 ### How Much Is the Global Wellness Industry Worth?
 
-The Global Wellness Institute estimates that the global wellness economy was worth $6.8 trillion in 2024, based on research published in November 2025. Its definition covers 11 sectors, including wellness tourism, physical activity, personal care, and wellness real estate. This figure should not be confused with narrower consumer wellness market estimates.
+The Global Wellness Institute estimates that the global wellness economy was worth $7.5 trillion in 2025, based on research published in November 2026. Its definition covers 11 sectors, including wellness tourism, physical activity, personal care, and wellness real estate. This figure should not be confused with narrower consumer wellness market estimates.
 
 ### Which Generation Spends the Most on Wellness?
 
@@ -214,7 +214,7 @@ Wellness spending measures expenditure on products and services, while participa
 
 ### Is the Wellness Industry Expected to Keep Growing?
 
-The Global Wellness Institute projects that the wellness economy will reach approximately $9.8 trillion by 2029, based on its 2025 outlook. This forecast indicates expected growth across the sectors it tracks, but actual results may differ because of economic conditions, consumer demand, and changes in industry performance.
+The Global Wellness Institute projects that the wellness economy will reach approximately $10.9 trillion by 2030, based on its 2026 outlook. This forecast indicates expected growth across the sectors it tracks, but actual results may differ because of economic conditions, consumer demand, and changes in industry performance.
 
 ### Do Higher Wellness Spending Figures Mean People Are Healthier?
 
@@ -228,6 +228,8 @@ The strongest conclusions come from using each source for the question it was de
 
 ## Sources
 
+- **Global Wellness Institute.** *Global Wellness Economy Monitor 2026* (press release). November 11, 2026. [globalwellnessinstitute.org](https://globalwellnessinstitute.org/press-room/press-releases/global-wellness-economy-monitor-2026/)
+- **Global Wellness Institute.** *2026 Global Wellness Economy Monitor.* [globalwellnessinstitute.org](https://globalwellnessinstitute.org/industry-research/2026-global-wellness-economy-monitor/)
 - **Global Wellness Institute.** *2025 Global Wellness Economy Monitor.* November 19, 2025. [globalwellnessinstitute.org](https://globalwellnessinstitute.org/industry-research/2025-global-wellness-economy-monitor/)
 - **Global Wellness Institute.** *Wellness Market Hits Record $6.8 Trillion, Will Reach Nearly $10 Trillion by 2029.* November 25, 2025. [globalwellnessinstitute.org](https://globalwellnessinstitute.org/global-wellness-institute-blog/2025/11/25/wellness-market-hits-record-6-8-trillion-will-reach-nearly-10-trillion-by-2029/)
 - **Global Wellness Institute.** *Wellness Economy Data Series.* [globalwellnessinstitute.org](https://globalwellnessinstitute.org/industry-research/the-global-wellness-economy/)
