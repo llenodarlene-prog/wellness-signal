@@ -1,12 +1,12 @@
 ---
 title: Weighted Vest Calculator
-seo_title: "Weighted Vest Calculator: Vest Weight and Extra Calories Walking"
+seo_title: "Weighted Vest Calculator: Vest Weight and Walking Calories"
 description: Find a weighted vest weight as a share of your body weight and estimate the extra calories a vest adds to your walk, by speed, incline and time.
 slug: weighted-vest-calculator
 calc: weighted-vest
 category: fitness
 image: weighted-vest-walking-benefits
-updated: 2026-12-18
+updated: 2026-12-28
 published: 2026-12-18
 publish_time: "09:30"
 related_tools: rucking-calorie-calculator, walking-calories-burned-calculator, treadmill-calorie-calculator
@@ -49,6 +49,12 @@ For more on what a vest can and can't do, read our guide to [weighted vest walki
 - **It's not a safety guide.** Check with a doctor first if you have back, joint, balance, heart or lung problems, osteoporosis, or are pregnant.
 - **Fit matters.** A vest should sit snugly and spread weight evenly.
 
+## What the Calculator Accepts
+
+- **A vest share from 1% to 20% of body weight.** The results also show 5%, 10% and 15% for comparison.
+- **Walking speed from 1 to 4.5 mph** and an incline from 0% to 15%.
+- **Calories with and without the vest,** from the Pandolf equation. A 2021 field study found that equation overpredicted loaded outdoor walking by about 13%.
+
 ## FAQs
 
 ### How Heavy Should a Weighted Vest Be?
@@ -62,6 +68,10 @@ In the ACE study, about 12% more at 2.5 mph on flat ground with a vest of about 
 ### Can I Use This for Rucking?
 
 Use the Rucking Calorie Calculator for backpack loads. It uses the same equation and adds a grass setting.
+
+### What Does a 10% Vest Weigh?
+
+10% of your body weight: 16 lb for a 160 lb person, or about 7 kg for a 70 kg person.
 
 ### Is My Information Stored?
 

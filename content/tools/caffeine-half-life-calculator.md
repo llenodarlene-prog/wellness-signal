@@ -6,7 +6,7 @@ slug: caffeine-half-life-calculator
 calc: caffeine-half-life
 category: mind-sleep
 image: bedtime-sleep-app
-updated: 2026-11-23
+updated: 2026-12-28
 related_tools: caffeine-intake-calculator, sleep-cycle-calculator, sleep-debt-calculator
 ---
 
@@ -50,6 +50,12 @@ If caffeine keeps you up, see our guide to [average sleep hours by age](/mind-sl
 - **"Left in your body" isn't the same as "no effect."** The calculator can't tell you when caffeine stops affecting your sleep.
 - **It assumes one dose.** For several drinks, add up what's left from each.
 
+## What the Calculator Accepts
+
+- **Any dose in milligrams** and the hours since you had it, including 0.
+- **A half-life from 1 to 15 hours.** The default is 5 hours. Try 3 and 7 to see how much the result moves.
+- **A timeline.** The results show what's left after 2, 4, 8 and 12 hours, plus how long until a quarter of the dose remains. That point always takes two half-lives, so 10 hours at a 5-hour half-life.
+
 ## FAQs
 
 ### What Is the Half-Life of Caffeine?
@@ -63,6 +69,10 @@ It depends on your half-life. With a 5-hour half-life, a quarter of the caffeine
 ### How Much Caffeine Is Left After 8 Hours?
 
 With a 5-hour half-life, about a third remains. From a 200 mg dose, that's about 66 mg.
+
+### How Much of a 200 mg Coffee Is Left at Bedtime?
+
+With a 5-hour half-life, about 66 mg remains 8 hours later and about 38 mg after 12 hours.
 
 ### Is My Information Stored?
 

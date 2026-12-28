@@ -6,7 +6,7 @@ slug: lean-body-mass-calculator
 calc: lean-body-mass
 category: fitness
 image: best-body-composition-scales
-updated: 2026-11-23
+updated: 2026-12-28
 related_tools: navy-body-fat-calculator, protein-calculator, bmr-calculator
 ---
 
@@ -48,6 +48,13 @@ Lean mass is also useful for setting protein targets, which the [Protein Calcula
 - **Hydration shifts readings.** Water counts as lean mass, so it can change from day to day.
 - **It's not a health verdict.** Talk to a clinician about what your body composition means for you.
 
+## What the Calculator Accepts
+
+- **Body weight in pounds or kilograms.** The result is also shown in the other unit.
+- **Body fat from 2% to 70%.** Values outside that range are rejected because they're very unlikely.
+
+At 180 lb and 25% body fat, lean mass is 135 lb and fat mass is 45 lb.
+
 ## FAQs
 
 ### How Do I Calculate Lean Body Mass?
@@ -61,6 +68,10 @@ No. Lean body mass includes muscle plus bone, organs, connective tissue and wate
 ### How Can I Find My Body Fat Percentage?
 
 Options include a smart scale, a DEXA scan or a tape-measure method like the US Navy equations. DEXA is the most precise of these. Scales and tape methods are estimates, but they're useful for tracking change over time.
+
+### Does a Different Body Fat Reading Change the Result?
+
+Yes, directly. At 180 lb, every 1% of body fat moves lean mass by 1.8 lb, so use the same measuring method each time.
 
 ### Is My Information Stored?
 

@@ -6,7 +6,7 @@ slug: net-carb-calculator
 calc: net-carb
 category: wellness
 image: nutrition-table
-updated: 2026-11-24
+updated: 2026-12-28
 related_tools: fiber-calculator, macro-calculator, calorie-deficit-calculator
 ---
 
@@ -49,6 +49,14 @@ For daily fiber targets, see the [Fiber Calculator](/fiber-calculator/). To spli
 - **It's not a blood sugar prediction.** Foods with the same net carbs can affect blood sugar differently.
 - **If you manage diabetes,** follow your care team's advice on carbohydrate counting.
 
+## What the Calculator Accepts
+
+- **US or EU/UK labels.** On a US label, fiber is subtracted from total carbohydrate. On an EU or UK label, fiber is already excluded, so nothing is subtracted for it.
+- **Sugar alcohols, optional.** You choose whether to subtract them.
+- **A sanity check.** On a US label, fiber plus sugar alcohols can't exceed total carbohydrate. A result below zero is shown as 0.
+
+A US label with 20 g carbohydrate, 8 g fiber and 5 g erythritol gives 7 g net carbs if you subtract the erythritol, or 12 g if you don't.
+
 ## FAQs
 
 ### How Do You Calculate Net Carbs?
@@ -62,6 +70,10 @@ No. EU and UK labels already list fiber separately from carbohydrate, so subtrac
 ### Should I Subtract Sugar Alcohols From Net Carbs?
 
 There's no official rule. Sugar alcohols have different calorie values, from 0 calories per gram for erythritol to 3.0 for some others. Choose a convention and use it consistently.
+
+### Why Does My Result Differ From the Number on the Package?
+
+Net carbs isn't a legal label term, so brands calculate it in different ways. Some subtract all sugar alcohols, some only part of them and some none.
 
 ### Is My Information Stored?
 

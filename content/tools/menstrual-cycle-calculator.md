@@ -6,7 +6,7 @@ slug: menstrual-cycle-calculator
 calc: menstrual-cycle
 category: wellness
 image: best-period-tracker-apps
-updated: 2026-11-23
+updated: 2026-12-28
 related_tools: sleep-cycle-calculator, water-intake-calculator, caffeine-intake-calculator
 ---
 
@@ -47,6 +47,14 @@ To track your cycle over time, our guide to the [best period tracker apps](/well
 - **It doesn't show fertile days or ovulation.** Don't use it for birth control or to plan pregnancy.
 - **Irregular cycles make predictions less useful.** If your cycle varies a lot, the windows will be wide.
 
+## What the Calculator Accepts
+
+- **The first day of your last period,** within the past year and not in the future.
+- **A cycle length from 15 to 90 days.** Cycles outside FIGO's 24 to 38 day range get a note suggesting you mention it to a clinician.
+- **Variation of up to 20 days, optional.** Each predicted date then shows an earliest and latest day.
+
+The calculator shows your next three periods. It doesn't show fertile days and isn't a form of birth control.
+
 ## FAQs
 
 ### How Do I Calculate When My Next Period Will Start?
@@ -60,6 +68,10 @@ FIGO describes regular cycles as 24 to 38 days long. Many people have cycles tha
 ### Can I Use This to Avoid Pregnancy?
 
 No. Calendar estimates can't reliably predict fertile days. Talk to a clinician or pharmacist about birth control options.
+
+### What if My Cycle Length Changes Every Month?
+
+Use your average cycle length and add the variation you usually see. The calculator then shows a date range for each period.
 
 ### Is My Information Stored?
 

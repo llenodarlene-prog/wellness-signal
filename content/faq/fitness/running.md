@@ -40,6 +40,14 @@ Yes. Run-walk intervals let you spend more total time moving before you get tire
 
 The walking parts aren't cheating. They keep the effort manageable while your muscles, tendons and bones adjust. Over the weeks, the running stretches get longer and the walks get shorter.
 
+### How much running do I need for the exercise guidelines?
+
+The US guidelines list jogging or running as vigorous activity. Adults should get 75 to 150 minutes of vigorous activity a week, or 150 to 300 minutes of moderate activity, or a mix of the two. So 25 minutes of running three times a week meets the minimum.
+
+### Should runners also do strength training?
+
+The US guidelines advise muscle-strengthening activities that work all major muscle groups on at least 2 days a week, and running doesn't replace them. Bodyweight moves such as squats, lunges and planks count.
+
 ## Building Endurance
 
 Endurance comes from steady, easy running over weeks, not from hard sessions.
