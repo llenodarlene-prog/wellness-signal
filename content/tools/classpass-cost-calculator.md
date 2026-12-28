@@ -1,7 +1,7 @@
 ---
 title: ClassPass Cost and Credit Calculator
-seo_title: ClassPass Cost Calculator: Credits & Cost Per Class
-description: Work out your ClassPass cost per credit and cost per class, see how many classes your credits cover, and compare with a studio's direct price.
+seo_title: "ClassPass Cost Calculator: What Each Class Really Costs"
+description: "Find your real ClassPass cost per class. Enter your plan price and credits to see cost per credit, how many classes they cover and how direct booking compares."
 slug: classpass-cost-calculator
 calc: classpass-cost
 category: fitness
