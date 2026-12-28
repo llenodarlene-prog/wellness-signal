@@ -63,7 +63,15 @@ Advertised nightly rates can hide the real cost. Build a full total:
 
 **A worked example:** a five-night package costs $1,500 with three classes included. Another costs $1,250 but charges $100 per class. If you plan to take three classes, the totals are $1,500 and $1,550 before other fees. These are illustrative prices, not current quotes.
 
-For specific places to go, see our guides to [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) and [wellness retreats for women](/travel-retreats/wellness-retreats-for-women-us/). For how tourism fits the wider market, see our [wellness trends for 2027](/wellness/wellness-trends/).
+For specific places to go, see our guides to [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) and [wellness retreats for women](/travel-retreats/wellness-retreats-for-women-us/). Spa visits are a big part of many trips, as our [spa industry](/wellness/spa-industry/) outlook shows, and bathhouse trips feed demand for [thermal springs](/longevity-recovery/thermal-springs/).
+
+## Hotel Wellness: Included or Extra?
+
+Many hotels now sell wellness through gyms, sleep-focused rooms, classes and recovery areas. Some include these in the room rate, and others charge per use. That changes the real price.
+
+**A worked example:** two hotels both charge $240 a night for three nights. Hotel A includes two classes and thermal access. Hotel B charges $35 per class and $45 per thermal visit. If you take two classes and one thermal session, Hotel B costs $835 (720 + 70 + 45) against Hotel A's $720. These are illustrative prices.
+
+A "sleep package" with blackout curtains and quiet rooms may make a stay more comfortable, but it isn't treatment for a sleep disorder.
 
 ## What to Watch in 2027
 

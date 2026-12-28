@@ -143,7 +143,7 @@ For a traditional sauna, Harvard Health discusses a general maximum of 15–20 m
 
 ## 8. Cost, Maintenance and Home Installation
 
-A gym member comparing existing facilities might only need to decide which environment feels better, and many [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) offer both. A homeowner or wellness operator faces additional questions about space, building services, moisture management, cleaning and professional installation.
+A gym member comparing existing facilities might only need to decide which environment feels better, and many [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) offer both. A homeowner or wellness operator faces additional questions about space, building services, moisture management, cleaning and professional installation. Bathhouses that combine both are part of the growing market for [thermal springs](/longevity-recovery/thermal-springs/) and social bathing.
 
 Traditional saunas and steam rooms have different infrastructure requirements, so an advertised equipment price is not an all-in installation cost. Electricity, waterproofing, ventilation, plumbing, cleaning and local codes may all affect the final investment.
 
