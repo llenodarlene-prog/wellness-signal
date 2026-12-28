@@ -17,7 +17,7 @@ draft: false
 
 # 10 Wellness Retreats in the US Compared by Program, Setting and Inclusions
 
-A wellness retreat can mean an intensive hiking itinerary, a quiet meditation weekend, or a luxury resort with an extensive menu of optional spa services. Those experiences are not directly comparable, even when every provider describes its stay as a wellness retreat.
+A wellness retreat can mean an intensive hiking itinerary, a quiet meditation weekend, or a luxury resort with an extensive menu of optional spa services. Those experiences are not directly comparable, even when every provider describes its stay as a wellness retreat. They're also only one slice of [wellness tourism](/travel-retreats/wellness-tourism/), which GWI valued at $982.4 billion in 2025.
 
 For travelers researching wellness retreats in the US, the useful questions are how the day is structured, what the quoted package includes, and whether the program suits the traveler's interests and physical abilities. This guide compares ten distinct destinations and retreat formats using provider-published information available in October 2026, without treating marketing promises as verified health outcomes.
 
