@@ -24,14 +24,14 @@ This comparison examines eight meditation apps for sleep using information publi
 
 - Medito offers sleep meditation, stories and ambient audio without subscriptions, advertisements or account requirements.
 - Insight Timer provides a large free meditation and sleep library, while MemberPlus adds options such as downloads and premium content.
-- Calm's help centre (updated October 2026) says its free catalogue includes more than 230 meditations and eight free sleep sessions.
+- Calm's help center (updated October 2026) says its free catalogue includes more than 230 meditations and eight free sleep sessions.
 - Headspace offers Sleepcasts, wind-down exercises and Nighttime SOS, but its complete library requires a trial or subscription.
 - BetterSleep changed to a premium subscription model in 2025; new users now receive a free trial rather than a permanent full free tier.
 - Research on digital mindfulness interventions suggests possible sleep benefits, but the results do not establish that each commercial app treats clinical insomnia.
 
 ## How We Compared the Sleep Meditation Apps
 
-The selection includes commercial subscription services, nonprofit meditation platforms and meditation libraries with sleep-oriented content. Every entry was assessed using official website or help-centre material available at the research date.
+The selection includes commercial subscription services, nonprofit meditation platforms and meditation libraries with sleep-oriented content. Every entry was assessed using official website or help-center material available at the research date.
 
 We compared access conditions, sleep-specific formats, audio controls and whether an app requires ongoing payment. The comparison does not assign numerical product scores or claim hands-on performance testing.
 
@@ -72,7 +72,7 @@ MemberPlus, listed by the company at $9.99 monthly or $59.99 annually in its 202
 
 ### Free Listening Versus Offline Access
 
-Insight Timer states that its meditation timer works offline for free members, but downloading guided courses is generally a MemberPlus feature. A listener who streams at home may have different needs from someone travelling without reliable connectivity.
+Insight Timer states that its meditation timer works offline for free members, but downloading guided courses is generally a MemberPlus feature. A listener who streams at home may have different needs from someone traveling without reliable connectivity.
 
 For that reason, the free content count should not be the only selection factor. Playback access, search options and a listener's preferred teachers may influence day-to-day usefulness more than library size.
 
@@ -80,7 +80,7 @@ For that reason, the free content count should not be the only selection factor.
 
 ![Calm meditation library on iPad](shot-calm-app-store "Screenshot: Calm iPad app, from the Calm listing on the Apple App Store, captured December 2026.")
 
-[Calm](https://www.calm.com/) combines guided meditation with Sleep Stories, ambient audio and music. Its help centre, updated in October 2026, specifically identifies more than 230 free meditation sessions and eight free sleep sessions, a larger offering than older articles sometimes describe.
+[Calm](https://www.calm.com/) combines guided meditation with Sleep Stories, ambient audio and music. Its help center, updated in October 2026, specifically identifies more than 230 free meditation sessions and eight free sleep sessions, a larger offering than older articles sometimes describe.
 
 Premium expands the available Sleep Stories and broader content catalogue. Calm distinguishes locked material within the application, allowing listeners to identify which sessions require payment.
 
@@ -94,11 +94,11 @@ Calm's production style and story format may be a deciding factor for listeners,
 
 ![Headspace sleep page showing sleep meditations, wind-downs and sleep sounds on two phones](shot-headspace-sleep-page "Screenshot: Headspace sleep page, captured November 2026.")
 
-[Headspace](https://www.headspace.com/) provides Sleepcasts, wind-down activities, sleep music, extended sleep radio and Nighttime SOS exercises. Its help centre describes these as separate components intended for bedtime preparation and periods of nighttime waking.
+[Headspace](https://www.headspace.com/) provides Sleepcasts, wind-down activities, sleep music, extended sleep radio and Nighttime SOS exercises. Its help center describes these as separate components intended for bedtime preparation and periods of nighttime waking.
 
 Headspace offers trial access to its full library, with subscription needed for ongoing full-app access afterward. Its free support article points to YouTube, articles and other external resources rather than guaranteeing a permanent broad free sleep library inside the app.
 
-### Who Might Prefer a Structured Sleep Programme?
+### Who Might Prefer a Structured Sleep Program?
 
 A listener who appreciates predictable exercises and guided progressions may prefer Headspace's structured presentation. Nighttime SOS also provides a specific format for moments when someone wakes during the night.
 
@@ -136,15 +136,15 @@ The app is best assessed on whether its teaching style, voice and session pacing
 
 ![Humin website introducing its wellbeing tools, including the free Healthy Minds Program app](shot-healthy-minds-humin-website "Screenshot: Humin website, home of the Healthy Minds Program app, captured November 2026.")
 
-[Healthy Minds Program](https://hminnovations.org/meditation-app) offers free science-informed training in mindfulness and wellbeing skills. It is organised around an educational approach rather than primarily a large collection of entertainment-style bedtime stories.
+[Healthy Minds Program](https://hminnovations.org/meditation-app) offers free science-informed training in mindfulness and wellbeing skills. It is organized around an educational approach rather than primarily a large collection of entertainment-style bedtime stories.
 
-This makes it relevant for someone who wants to develop a regular meditation practice that might extend into bedtime. The programme should not be represented as an insomnia-treatment app without specific evidence for that indication.
+This makes it relevant for someone who wants to develop a regular meditation practice that might extend into bedtime. The program should not be represented as an insomnia-treatment app without specific evidence for that indication.
 
 ### Why Structure Can Be More Useful Than Library Size
 
-A large audio library provides choice, but some users prefer progressive instruction that reduces decisions at the end of the day. Structured meditation can help someone practise attention and relaxation skills consistently.
+A large audio library provides choice, but some users prefer progressive instruction that reduces decisions at the end of the day. Structured meditation can help someone practice attention and relaxation skills consistently.
 
-The important distinction is between a programme's design and its verified clinical outcomes. A scientifically informed curriculum is not identical to a clinical trial proving that its consumer app treats a sleep disorder.
+The important distinction is between a program's design and its verified clinical outcomes. A scientifically informed curriculum is not identical to a clinical trial proving that its consumer app treats a sleep disorder.
 
 ## 8. UCLA Mindful: University-Provided Guided Practice
 
@@ -170,13 +170,13 @@ A separate 2025 review of mobile cognitive behavioural therapy for insomnia incl
 
 ### Meditation Apps Are Not Equivalent to CBT-I
 
-Cognitive behavioural therapy for insomnia is a structured treatment for chronic insomnia, whereas meditation apps often provide general relaxation and mindfulness content. Some digital programmes incorporate evidence-based therapeutic components, but they require evaluation on their own terms.
+Cognitive behavioural therapy for insomnia is a structured treatment for chronic insomnia, whereas meditation apps often provide general relaxation and mindfulness content. Some digital programs incorporate evidence-based therapeutic components, but they require evaluation on their own terms.
 
 People experiencing persistent insomnia, significant daytime impairment or possible sleep disorders should seek appropriate clinical assessment. A pleasant bedtime meditation may complement a routine but should not delay needed care.
 
 ## How to Choose an App for a Sleep Routine
 
-The most useful app is often the one whose content and access rules match a person's actual habits. A brief comparison based on bedtime behaviour can be more practical than choosing the product with the highest advertised track count.
+The most useful app is often the one whose content and access rules match a person's actual habits. A brief comparison based on bedtime behavior can be more practical than choosing the product with the highest advertised track count.
 
 1. **Choose your audio format.** Decide whether you prefer guided breathing, body scans, stories or ambient sound.
 2. **Check free access.** Distinguish permanently free content from a trial that converts to payment.
@@ -209,7 +209,7 @@ BetterSleep's June 2026 support documentation says it transitioned away from a f
 
 ### Can Sleep Meditation Apps Treat Insomnia?
 
-General sleep meditation apps may support relaxation, but they are not interchangeable with evidence-based treatment for chronic insomnia. Research on digital mindfulness and mobile CBT-I evaluates specific programmes, and persistent symptoms warrant qualified clinical assessment.
+General sleep meditation apps may support relaxation, but they are not interchangeable with evidence-based treatment for chronic insomnia. Research on digital mindfulness and mobile CBT-I evaluates specific programs, and persistent symptoms warrant qualified clinical assessment.
 
 ### Which Sleep Meditation App Works Offline?
 

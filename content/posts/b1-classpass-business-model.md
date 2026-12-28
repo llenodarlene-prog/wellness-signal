@@ -29,7 +29,7 @@ ClassPass earns revenue through memberships that provide booking credits, while 
 ## Key Takeaways
 
 - ClassPass operates a subscription-based marketplace where members use credits to book fitness classes, gym visits, and wellness services.
-- The company generates revenue through consumer memberships and also offers employer-sponsored access through corporate wellness programmes.
+- The company generates revenue through consumer memberships and also offers employer-sponsored access through corporate wellness programs.
 - Studio partners receive payments under negotiated agreements, including a confidential minimum payout rate for qualifying reservations.
 - SmartSpot adjusts the availability offered through ClassPass, while SmartRate uses demand signals to adjust booking credit requirements.
 - Lower-paying marketplace reservations can be valuable when they fill otherwise empty places, but less attractive when they replace higher-value direct bookings.
@@ -63,7 +63,7 @@ The platform therefore needs to balance demand from members with the financial i
 
 ClassPass's principal consumer offering is built around recurring membership payments. Members purchase plans with a monthly credit allowance, then use those credits to reserve eligible fitness and wellness experiences.
 
-The company also operates corporate wellness programmes that allow employers to provide access to ClassPass through workplace benefits. Together, these offerings distribute access to a network of participating venues through consumer and employer relationships.
+The company also operates corporate wellness programs that allow employers to provide access to ClassPass through workplace benefits. Together, these offerings distribute access to a network of participating venues through consumer and employer relationships.
 
 ### Monthly Memberships and Booking Credits
 
@@ -81,13 +81,13 @@ Unused-credit rules also influence how customers experience the subscription. Me
 
 For ClassPass, membership payments provide recurring revenue, but public pricing alone cannot establish the profitability of an individual customer. The company's costs include partner compensation and the expenses associated with operating the marketplace.
 
-### Corporate Wellness Programmes
+### Corporate Wellness Programs
 
 ClassPass also works with employers that offer fitness and wellness access as an employee benefit. Corporate arrangements can help the platform reach customers through their workplaces rather than relying entirely on individual consumer subscriptions.
 
-Employer programmes may involve different subsidy arrangements, eligibility requirements, and available services. These details can vary by organisation and location, so they should not be treated as identical to standard consumer membership plans.
+Employer programs may involve different subsidy arrangements, eligibility requirements, and available services. These details can vary by organization and location, so they should not be treated as identical to standard consumer membership plans.
 
-Corporate distribution also gives ClassPass access to another customer acquisition channel. However, its detailed revenue contribution cannot be established from the public programme descriptions alone.
+Corporate distribution also gives ClassPass access to another customer acquisition channel. However, its detailed revenue contribution cannot be established from the public program descriptions alone.
 
 ## How ClassPass Pays Studio Partners
 
@@ -127,7 +127,7 @@ The difference illustrates why marketplace bookings need to be evaluated against
 
 ClassPass's March 2026 partner guidance states that it generally follows a partner's late-cancellation window, up to 12 hours. In most qualifying late-cancellation or no-show situations, the partner is still paid according to the applicable policy.
 
-A cancellation outside the recognised late window will generally not result in a payout. Businesses therefore need to review the rules attached to their agreement and confirm how cancellations are reflected in their reports.
+A cancellation outside the recognized late window will generally not result in a payout. Businesses therefore need to review the rules attached to their agreement and confirm how cancellations are reflected in their reports.
 
 Cancellation payments can affect total booking revenue, particularly for studios that experience frequent late changes. However, receiving compensation for a missed reservation does not eliminate the operational effects of an unexpectedly empty place.
 
@@ -222,7 +222,7 @@ A customer may discover a studio through ClassPass and become a regular attendee
 
 Both visitors appear as bookings, but their value to the studio differs considerably. Measuring repeat attendance helps determine whether marketplace exposure is producing ongoing demand or mainly generating occasional visits.
 
-Studios should also distinguish repeat ClassPass customers from customers who eventually book directly. Each booking channel may produce different revenue and costs, so retention figures are more useful when linked to actual customer behaviour.
+Studios should also distinguish repeat ClassPass customers from customers who eventually book directly. Each booking channel may produce different revenue and costs, so retention figures are more useful when linked to actual customer behavior.
 
 ### What the Platform Can and Cannot Guarantee
 
@@ -265,7 +265,7 @@ These details provide a more realistic assessment of membership value than compa
 
 ### How Does ClassPass Make Money?
 
-ClassPass earns revenue primarily through its membership-based marketplace, where customers pay for access to credits used for fitness and wellness reservations. The company also offers corporate wellness programmes through employers. Its exact profitability and the revenue contribution of individual activities cannot be established from publicly available membership information alone.
+ClassPass earns revenue primarily through its membership-based marketplace, where customers pay for access to credits used for fitness and wellness reservations. The company also offers corporate wellness programs through employers. Its exact profitability and the revenue contribution of individual activities cannot be established from publicly available membership information alone.
 
 ### Do Studios Get Paid When Someone Books Through ClassPass?
 
