@@ -19,7 +19,7 @@ draft: false
 
 Peptides have become prominent in discussions about metabolic health, recovery, skin care, and longevity. Yet the same word describes both rigorously tested prescription medicines and experimental compounds with little reliable human safety information.
 
-Peptide research is best evaluated compound by compound, using the indication, study population, outcomes, and regulatory status rather than a broad claim about what “peptide therapy” can achieve. The seven areas below show how dramatically the evidence differs across the field.
+Many [longevity clinics](/longevity-recovery/longevity-clinics/) now sell peptides. Peptide research is best evaluated compound by compound, using the indication, study population, outcomes, and regulatory status rather than a broad claim about what “peptide therapy” can achieve. The seven areas below show how dramatically the evidence differs across the field.
 
 ## Key Takeaways
 
