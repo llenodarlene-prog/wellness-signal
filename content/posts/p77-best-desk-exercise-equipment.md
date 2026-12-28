@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "Best Desk Exercise Equipment for Small Workspaces"
-seo_title: "Best Desk Exercise Equipment: Under-Desk Bikes, Ellipticals and More"
+seo_title: "Best Desk Exercise Equipment: Under-Desk Bikes and More"
 description: Compare desk exercise equipment by footprint, noise and use while working: under-desk bikes, ellipticals, walking pads and bands, with December 2026 prices.
 primary_keyword: desk exercise equipment
 keywords: desk exercise equipment, best desk exercise equipment, under desk bike, under desk elliptical, office exercise equipment

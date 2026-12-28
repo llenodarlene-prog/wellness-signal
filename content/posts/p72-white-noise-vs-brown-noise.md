@@ -1,7 +1,7 @@
 ---
 type: Blog
 title: "White Noise vs Brown Noise: How They Differ and What Sleep Research Shows"
-seo_title: "White Noise vs Brown Noise for Sleep: Differences and Evidence"
+seo_title: "White Noise vs Brown Noise for Sleep: The Evidence"
 description: White noise vs brown noise, explained. How the two sounds differ, what reviews of noise and sleep actually found, and how to listen safely at night.
 primary_keyword: white noise vs brown noise
 keywords: white noise vs brown noise, brown noise for sleep, white noise for sleep, pink noise, sleep sounds, is brown noise better for sleep
