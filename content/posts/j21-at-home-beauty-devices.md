@@ -8,8 +8,8 @@ primary_keyword: at-home beauty devices
 keywords: at-home beauty devices, LED face mask safety, Shark CryoGlow FDA, FDA cleared vs approved, beauty device subscription, red light mask
 category: beauty-aesthetics
 slug: at-home-beauty-devices
-image: shot-fda-shark-cryoglow-safety
-image_alt: FDA safety communication about Shark CryoGlow and CryoGlow Plus LED face masks
+image: home-led-face-device
+image_alt: A woman in a robe holds a handheld red-light device to her cheek at home
 published: 2027-01-11
 publish_time: "13:00"
 role: supporting

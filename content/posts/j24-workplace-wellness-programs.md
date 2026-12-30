@@ -8,8 +8,8 @@ primary_keyword: workplace wellness programs
 keywords: workplace wellness programs, workplace wellness 2027, employee wellbeing programs, measuring wellness program outcomes, WTW wellbeing survey 2026
 category: work-wellness
 slug: workplace-wellness-programs
-image: chart-wtw-2026-wellbeing
-image_alt: Summary card of WTW's 2026 wellbeing survey showing 4,115 employer responses, 91 markets and about 55 million employees
+image: office-chair-stretch-class
+image_alt: Coworkers do a seated side stretch together in an open-plan office
 published: 2027-01-12
 publish_time: "22:00"
 role: supporting
