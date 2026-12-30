@@ -8,8 +8,8 @@ primary_keyword: employee burnout
 keywords: employee burnout, employee burnout statistics 2027, burnout at work, Gallup burnout 2026, manager burnout, measuring burnout
 category: work-wellness
 slug: employee-burnout
-image: chart-gallup-burnout-2026-hero
-image_alt: Bar chart of frequent burnout among US workers in Q3 2026: 29% overall, 32% managers, 29% leaders, 27% individual contributors
+image: office-worker-burnout-desk
+image_alt: A tired office worker pinches the bridge of her nose at her laptop, glasses in hand
 published: 2027-01-13
 publish_time: "13:00"
 role: supporting
