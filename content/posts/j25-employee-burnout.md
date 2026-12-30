@@ -68,7 +68,7 @@ When you see a burnout figure, check:
 
 Keep responses confidential.
 
-If you're experiencing ongoing exhaustion, anxiety or low mood, talk to a health professional. For stress data more broadly, see our [stress statistics](/mind-sleep/stress-statistics/). For employer programs, see our guide to [workplace wellness programs](/work-wellness/workplace-wellness-programs/) and our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
+If you're experiencing ongoing exhaustion, anxiety or low mood, talk to a health professional. For stress data more broadly, see our [stress statistics](/mind-sleep/stress-statistics/). Many employers also offer free, confidential counseling through [employee assistance programs](/work-wellness/employee-assistance-programs/). For employer programs, see our guide to [workplace wellness programs](/work-wellness/workplace-wellness-programs/) and our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
 
 ## FAQs
 

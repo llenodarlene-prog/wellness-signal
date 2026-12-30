@@ -44,7 +44,7 @@ KFF's published comparison applies to firms offering health benefits. KFF's 2026
 
 ### Why Employer Size Changes Access
 
-Larger firms more frequently offer the programs assessed by KFF, but that finding does not show how frequently employees use the benefits. Spending on these services is sized separately in our [corporate wellness market](/work-wellness/corporate-wellness-market-size-employer-spending/) comparison. Cost, administration and employee needs can influence what employers provide.
+Larger firms more frequently offer the programs assessed by KFF, but that finding does not show how frequently employees use the benefits. Spending on these services is sized separately in our [corporate wellness market](/work-wellness/corporate-wellness-market-size-employer-spending/) comparison. Cost, administration and employee needs can influence what employers provide. Confidential counseling usually comes through separate [employee assistance programs](/work-wellness/employee-assistance-programs/).
 
 ## Historical CDC Worksite Data
 
