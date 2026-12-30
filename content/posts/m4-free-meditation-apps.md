@@ -178,7 +178,7 @@ The difference between a free library and an optional subscription is worth stat
 
 ## Free Meditation Apps for Sleep
 
-Meditation apps often include sleep stories, relaxation audio or guided practices intended for bedtime, but these categories are not equivalent to medical sleep treatment. Paid sleep apps such as Calm, Headspace and BetterSleep are compared in [meditation apps for sleep](/mind-sleep/meditation-apps-for-sleep-compared/). Medito explicitly lists sleep content as free, Plum Village provides deep-relaxation recordings, and Insight Timer offers sleep tracks with free and premium options.
+Meditation apps often include sleep stories, relaxation audio or guided practices intended for bedtime, but these categories are not equivalent to medical sleep treatment. Paid sleep apps such as Calm, Headspace and BetterSleep are compared in [meditation apps for sleep](/mind-sleep/meditation-apps-for-sleep-compared/), and the two biggest go head to head in [Calm vs Headspace](/mind-sleep/calm-vs-headspace/). Medito explicitly lists sleep content as free, Plum Village provides deep-relaxation recordings, and Insight Timer offers sleep tracks with free and premium options.
 
 For a sleep-focused comparison, consider whether the recording can play with the screen off, how long it lasts, whether offline listening is available, and whether the provider interrupts playback with promotional messages. These product features are easier to verify than promises that one particular app will cure insomnia.
 
