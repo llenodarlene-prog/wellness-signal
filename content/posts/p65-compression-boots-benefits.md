@@ -66,7 +66,7 @@ That depends on how often you'd use them and what else the money could buy. Comp
 
 If your doctor says they're fine for you, rate your soreness and leg heaviness on a 0 to 10 scale on similar training days, with and without the boots. It isn't clinical proof, but it shows whether they're worth your time.
 
-For other recovery options, see our guides to [sauna after a workout](/longevity-recovery/sauna-after-workout-benefits/) and [sauna vs steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/). If you track recovery with a wearable, our [WHOOP vs Oura](/longevity-recovery/whoop-vs-oura/) comparison explains what those scores measure.
+For other recovery options, see our guides to [contrast therapy](/longevity-recovery/contrast-therapy/) and [sauna vs steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/). If you track recovery with a wearable, our [WHOOP vs Oura](/longevity-recovery/whoop-vs-oura/) comparison explains what those scores measure.
 
 ## FAQs
 

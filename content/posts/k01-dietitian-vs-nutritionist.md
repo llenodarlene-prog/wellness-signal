@@ -13,71 +13,103 @@ image_alt: Comparison card of RDN requirements and state-by-state nutritionist t
 published: 2027-01-17
 publish_time: "13:00"
 role: supporting
-draft: true
+draft: false
 ---
 
 # Registered Dietitian vs Nutritionist: Credentials, Rules and Which to See
 
-The main difference in **registered dietitian vs nutritionist** is regulation. A registered dietitian nutritionist (RDN) holds a national credential with set education, training and exam requirements. "Nutritionist" has no single national standard: depending on the state, it can mean a licensed professional, a board-certified specialist or someone with no formal training.
+The main difference in **registered dietitian vs nutritionist** is regulation. A registered dietitian nutritionist (RDN) holds a national credential with fixed education, training and exam requirements. "Nutritionist" has no single national standard. Depending on the state, the word can describe a licensed professional, a board-certified specialist or someone with no formal training at all.
 
-If you need nutrition care for a medical condition, or want insurance to pay, an RDN is usually the safer choice. A credentialed nutritionist, such as a Certified Nutrition Specialist (CNS), may also be qualified and licensed in your state.
+If you need nutrition care for a medical condition, or you want insurance to pay for it, start with an RDN or a licensed nutrition professional in your state. If you want general healthy-eating guidance, a credentialed nutritionist such as a Certified Nutrition Specialist (CNS) may also be a good fit. The deciding question isn't the job title. It's which credential the person holds and whether your state licenses it.
 
 ## Registered Dietitian vs Nutritionist at a Glance
 
 | | Registered dietitian nutritionist (RDN) | Nutritionist |
 |---|---|---|
-| Credentialing body | Commission on Dietetic Registration (CDR) | None nationally; CNS is issued by the Board for Certification of Nutrition Specialists |
-| Minimum degree | Graduate degree (required since January 1, 2024) | None for the title alone; CNS requires a master's or doctorate |
-| Supervised practice | At least 1,000 hours | None for the title alone; CNS requires 1,000 hours |
-| Exam | National registration exam | None for the title alone; CNS has its own exam |
-| State license | Required to practice in most states | Depends on the state |
+| Who sets the standard | Commission on Dietetic Registration (CDR) | No national body; the CNS credential comes from the Board for Certification of Nutrition Specialists |
+| Minimum degree | Graduate degree for new candidates since January 1, 2024 | None for the title alone; a CNS needs a master's or doctorate |
+| Supervised practice | At least 1,000 hours | None for the title alone; a CNS needs 1,000 hours |
+| Exam | National registration exam | None for the title alone; the CNS has its own board exam |
+| Continuing education | Required to keep the credential | Depends on the credential |
+| State license | Required to practice in many states | Depends on the state |
 | Medicare nutrition therapy | Can provide it | Only if the provider meets Medicare's requirements |
 
-## What It Takes to Become an RDN
+## How Someone Becomes a Registered Dietitian
 
-According to the [CDR](https://www.cdrnet.org/new-graduate-degree-eligibility-requirement-effective-january-1-2024), candidates have needed a **graduate degree** to sit for the registration exam since January 1, 2024. They must also:
-- Complete accredited coursework
-- Finish at least **1,000 hours** of supervised practice
-- Pass the national registration exam
-- Keep up continuing education
+The RDN is one of the most standardized credentials in nutrition. According to the [Commission on Dietetic Registration](https://www.cdrnet.org/new-graduate-degree-eligibility-requirement-effective-january-1-2024), new candidates have needed a **graduate degree** to sit for the registration exam since January 1, 2024. The full path is:
 
-Dietitians registered before 2024 don't need to go back for a graduate degree. "RD" and "RDN" mean the same credential.
+1. Complete coursework in an accredited nutrition and dietetics program.
+2. Earn a graduate degree (a master's or doctorate).
+3. Finish at least **1,000 hours** of supervised practice in clinical, community and food service settings.
+4. Pass the national registration exam.
+5. Keep up continuing education to stay registered.
+
+Dietitians who were registered before 2024 don't have to go back for a graduate degree, so you'll still meet experienced RDNs with a bachelor's. "RD" and "RDN" are the same credential; RDN is an optional form of the title.
+
+The [Academy of Nutrition and Dietetics](https://www.eatright.org/about-rdns-and-ndtrs) also lists specialty board certifications that some RDNs add, such as sports dietetics (CSSD), pediatrics (CSP), renal (CSR) and oncology (CSO). If you have a specific condition, a specialist credential is worth asking about.
+
+### Dietitian vs Dietetic Technician
+
+You may also see "NDTR," a nutrition and dietetics technician, registered. According to the Academy, an NDTR completes a two-year degree in an approved program, supervised practice and a national exam. NDTRs often work alongside RDNs in hospitals, schools and food service, but they aren't a substitute for an RDN when you need an individual treatment plan.
 
 ## What "Nutritionist" Can Mean
 
-The title depends on where the person practices.
-- **Licensed nutritionist:** some states license nutritionists and restrict the title to license holders.
-- **Certified Nutrition Specialist (CNS):** per the [American Nutrition Association](https://www.theana.org/become-a-cns/), a CNS needs a master's or doctoral degree, 1,000 supervised practice hours and a board exam.
-- **No credential:** in states without title protection, anyone can call themselves a nutritionist.
+Because the title isn't controlled nationally, the same word covers very different training.
 
-The [Academy of Nutrition and Dietetics](https://www.eatrightpro.org/advocacy/licensure/why-licensure/overview-regulation-of-food-nutrition-and-health) says 47 states, Puerto Rico and Washington, DC, regulate nutrition and dietetics practice or titles in some way, but the rules differ widely. Check your state's licensing board before booking.
+| Type of nutritionist | Typical training | What it tells you |
+|---|---|---|
+| Licensed nutritionist | Meets a state's licensing rules | The state regulates their practice |
+| Certified Nutrition Specialist (CNS) | Master's or doctorate, 1,000 supervised hours, board exam | Advanced, standardized training |
+| RDN using the title | Full RDN path | Every RDN may call themselves a nutritionist |
+| Uncredentialed | Anything from a short online course to none | Little, unless they show other qualifications |
+
+According to the [American Nutrition Association](https://www.theana.org/become-a-cns/), which runs the CNS program, candidates need a master's or doctoral degree in nutrition or a related field, specific graduate coursework, 1,000 hours of supervised practice and a passing score on the board exam.
+
+### State Rules Vary
+
+Some states license both dietitians and nutritionists. Others license only dietitians, protect certain titles without licensing, or have no statute at all. That's why a "nutritionist" in one state may be licensed while one in a neighboring state needs no credential. Check your state's licensing board, or ask the provider which state license they hold, before you book. If you're seeing someone by video, they generally need to meet the rules of the state you're in.
 
 ## Which Should You See?
 
-**See an RDN, or a licensed nutrition professional, if you:**
-- Have diabetes, kidney disease, an eating disorder or food allergies
-- Need a diet plan as part of medical treatment
-- Want insurance or Medicare to cover the visit
+| Your situation | Best starting point | Why |
+|---|---|---|
+| Diabetes, kidney disease or a kidney transplant | RDN | Medicare and many insurers cover nutrition therapy from qualifying providers |
+| Eating disorder | RDN with eating disorder experience, alongside your care team | Needs medical coordination |
+| Food allergies or intolerances | RDN | Elimination diets need supervision to avoid nutrient gaps |
+| Pregnancy or a child's growth concerns | RDN, ideally with a pediatric specialty | Needs individualized, medical-grade advice |
+| Sports performance | RDN with CSSD, or a CNS with sports experience | Specialty training helps |
+| General healthy eating, no condition | RDN or a credentialed nutritionist | Either can help; check credentials |
 
-**A credentialed nutritionist may suit you if you:**
-- Want general healthy-eating guidance
-- Are making lifestyle changes without a medical condition
+If you're weighing an at-home nutrition test or a tailored meal plan, read our guide to [personalized nutrition](/wellness/personalized-nutrition/) first, then take the results to a qualified professional. For how nutrition fits wider consumer spending, see our [wellness statistics](/wellness/wellness-statistics-participation-spending/).
 
-Either way, ask about credentials, licensing in your state and experience with your goal. If you're looking at at-home tests or tailored plans, see our guide to [personalized nutrition](/wellness/personalized-nutrition/) first. For broader context, see our [wellness statistics](/wellness/wellness-statistics-participation-spending/).
+## Questions to Ask Before You Book
 
-## Does Medicare Cover a Dietitian?
+- Which credential do you hold (RDN, CNS or other), and which state licenses you?
+- Do you have experience with my condition or goal?
+- Do you accept my insurance, and will you bill it directly?
+- How many sessions do you usually recommend, and what does each cost?
+- Will you coordinate with my doctor?
+- Do you sell supplements or products? If so, are they required?
 
-[Medicare Part B](https://www.medicare.gov/coverage/medical-nutrition-therapy-services) covers medical nutrition therapy for people with **diabetes or kidney disease**, or who had a kidney transplant in the last 36 months, with a doctor's referral. A registered dietitian or a nutrition professional who meets Medicare's requirements must provide it. If you qualify, you pay nothing for these services. Private insurance coverage varies by plan.
+A provider who promises guaranteed weight loss, requires you to buy their own supplements, or can't name a credential is a reason to keep looking.
+
+## Does Insurance or Medicare Cover a Dietitian?
+
+[Medicare Part B](https://www.medicare.gov/coverage/medical-nutrition-therapy-services) covers medical nutrition therapy for people with **diabetes or kidney disease**, or who had a kidney transplant in the last 36 months, when a doctor refers them. A registered dietitian or a nutrition professional who meets Medicare's requirements has to provide it. If you qualify, you pay nothing for these services.
+
+Under the [Medicare regulation](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-G/section-410.132), coverage is 3 hours in the first year and 2 hours in later years, with more possible if your doctor documents a change in your condition. People on maintenance dialysis get nutrition services as part of their dialysis care instead.
+
+**A worked example:** a Medicare patient newly diagnosed with type 2 diabetes is referred for nutrition therapy. In year one they could use 3 covered hours, for instance an hour-long first visit and four 30-minute follow-ups (60 + 4 × 30 = 180 minutes). In year two, 2 covered hours remain available unless their doctor documents a change. Private insurance rules vary by plan, so call your insurer and ask whether a referral is needed.
 
 ## FAQs
 
 ### Is a Dietitian the Same as a Nutritionist?
 
-Not always. All RDNs can call themselves nutritionists, but not all nutritionists are RDNs. The RDN is a national credential with set requirements; "nutritionist" depends on state law.
+Not always. Every RDN may call themselves a nutritionist, but not every nutritionist is an RDN. The RDN is a national credential with set requirements; the word "nutritionist" depends on state law.
 
 ### What Degree Does a Registered Dietitian Need?
 
-Since January 1, 2024, new candidates need a graduate degree to take the CDR registration exam, plus at least 1,000 supervised practice hours.
+Since January 1, 2024, new candidates need a graduate degree to take the CDR registration exam, along with at least 1,000 hours of supervised practice.
 
 ### Do Nutritionists Need a License?
 
@@ -85,19 +117,19 @@ It depends on the state. Some states license nutritionists, some only protect ce
 
 ### What Is a Certified Nutrition Specialist?
 
-A CNS holds a credential from the Board for Certification of Nutrition Specialists. It requires a master's or doctorate, 1,000 supervised practice hours and an exam.
+A CNS holds a credential from the Board for Certification of Nutrition Specialists. It requires a master's or doctorate, 1,000 supervised practice hours and a board exam.
 
 ### Can a Nutritionist Treat Medical Conditions?
 
-That depends on state law and the person's credential. Medical nutrition therapy is usually restricted to licensed professionals, so check your state's rules.
+That depends on state law and the person's credential. Medical nutrition therapy is usually limited to licensed professionals, so check your state's rules.
 
 ### Does Insurance Cover a Nutritionist?
 
-Insurers are more likely to cover visits with an RDN or licensed nutrition professional. Medicare Part B covers medical nutrition therapy for diabetes and kidney disease when provided by a qualifying professional.
+Insurers are more likely to cover visits with an RDN or a licensed nutrition professional. Ask your plan which credentials it covers and whether you need a referral.
 
-### What Does Medicare Cover for Nutrition?
+### How Many Hours of Nutrition Therapy Does Medicare Cover?
 
-Medicare Part B covers medical nutrition therapy for diabetes, kidney disease, or a kidney transplant in the last 36 months, with a doctor's referral.
+Medicare covers 3 hours in the first year and 2 hours each year after, with more if your doctor documents a change in your condition.
 
 ### Should I See a Dietitian to Lose Weight?
 
@@ -105,24 +137,25 @@ A dietitian can help, especially if you have a related health condition. Coverag
 
 ### How Do I Check a Dietitian's Credential?
 
-The Academy of Nutrition and Dietetics has a "Find a Nutrition Expert" directory, and your state licensing board can confirm a license.
+Use the Academy of Nutrition and Dietetics' [Find a Nutrition Expert](https://www.eatright.org/find-a-nutrition-expert) directory, and confirm any license with your state's licensing board.
 
 ### What's the Difference Between RD and RDN?
 
-None. They're the same credential. RDN is an optional form of the same title.
+None. They're the same credential; RDN is an optional form of the title.
 
 ### Can a Health Coach Give Nutrition Advice?
 
-Health coaches can usually offer general guidance, but rules on individualized advice vary by state. Health coaching isn't the same as an RDN credential.
+Health coaches can usually offer general guidance, but rules on individualized nutrition advice vary by state. Health coaching isn't the same as an RDN credential.
 
 ### Is a Holistic Nutritionist Licensed?
 
-"Holistic nutritionist" isn't a protected national title. Ask which credential they hold and whether your state licenses them.
+"Holistic nutritionist" isn't a protected national title. Ask which credential the person holds and whether your state licenses it.
 
 ## Sources
 
 - [Commission on Dietetic Registration, New Graduate Degree Eligibility Requirement Effective January 1, 2024](https://www.cdrnet.org/new-graduate-degree-eligibility-requirement-effective-january-1-2024)
+- [Academy of Nutrition and Dietetics, About RDNs and NDTRs](https://www.eatright.org/about-rdns-and-ndtrs)
 - [American Nutrition Association, Become a CNS](https://www.theana.org/become-a-cns/)
-- [Academy of Nutrition and Dietetics, Overview of Regulation of Food, Nutrition and Health](https://www.eatrightpro.org/advocacy/licensure/why-licensure/overview-regulation-of-food-nutrition-and-health)
 - [Medicare.gov, Medical Nutrition Therapy Services](https://www.medicare.gov/coverage/medical-nutrition-therapy-services)
+- [eCFR, 42 CFR 410.132, Medical Nutrition Therapy](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-G/section-410.132)
 - [Academy of Nutrition and Dietetics, Find a Nutrition Expert](https://www.eatright.org/find-a-nutrition-expert)
