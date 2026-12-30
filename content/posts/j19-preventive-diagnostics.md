@@ -8,8 +8,8 @@ primary_keyword: preventive diagnostics
 keywords: preventive diagnostics, Galleri FDA approval, multi-cancer detection test, preventive health screening, false positive screening test, full body blood test
 category: longevity-recovery
 slug: preventive-diagnostics
-image: shot-fda-galleri-approval-hero
-image_alt: FDA announcement describing how the Galleri multi-cancer detection blood test works
+image: clinic-doctor-tablet-consult
+image_alt: A doctor with a tablet talks with a patient in a bright exam room
 published: 2027-01-10
 publish_time: "13:00"
 role: supporting

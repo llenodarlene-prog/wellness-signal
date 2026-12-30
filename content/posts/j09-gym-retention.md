@@ -8,8 +8,8 @@ primary_keyword: gym retention
 keywords: gym retention, gym retention rate, gym member retention 2027, gym churn rate, fitness membership retention, how to calculate gym retention
 category: fitness
 slug: gym-retention
-image: photo-club-pilates-reformer-men
-image_alt: Men taking a reformer class in a fitness studio
+image: gym-members-trainer-chat
+image_alt: A trainer chats with smiling members between sets on a gym floor
 published: 2027-01-05
 publish_time: "13:00"
 role: supporting
