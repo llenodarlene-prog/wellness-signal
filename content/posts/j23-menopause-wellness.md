@@ -8,8 +8,8 @@ primary_keyword: menopause wellness
 keywords: menopause wellness, menopause treatment 2027, hormone therapy boxed warning FDA, menopause telehealth, women's health services, menopause supplements evidence
 category: wellness
 slug: menopause-wellness
-image: shot-fda-menopause-hero
-image_alt: FDA menopause page describing hormone therapy and non-hormonal treatment options
+image: midlife-woman-clinician-consult
+image_alt: A smiling midlife woman talks with a clinician in a calm consultation room
 published: 2027-01-12
 publish_time: "13:00"
 role: supporting

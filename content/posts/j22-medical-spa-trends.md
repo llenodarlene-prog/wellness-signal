@@ -8,8 +8,8 @@ primary_keyword: medical spa trends
 keywords: medical spa trends, med spa industry 2027, medical spa statistics, AmSpa 2026 report, med spa safety, med spa business model
 category: beauty-aesthetics
 slug: medical-spa-trends
-image: chart-amspa-2026-report-hero
-image_alt: Summary card of AmSpa's 2026 report showing 501 practice locations, 84 benchmark practices and 6 pay roles
+image: medspa-facial-device-treatment
+image_alt: A gloved clinician uses a handheld device on a client lying in a med spa treatment room
 published: 2027-01-11
 publish_time: "22:00"
 role: supporting
