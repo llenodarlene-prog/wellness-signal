@@ -66,7 +66,7 @@ Talk to a doctor before using a weighted vest if you have back, joint or balance
 - Choose a vest that sits snugly and spreads weight evenly over your chest and back.
 - Keep your normal posture. Don't lean forward to carry the load.
 - Skip running or jumping in the vest unless you've built up to it.
-- Pair vest walks with strength work. Our [Pilates for men guide](/fitness/pilates-for-men/) covers one low-impact option.
+- Pair vest walks with strength work. Our [Pilates for men guide](/fitness/pilates-for-men/) covers one low-impact option, and the [best adjustable dumbbells](/fitness/best-adjustable-dumbbells/) suit home lifting.
 
 The CDC recommends at least 150 minutes of moderate activity a week and muscle strengthening on 2 days. Our [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/) show how many adults meet that.
 
