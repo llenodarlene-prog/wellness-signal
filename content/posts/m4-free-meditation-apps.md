@@ -206,7 +206,7 @@ Several free nonprofit apps have no commission program, and that has not affecte
 
 If noise or heat is what keeps you awake, two related guides may help: the [best sleep headphones](/mind-sleep/best-sleep-headphones/) for side sleepers, and [Eight Sleep alternatives](/mind-sleep/eight-sleep-alternatives/) for cooling your bed. If you're weighing a sound machine, our [white noise vs brown noise](/mind-sleep/white-noise-vs-brown-noise/) guide covers what the research shows. And if worry about sleeping is the problem, [sleep anxiety](/mind-sleep/sleep-anxiety/) explains why CBT-I is the recommended first treatment.
 
-Meditation is one part of a good night. Our guide on [how to improve deep sleep](/mind-sleep/how-to-improve-deep-sleep/) covers the NIH-backed habits and what sleep trackers can and can't measure.
+Meditation is one part of a good night. Our guide on [how to improve deep sleep](/mind-sleep/how-to-improve-deep-sleep/) covers the NIH-backed habits and what sleep trackers can and can't measure. Before trying supplements, read what the evidence says about [magnesium for sleep](/mind-sleep/magnesium-for-sleep/) and [melatonin dosage](/mind-sleep/melatonin-dosage/).
 
 ## FAQs About Free Meditation Apps
 
