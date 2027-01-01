@@ -108,7 +108,7 @@ The [Steelcase Leap](https://www.steelcase.com/products/office-chairs/leap/) is 
 5. **Armrests:** low enough that your shoulders relax and your elbows stay near your sides.
 6. **Move:** no chair replaces getting up. Change position and take short breaks through the day.
 
-If you're adding movement to your desk setup, see our guides to [standing desk benefits](/work-wellness/standing-desk-benefits/) and the [best desk exercise equipment](/work-wellness/best-desk-exercise-equipment/). For how many employers offer ergonomic and wellness support, see our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
+If you're adding movement to your desk setup, see our guides to [blue light glasses](/work-wellness/blue-light-glasses/) for screen eye strain and the [best desk exercise equipment](/work-wellness/best-desk-exercise-equipment/). For how many employers offer ergonomic and wellness support, see our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
 
 If you have ongoing back, neck or hip pain, a chair alone may not fix it. Talk to a doctor or physical therapist, and ask your employer whether it offers an ergonomic assessment.
 
