@@ -59,7 +59,7 @@ The authors were clear: "These findings do not indicate that individuals should 
 
 The [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/sunscreen-faqs) suggests a physical (mineral) sunscreen with zinc oxide or titanium dioxide if you have sensitive skin. Mineral filters are less likely to sting, and they're a common choice for rosacea, eczema-prone skin and children.
 
-If your skin barrier is already irritated, a short, fragrance-free formula helps. Our guide to [damaged skin barrier signs](/beauty-aesthetics/damaged-skin-barrier-signs/) explains what to pause and what to keep.
+If your skin barrier is already irritated, a short, fragrance-free formula helps. Our guide to [damaged skin barrier signs](/beauty-aesthetics/damaged-skin-barrier-signs/) explains what to pause and what to keep. For dark spots, pair daily sunscreen with a gentle ingredient such as [niacinamide](/beauty-aesthetics/niacinamide-benefits/).
 
 ## Which Is Better for Deeper Skin Tones?
 
