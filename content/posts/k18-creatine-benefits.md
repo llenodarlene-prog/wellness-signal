@@ -75,7 +75,7 @@ In the Chilibeck meta-analysis, four studies reported stomach issues and two rep
 
 **Hair loss:** one small 2009 study in 20 rugby players reported a rise in DHT, a hormone linked to hair loss, but it didn't measure hair loss and hasn't been replicated. There isn't good evidence that creatine causes baldness.
 
-**Purity:** supplements aren't approved by the FDA before sale. Look for third-party testing such as NSF Certified for Sport or Informed Sport, especially if you compete.
+**Purity:** supplements aren't approved by the FDA before sale. Look for third-party testing such as NSF Certified for Sport or Informed Sport, especially if you compete. Our guide to [third-party tested protein powder](/wellness/third-party-tested-protein-powder/) explains what those seals check.
 
 ## Who Might Benefit
 
