@@ -50,7 +50,7 @@ Connected products can bring customers onto a platform where digital content and
 
 ### Subscriptions Extend the Relationship
 
-Members may continue paying for supported content and services long after the original equipment purchase. Our [fitness statistics by activity and age](/fitness/fitness-statistics-by-activity-and-age/) show how much exercise happens outside gyms, where home equipment competes. Retention therefore influences recurring revenue and the potential value of the original customer acquisition.
+Members may continue paying for supported content and services long after the original equipment purchase. Our [fitness statistics by activity and age](/fitness/fitness-statistics-by-activity-and-age/) show how much exercise happens outside gyms, where home equipment competes. For buyers, our [Peloton alternatives](/fitness/peloton-alternatives/) guide compares two-year costs. Retention therefore influences recurring revenue and the potential value of the original customer acquisition.
 
 ## Why Margins Differ
 

@@ -84,7 +84,7 @@ Use this checklist for each property:
 | Spa treatments as the main event | Either; compare credits | Treatments are often extra at both |
 | Children along | Wellness resort | Many destination spas are adults only |
 
-If you're still deciding where to go, our guide to [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) compares specific properties by program type. For how these trips fit the wider market, see our [wellness tourism](/travel-retreats/wellness-tourism/) outlook.
+If you're still deciding where to go, our guide to [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) compares specific properties by program type. For how these trips fit the wider market, see our [wellness tourism](/travel-retreats/wellness-tourism/) outlook. Flying in? Our [best travel pillows](/travel-retreats/best-travel-pillows/) guide compares neck support.
 
 ## How to Tell Which One a Property Really Is
 
