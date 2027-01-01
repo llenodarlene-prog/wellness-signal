@@ -73,6 +73,9 @@ If you're unsure how much you need, a registered dietitian can help. Our guide t
 
 ## Questions to Ask a Brand
 
+The same questions apply to herbal supplements such as [ashwagandha](/wellness/ashwagandha-benefits/), where product quality varies widely.
+
+
 If a brand's website doesn't answer these, email customer service before you buy:
 
 - Do you test every batch for lead, cadmium, arsenic and mercury?
