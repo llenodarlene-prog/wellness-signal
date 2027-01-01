@@ -51,7 +51,7 @@ This is an editorial comparison based on publicly available descriptions, not a 
 
 *The table shows programme categories, not guaranteed inclusions for specific dates. No affiliate links appear in the table.*
 
-Flying in from another time zone? Our [jet lag FAQ](/faq/travel-retreats/jet-lag/) covers how to adjust faster, and our [best travel pillows](/travel-retreats/best-travel-pillows/) guide compares neck support for the flight.
+Flying in from another time zone? Our [jet lag FAQ](/faq/travel-retreats/jet-lag/) covers how to adjust faster, and our [best travel pillows](/travel-retreats/best-travel-pillows/) guide compares neck support for the flight. Many retreats also offer guided [forest bathing](/travel-retreats/forest-bathing/).
 
 ## 1. Canyon Ranch Tucson, Arizona: Broad Wellness Programming
 
