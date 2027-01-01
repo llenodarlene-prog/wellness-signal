@@ -128,7 +128,7 @@ Medicare covers medical nutrition therapy for diabetes, kidney disease or a rece
 
 ### How Much Does an Online Dietitian Cost Without Insurance?
 
-None of the five services published a standard self-pay price on the pages we read. Ask before booking.
+None of the five services published a standard self-pay price on the pages we read. Ask before booking, and see our [HSA eligible wellness expenses](/wellness/hsa-eligible-wellness-expenses/) guide on paying with pre-tax money.
 
 ### Are Online Dietitians Real Registered Dietitians?
 
