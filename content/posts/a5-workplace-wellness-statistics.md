@@ -62,7 +62,7 @@ An employee completing a screening, attending a class or enrolling in coaching r
 
 A 2019 JAMA trial included 32,974 employees across 160 worksites. Researchers found changes in some self-reported behaviors after 18 months but no statistically significant effects on measured clinical markers, healthcare spending or employment outcomes.
 
-Environmental changes show a similar gap between engagement and outcomes. Seating is part of the same picture; our [best ergonomic office chairs](/work-wellness/best-ergonomic-office-chairs/) guide uses OSHA's checklist, and our review of [blue light glasses](/work-wellness/blue-light-glasses/) covers screen eye strain. Reviews find that [standing desk benefits](/work-wellness/standing-desk-benefits/) are mostly about less sitting rather than more exercise, which is worth knowing before an employer buys [desk exercise equipment](/work-wellness/best-desk-exercise-equipment/) for every workstation.
+Environmental changes show a similar gap between engagement and outcomes. Seating is part of the same picture; our [best ergonomic office chairs](/work-wellness/best-ergonomic-office-chairs/) guide uses OSHA's checklist, and our review of [blue light glasses](/work-wellness/blue-light-glasses/) covers screen eye strain. For time off, see our guide to [mental health days](/work-wellness/mental-health-days/). Reviews find that [standing desk benefits](/work-wellness/standing-desk-benefits/) are mostly about less sitting rather than more exercise, which is worth knowing before an employer buys [desk exercise equipment](/work-wellness/best-desk-exercise-equipment/) for every workstation.
 
 ## Measuring Program Performance
 

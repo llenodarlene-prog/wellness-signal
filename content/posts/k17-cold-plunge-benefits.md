@@ -63,7 +63,7 @@ If you want to try alternating heat and cold, our guide to [contrast therapy](/l
 
 ## Cold Plunging and Workout Recovery
 
-Many athletes use ice baths after training. If your goal is building muscle, timing matters. Some research suggests regular cold immersion right after strength training may blunt muscle growth, because it dampens the inflammation your body uses to adapt. If that's a concern, plunge on rest days or several hours after lifting, or use other recovery tools such as [compression boots](/longevity-recovery/compression-boots-benefits/). If your goal is feeling fresher between competitions, a post-game plunge is a more common choice.
+Many athletes use ice baths after training. If your goal is building muscle, timing matters. Some research suggests regular cold immersion right after strength training may blunt muscle growth, because it dampens the inflammation your body uses to adapt. If that's a concern, plunge on rest days or several hours after lifting, or use other recovery tools such as [foam rolling](/longevity-recovery/foam-rolling-benefits/). If your goal is feeling fresher between competitions, a post-game plunge is a more common choice.
 
 ## Cold Plunge Safety
 
