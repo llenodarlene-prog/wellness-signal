@@ -88,7 +88,7 @@ Most trials didn't track side effects closely, so safety is under-measured. Sudd
 - Don't use it over open wounds.
 - Don't plunge alone, and get out if you feel numb or start shivering hard.
 
-For other recovery tools with a similar evidence picture, see [compression boots benefits](/longevity-recovery/compression-boots-benefits/) and the [best massage guns](/longevity-recovery/best-massage-guns/).
+For other recovery tools with a similar evidence picture, see [cold plunge benefits](/longevity-recovery/cold-plunge-benefits/) and the [best massage guns](/longevity-recovery/best-massage-guns/).
 
 ## What the Studies Didn't Measure
 

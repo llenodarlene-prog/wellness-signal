@@ -85,7 +85,7 @@ Narrative findings suggested improvements in some strength and endurance measure
 
 Resistance training is specifically designed to improve force production through progressive loading. That makes it the more direct choice when maximal strength or muscle hypertrophy is the primary goal.
 
-Pilates may still contribute to muscular endurance, core strength, and functional control, especially for people who enjoy the method enough to train consistently. Evidence in older adults is weaker still: a 2024 review concluded that Pilates could not yet be recommended specifically to improve strength in that group. Guidance on [fitness for older adults](/fitness/fitness-for-older-adults/) includes 2 strength days a week.
+Pilates may still contribute to muscular endurance, core strength, and functional control, especially for people who enjoy the method enough to train consistently. Strength trainers sometimes add supplements; see what the research says about [creatine benefits](/fitness/creatine-benefits/). Evidence in older adults is weaker still: a 2024 review concluded that Pilates could not yet be recommended specifically to improve strength in that group. Guidance on [fitness for older adults](/fitness/fitness-for-older-adults/) includes 2 strength days a week.
 
 ## 4. Bone Health Is a Major Difference
 
