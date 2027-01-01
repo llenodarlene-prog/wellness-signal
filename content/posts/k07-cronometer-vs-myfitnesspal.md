@@ -71,7 +71,7 @@ If you mostly cook at home or eat packaged foods, Cronometer's accuracy is usual
 
 Cronometer's main strength is detail. Its App Store listing says it tracks more than 95 vitamins and minerals, such as iron, vitamin D, magnesium and fiber. That's useful if you follow a vegetarian or vegan diet, are watching a specific nutrient, or are working with a dietitian. MyFitnessPal focuses on calories, macros and a smaller set of nutrients.
 
-If you're tracking nutrients for a medical reason, share the data with a qualified professional. Our guide to [registered dietitian vs nutritionist](/wellness/registered-dietitian-vs-nutritionist/) explains who to see.
+If you're tracking nutrients for a medical reason, share the data with a qualified professional. Many [online dietitian services](/wellness/online-dietitian-services/) bill insurance for video visits.
 
 ## Which Should You Choose?
 

@@ -125,7 +125,7 @@ That depends on state law and the person's credential. Medical nutrition therapy
 
 ### Does Insurance Cover a Nutritionist?
 
-Insurers are more likely to cover visits with an RDN or a licensed nutrition professional. Ask your plan which credentials it covers and whether you need a referral.
+Insurers are more likely to cover visits with an RDN or a licensed nutrition professional. Many [online dietitian services](/wellness/online-dietitian-services/) check your coverage before you book. Ask your plan which credentials it covers and whether you need a referral.
 
 ### How Many Hours of Nutrition Therapy Does Medicare Cover?
 
