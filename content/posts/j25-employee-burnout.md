@@ -8,8 +8,8 @@ primary_keyword: employee burnout
 keywords: employee burnout, employee burnout statistics 2027, burnout at work, Gallup burnout 2026, manager burnout, measuring burnout
 category: work-wellness
 slug: employee-burnout
-image: chart-gallup-burnout-2026-hero
-image_alt: Bar chart of frequent burnout among US workers in Q3 2026: 29% overall, 32% managers, 29% leaders, 27% individual contributors
+image: office-worker-burnout-desk
+image_alt: A tired office worker pinches the bridge of her nose at her laptop, glasses in hand
 published: 2027-01-13
 publish_time: "13:00"
 role: supporting
@@ -68,7 +68,7 @@ When you see a burnout figure, check:
 
 Keep responses confidential.
 
-If you're experiencing ongoing exhaustion, anxiety or low mood, talk to a health professional. For stress data more broadly, see our [stress statistics](/mind-sleep/stress-statistics/). For employer programs, see our guide to [workplace wellness programs](/work-wellness/workplace-wellness-programs/) and our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
+If you're experiencing ongoing exhaustion, anxiety or low mood, talk to a health professional. A short break can help, and most [mental health days](/work-wellness/mental-health-days/) can be taken as ordinary sick leave. Many employers also offer free, confidential counseling through [employee assistance programs](/work-wellness/employee-assistance-programs/). For employer programs, see our guide to [workplace wellness programs](/work-wellness/workplace-wellness-programs/) and our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
 
 ## FAQs
 

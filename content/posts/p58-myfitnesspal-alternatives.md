@@ -89,7 +89,7 @@ Before you move years of data, log the same meals in a new app for a week:
 4. Check the free tier. Did you hit a paywall for anything you need?
 5. Look for export. Can you take your data with you later?
 
-Food tracking isn't right for everyone. If detailed logging makes you anxious, or you have a history of disordered eating, talk with a doctor or registered dietitian first. If you want coaching rather than just a diary, see our [Noom alternatives](/wellness/noom-alternatives/) comparison. For the bigger picture on wellness spending, read our [wellness statistics](/wellness/wellness-statistics-participation-spending/). The [Macro Calculator](/macro-calculator/) can turn a calorie target into grams of protein, carbs and fat.
+Food tracking isn't right for everyone. If detailed logging makes you anxious, or you have a history of disordered eating, talk with a doctor or registered dietitian first. If you're choosing between the two most detailed free options, see [Cronometer vs MyFitnessPal](/wellness/cronometer-vs-myfitnesspal/). If you want coaching rather than just a diary, see our [Noom alternatives](/wellness/noom-alternatives/) comparison. For the bigger picture on wellness spending, read our [wellness statistics](/wellness/wellness-statistics-participation-spending/). The [Macro Calculator](/macro-calculator/) can turn a calorie target into grams of protein, carbs and fat.
 
 ## FAQs
 

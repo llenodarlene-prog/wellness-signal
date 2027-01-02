@@ -230,7 +230,7 @@ Start with the habit you want the app to make easier. Then compare the apps that
 | Compare mood with symptoms and habits | Bearable |
 | Keep a guided private journal | stoic. |
 
-You don't need the app with the most features. A narrow tool that fits an existing habit is easier to keep using than an all-in-one platform that asks for more attention than it gives back. If screen time itself is part of the problem, our [digital wellbeing apps comparison](/mind-sleep/digital-wellbeing-apps/) covers app blockers and focus tools.
+You don't need the app with the most features. A narrow tool that fits an existing habit is easier to keep using than an all-in-one platform that asks for more attention than it gives back. If screen time itself is part of the problem, our [digital wellbeing apps comparison](/mind-sleep/digital-wellbeing-apps/) covers app blockers and focus tools. For a no-app option, try [box breathing](/mind-sleep/box-breathing/).
 
 ## What to Check Before Sharing Sensitive Information
 

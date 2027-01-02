@@ -143,7 +143,7 @@ For a traditional sauna, Harvard Health discusses a general maximum of 15–20 m
 
 ## 8. Cost, Maintenance and Home Installation
 
-A gym member comparing existing facilities might only need to decide which environment feels better, and many [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) offer both. A homeowner or wellness operator faces additional questions about space, building services, moisture management, cleaning and professional installation. Bathhouses that combine both are part of the growing market for [thermal springs](/longevity-recovery/thermal-springs/) and social bathing. Heat bathing is a low-cost habit compared with the memberships sold by [longevity clinics](/longevity-recovery/longevity-clinics/).
+A gym member comparing existing facilities might only need to decide which environment feels better, and many [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) offer both. A homeowner or wellness operator faces additional questions about space, building services, moisture management, cleaning and professional installation. Bathhouses that combine both are part of the growing market for [thermal springs](/longevity-recovery/thermal-springs/), and many pair heat with cold in [contrast therapy](/longevity-recovery/contrast-therapy/) and social bathing. Heat bathing is a low-cost habit compared with the memberships sold by [longevity clinics](/longevity-recovery/longevity-clinics/).
 
 Traditional saunas and steam rooms have different infrastructure requirements, so an advertised equipment price is not an all-in installation cost. Electricity, waterproofing, ventilation, plumbing, cleaning and local codes may all affect the final investment.
 
@@ -167,7 +167,7 @@ Do not choose either solely because a venue promises detoxification, rapid fat l
 
 Heat is one recovery tool among several. For tracking how you recover, compare [Oura Ring alternatives](/longevity-recovery/oura-ring-alternatives/) and [WHOOP alternatives](/longevity-recovery/whoop-alternatives/). For light-based therapy, see our guide to the [best red light therapy devices](/longevity-recovery/best-red-light-therapy-devices/).
 
-Wondering about timing? Read what research says about using a [sauna before bed](/longevity-recovery/sauna-before-bed/). For other recovery tools, see our guides to [compression boots benefits](/longevity-recovery/compression-boots-benefits/) and [heart rate variability by age](/longevity-recovery/heart-rate-variability-by-age/).
+Wondering about timing? Read what research says about using a [sauna before bed](/longevity-recovery/sauna-before-bed/). Other recovery tools, from the [best massage guns](/longevity-recovery/best-massage-guns/), [compression boots benefits](/longevity-recovery/compression-boots-benefits/), [cold plunge benefits](/longevity-recovery/cold-plunge-benefits/), [foam rolling benefits](/longevity-recovery/foam-rolling-benefits/) and [heart rate variability by age](/longevity-recovery/heart-rate-variability-by-age/) tracking, each have their own, often smaller, evidence base.
 
 ## FAQs
 

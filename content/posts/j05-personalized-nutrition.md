@@ -78,7 +78,7 @@ For some people, structured coaching without a proprietary test gives most of th
 
 Don't base medical decisions, such as medication changes, on a consumer wellness score. If you have diabetes or another condition, talk with your doctor or a registered dietitian.
 
-For everyday food choices, our [functional food trends](/wellness/functional-food-trends/) guide and [wellness statistics](/wellness/wellness-statistics-participation-spending/) give useful context.
+Before paying for a plan, check who will design it, since a [registered dietitian vs nutritionist](/wellness/registered-dietitian-vs-nutritionist/) may have very different training. For everyday food choices, our [functional food trends](/wellness/functional-food-trends/) guide and [wellness statistics](/wellness/wellness-statistics-participation-spending/) give useful context.
 
 ## FAQs
 

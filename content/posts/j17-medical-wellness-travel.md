@@ -69,7 +69,7 @@ High-end retreats often promise privacy and personalization. Turn those promises
 
 Compare packages on the same length and season, and list what each actually includes: meals, sessions, transfers, taxes and service charges. Five included treatments aren't worth much if two fall on travel days.
 
-For destinations and retreat formats, see our [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) guide. For the size of the market, see our [wellness tourism](/travel-retreats/wellness-tourism/) overview, based on [GWI's 2026 figures](https://globalwellnessinstitute.org/press-room/press-releases/global-wellness-economy-monitor-2026/).
+For destinations and retreat formats, see our [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) guide. If you don't need medical services, a [destination spa vs wellness resort](/travel-retreats/destination-spa-vs-wellness-resort/) comparison may suit you better. For the size of the market, see our [wellness tourism](/travel-retreats/wellness-tourism/) overview, based on [GWI's 2026 figures](https://globalwellnessinstitute.org/press-room/press-releases/global-wellness-economy-monitor-2026/).
 
 ## FAQs
 

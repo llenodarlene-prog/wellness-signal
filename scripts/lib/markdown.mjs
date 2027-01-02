@@ -137,6 +137,10 @@ export const renderBlock = (block, charts = {}, calcs = {}) => {
     if (calc) return renderCalculator(calcs[calc[1]], calc[1]);
     // {{sponsored}} on its own line: visible label under a paid listing's heading.
     if (block.text === '{{sponsored}}') return '<p class="sponsored-label">Sponsored</p>';
+    // {{carousel: label}} ... {{/carousel}} on their own lines: swipeable row of screenshots (no script).
+    const carousel = block.text.match(/^\{\{carousel: ([^}]+)\}\}$/);
+    if (carousel) return `<div class="post-carousel" role="region" aria-label="${carousel[1].replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`)}" tabindex="0">`;
+    if (block.text === '{{/carousel}}') return '</div>';
   }
   switch (block.type) {
     case 'h': return `<h${block.level}>${inline(block.text)}</h${block.level}>`;

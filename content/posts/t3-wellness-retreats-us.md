@@ -51,7 +51,7 @@ This is an editorial comparison based on publicly available descriptions, not a 
 
 *The table shows programme categories, not guaranteed inclusions for specific dates. No affiliate links appear in the table.*
 
-Flying in from another time zone? Our [jet lag FAQ](/faq/travel-retreats/jet-lag/) covers how to adjust faster.
+Flying in from another time zone? Our [jet lag FAQ](/faq/travel-retreats/jet-lag/) covers how to adjust faster, and the right design among the [best travel pillows](/travel-retreats/best-travel-pillows/) depends on how your head drops. Many retreats also offer guided [forest bathing](/travel-retreats/forest-bathing/).
 
 ## 1. Canyon Ranch Tucson, Arizona: Broad Wellness Programming
 
@@ -65,7 +65,7 @@ The wide activity schedule makes the property a reasonable option for travelers 
 
 ### What to Check Before Booking
 
-Canyon Ranch's descriptions of Stay Your Way, Personal Discovery and designed experiences do not mean every spa treatment or professional consultation comes free with every room. Check the chosen package's service credit, any extra sessions, the daily schedule and the cancellation deadline before assessing the overall price. If heat facilities matter to you, our [sauna vs steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/) comparison explains how the two differ.
+Canyon Ranch's descriptions of Stay Your Way, Personal Discovery and designed experiences do not mean every spa treatment or professional consultation comes free with every room. Check the chosen package's service credit, any extra sessions, the daily schedule and the cancellation deadline before assessing the overall price. Our [destination spa vs wellness resort](/travel-retreats/destination-spa-vs-wellness-resort/) guide shows how to compare inclusive rates. If heat facilities matter to you, our [sauna vs steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/) comparison explains how the two differ.
 
 Official provider: [Canyon Ranch Tucson](https://www.canyonranch.com/tucson).
 

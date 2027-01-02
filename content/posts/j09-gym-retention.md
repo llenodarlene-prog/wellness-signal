@@ -79,7 +79,7 @@ To know whether it worked:
 
 A retained membership also isn't the same as fitness progress. Measure those separately.
 
-For US membership totals, see our [US gym industry](/fitness/us-gym-industry/) outlook and [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/).
+For US membership totals, see our [US gym industry](/fitness/us-gym-industry/) outlook and [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/). New members who start with easy, sustainable cardio, such as [zone 2 training](/fitness/zone-2-training/), may find a routine easier to keep.
 
 ## FAQs
 
