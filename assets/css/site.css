@@ -924,3 +924,10 @@ table { width: 100%; border-collapse: collapse; }
 .calc .recipe-qty input[type=number] { flex: 0 0 76px; width: 76px; min-height: 40px; padding: 6px 8px; border: 1px solid #d8d8d8; border-radius: 10px; font-size: 16px; }
 .calc .recipe-qty select { flex: 1 1 auto; width: auto; min-height: 40px; padding: 6px 8px; border: 1px solid #d8d8d8; border-radius: 10px; font-size: 15px; }
 .sponsored-label { display: inline-block; margin: 4px 0 14px; padding: 3px 10px; border-radius: 999px; background: var(--ws-sage-soft); color: var(--ws-ink, #123f2f); font-size: 13px; font-weight: 600; letter-spacing: .02em; }
+
+/* Screenshot carousel: swipe or scroll sideways; each shot snaps into place. */
+.post-carousel { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 12px; margin: 22px 0 26px; -webkit-overflow-scrolling: touch; }
+.post-carousel:focus-visible { outline: 2px solid var(--ws-sage-soft); outline-offset: 4px; }
+.post-carousel .post-shot, .post-carousel .post-shot.is-portrait { flex: 0 0 min(260px, 78%); margin: 0; scroll-snap-align: start; text-align: left; }
+.post-carousel .post-shot.is-portrait img { width: 100%; }
+.post-carousel .post-shot figcaption { text-align: left; }

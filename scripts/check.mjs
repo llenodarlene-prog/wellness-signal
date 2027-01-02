@@ -62,6 +62,10 @@ for (const f of ['dist/mcp/index.php', 'dist/mcp/calculators.php', 'dist/mcp/ser
     if ((fitbod.match(/rel="sponsored noopener"/g) || []).length !== 1) throw new Error('fitbod alternatives: exactly one sponsored link expected');
     if (!/<details id="[^"]+"[^>]*>\s*<summary[^>]*>[^<]*What Is Polaris Health\?/.test(fitbod)) throw new Error('fitbod alternatives: Polaris FAQ must render as a visible accordion');
     if (title.includes('Polaris')) throw new Error('fitbod alternatives: title changed unexpectedly');
+    const carousel = (fitbod.match(/<div class="post-carousel"[^>]*>([\s\S]*?)<\/div>\s*<p/) || [])[1];
+    if (!carousel || !/role="region" aria-label="[^"]+" tabindex="0"/.test(fitbod)) throw new Error('fitbod alternatives: screenshot carousel missing or not keyboard-scrollable');
+    const shots = [...carousel.matchAll(/<figure class="post-shot[^"]*">[\s\S]*?<\/figure>/g)].map(m => m[0]);
+    if (shots.length !== 4 || shots.some(f => !/alt="[^"]{20,}"/.test(f) || !f.includes('Sponsored.</figcaption>'))) throw new Error('fitbod alternatives: each carousel screenshot needs alt text and a Sponsored caption');
   }
   for (const [path, brand, href] of [['/fitness/workout-planner-apps/', 'Gym Life', 'https://gymlifeapp.com'], ['/fitness/fitbod-alternatives/', 'Polaris Health', 'https://polarishealth.ai/']]) {
     const html = await read(path);
