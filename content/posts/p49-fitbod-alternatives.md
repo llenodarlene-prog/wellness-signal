@@ -83,7 +83,17 @@ Pro adds the parts that overlap most with Fitbod: a plan and workout generator, 
 
 {{sponsored}}
 
-![Polaris Health demo showing a one-arm row logged set by set for each side, with a rest timer](shot-polaris-health-demo "Image: Polaris Health set log with demo data, from Polaris Health, captured December 2026. Sponsored.")
+{{carousel: Polaris Health screenshots}}
+
+![Polaris Health effort prompt asking how hard the last set was, with RPE buttons from 6 to 10 and reps left for each](shot-polaris-health-rate-effort "Screenshot: Polaris Health app, rating effort after a set, with sample data. Supplied by Polaris Health, January 2027. Sponsored.")
+
+![Polaris Health Today screen showing calories, protein and fiber against daily targets above a training card with minutes left for an upper-body session](shot-polaris-health-food-and-training-today "Screenshot: Polaris Health app, Today screen with food and training, with sample data. Supplied by Polaris Health, January 2027. Sponsored.")
+
+![Polaris Health Coach chat logging chicken breast and jasmine rice, then showing the day's calorie and protein totals](shot-polaris-health-log-food-with-coach "Screenshot: Polaris Health app, logging food with Coach, with sample data. Supplied by Polaris Health, January 2027. Sponsored.")
+
+![Polaris Health set logger for a dumbbell bench press, with last time's weight and reps beside each set and a Done button](shot-polaris-health-log-each-set "Screenshot: Polaris Health app, logging each set, with sample data. Supplied by Polaris Health, January 2027. Sponsored.")
+
+{{/carousel}}
 
 Polaris Health is an AI accountability coach for training and food. It's the only alternative in this guide that plans workouts and tracks meals in the same place, which is the main reason to consider it over a plain logger.
 
@@ -91,9 +101,9 @@ Polaris Health is an AI accountability coach for training and food. It's the onl
 
 **Food tracking.** You can add a photo of a plate, a menu or a nutrition label, or describe what you ate in your own words. Coach estimates the foods, portions and nutrition values, and you confirm them before they're logged. You can also scan a packaged food's barcode, check the entry and log it. Calories, protein, fiber, fat and carbs then add up against the targets Coach set for your goal.
 
-**Accountability.** The same Coach sees both your training and your meals. It follows up on your daily goals and the commitments you set, so you're not switching between a workout app and a food app.
+**Accountability.** The same Coach sees both your training and your meals, so you don't need a separate workout app and nutrition app. Each morning, Coach sets out a plan for the day, remembers what you said you'd do and asks how it went.
 
-**Price and availability.** Polaris lists a 21-day free trial with no card required. After the trial, Coach and Training need a subscription, while the Today screen, your health data, settings and everything you've logged stay free. The standard price is $29.99 a month or $299.99 a year. The first 250 new paying members get a founding price of $19.99 a month or $149.99 a year, kept while they stay subscribed; it ends once those places are filled. Polaris is on Google Play for Android 14 or newer, and on the web as a US pilot for adults 18 and older who sign in with Google. An iPhone version is offered through the Polaris website, but we couldn't confirm a public US App Store listing when we checked in January 2027. [Explore Polaris Health](https://polarishealth.ai/){sponsored}
+**Price and availability.** Polaris lists a 21-day free trial with no card required. After the trial, Coach and Training need a subscription, while the Today screen, your health data, settings and everything you've logged stay free. The standard price is $29.99 a month or $299.99 a year. The first 250 new paying members get a founding price of $19.99 a month or $149.99 a year, kept while they stay subscribed; it ends once those places are filled. Polaris is on Google Play for Android 14 or newer, and on the web as a US pilot for adults 18 and older who sign in with Google. In January 2027, Polaris said its iPhone app was in Apple's review and not yet on the App Store; until it is, US iPhone users can start on the web. [Explore Polaris Health](https://polarishealth.ai/){sponsored}
 
 **Choose Polaris Health if** you want training and nutrition coaching in one app. If you only track sets, a simpler, cheaper logger such as Hevy or Strong may suit you better.
 
