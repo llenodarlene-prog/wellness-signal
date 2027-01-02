@@ -123,6 +123,18 @@ See an eye doctor promptly if you have:
 - Headaches that don't improve with breaks.
 - Flashes, floaters or a curtain over your vision. Seek urgent care for these.
 
+## A Before-You-Buy Checklist
+
+If you're still tempted to buy blue light glasses, run through these steps first. Most cost nothing.
+
+1. **Get an eye exam.** An outdated prescription or uncorrected vision is a common cause of strain. Computer glasses set for screen distance can help some people, with or without a blue light coating.
+2. **Try the 20-20-20 rule for two weeks.** Every 20 minutes, look at something 20 feet away for 20 seconds.
+3. **Adjust your screen.** Place it about an arm's length away, slightly below eye level, and reduce glare from windows or overhead lights.
+4. **Blink and lubricate.** If your eyes feel dry, ask a pharmacist or eye doctor about artificial tears.
+5. **Dim screens at night.** Use night mode and stop screen use an hour or two before bed if sleep is the concern.
+
+If your eyes still hurt after these changes, see an eye doctor before spending money on special lenses. Persistent pain, blurred vision or headaches need an exam, not a coating.
+
 ## FAQs
 
 ### Do Blue Light Glasses Work?

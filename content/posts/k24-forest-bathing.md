@@ -109,6 +109,19 @@ If you have depression or anxiety, forest time can be a helpful addition, but it
 
 No forest nearby? Research has focused on forests, but you can still practice the same mindful attention in a city park, a tree-lined street or a garden. Even a short, regular walk in green space is a reasonable place to start.
 
+## A One-Hour Session Plan
+
+You don't need a guide to try forest bathing. A simple hour in a park or wooded trail might look like this:
+
+- **First 10 minutes:** walk slowly and put your phone on silent or airplane mode. Leave fitness trackers out of it; this isn't a workout.
+- **Next 20 minutes:** stop several times to use one sense at a time. Listen for birds or wind, touch bark or leaves, and notice smells after rain.
+- **Next 20 minutes:** find a spot to sit. Watch how light moves through the trees or how branches shift in the breeze.
+- **Last 10 minutes:** walk back slowly and notice how you feel compared with when you arrived.
+
+Check trail rules, weather and daylight before you go, and tell someone where you'll be if the area is remote. Wear long sleeves and check for ticks afterward in areas where they're common.
+
+Try it a few times before judging it. Most studies measured short visits, so the main question is simple: do you feel calmer afterward?
+
 ## FAQs
 
 ### What Is Forest Bathing?

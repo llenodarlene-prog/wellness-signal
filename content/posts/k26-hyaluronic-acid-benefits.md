@@ -126,6 +126,18 @@ Introduce one new product at a time, a week or two apart, so you can tell what's
 - **Skip heavy fragrance** if your skin is sensitive.
 - **Don't pay for percentages alone.** The 2011 trial used 0.1%. Higher isn't necessarily better.
 
+## A Four-Week Hydration Trial
+
+Hyaluronic acid works on the surface, so its effects show up fairly quickly and fade if you stop. A simple way to test it:
+
+1. **Week 0:** note how your skin feels by midday. Is it tight, flaky or comfortable?
+2. **Weeks 1 to 4:** apply a few drops to damp skin after cleansing, morning and night. Follow with moisturizer to hold the water in, and sunscreen in the morning.
+3. **Week 4:** compare. If tightness and flaking have eased, it's doing its job.
+
+Keep everything else the same during the trial, so you can tell whether the serum made the difference. If your skin feels drier or stings, try applying it to damp skin only, or use a richer moisturizer over it.
+
+In a dry climate or heated room, HA can feel less effective, because there's less moisture in the air for it to hold. A humidifier at night may help. If dryness comes with itching, cracking or a rash, see a doctor, since that may be eczema or another condition that needs treatment.
+
 ## FAQs
 
 ### What Does Hyaluronic Acid Do for Skin?

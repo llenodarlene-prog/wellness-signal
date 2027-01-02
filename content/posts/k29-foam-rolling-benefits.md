@@ -124,6 +124,18 @@ Stop if you feel numbness, tingling or sharp pain.
 - It won't fix an injury. Persistent pain needs assessment.
 - It doesn't replace sleep, nutrition and sensible training loads for recovery.
 
+## A Simple Post-Workout Routine
+
+Research suggests foam rolling may slightly reduce soreness after exercise, so a short routine afterward is a reasonable place to use it:
+
+1. **Calves:** sit with the roller under one calf, lift your hips and roll slowly from ankle to knee for 30 to 60 seconds. Switch legs.
+2. **Quadriceps:** lie face down with the roller under your thighs and roll from hip to just above the knee.
+3. **Hamstrings:** sit with the roller under the back of your thighs and roll from knee to buttock.
+4. **Upper back:** lie on your back with the roller under your shoulder blades, support your head and roll gently. Avoid rolling the lower back directly.
+5. **Glutes:** sit on the roller, cross one ankle over the opposite knee and lean into that side.
+
+Move slowly and keep pressure at a level that feels like firm massage, not sharp pain. Skip areas with bruises, swelling or recent injury. The whole routine takes about five minutes, and any recovery benefit is likely small, so treat it as an addition to sleep, rest days and sensible training loads, not a replacement.
+
 ## FAQs
 
 ### What Are the Benefits of Foam Rolling?

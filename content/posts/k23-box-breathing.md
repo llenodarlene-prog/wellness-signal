@@ -121,6 +121,18 @@ If you're in crisis in the US, call or text 988 to reach the Suicide & Crisis Li
 3. **Keep it consistent.** In the trial, benefits grew over the month.
 4. **Track how you feel** before and after, on a 0 to 10 stress scale.
 
+## A Five-Minute Practice Plan
+
+A short routine makes box breathing easier to remember when you actually need it:
+
+- **Minute 1:** sit upright with both feet on the floor. Breathe normally and notice your breath.
+- **Minutes 2 to 4:** breathe in for 4 counts, hold for 4, breathe out for 4 and hold for 4. If the holds feel uncomfortable, shorten every step to 3 counts.
+- **Minute 5:** return to normal breathing and notice how you feel.
+
+Practice once a day when you're calm, such as after brushing your teeth or before opening email. Once the pattern feels automatic, use it before a stressful call, during a commute or when you can't fall asleep.
+
+Keep a simple log for two weeks: rate your stress from 1 to 10 before and after each session. It won't prove the technique works, but it shows whether it helps you. If dizziness or tingling appears, stop and breathe normally; lighter, slower breathing usually settles it.
+
 ## FAQs
 
 ### What Is Box Breathing?

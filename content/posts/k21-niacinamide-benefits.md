@@ -106,6 +106,19 @@ Topical niacinamide is generally well tolerated. Some people get redness, stingi
 
 If you're thinking about in-clinic options for dark spots, the credential checks for [how to choose a Botox injector](/beauty-aesthetics/how-to-choose-a-botox-injector/) apply to any aesthetic provider.
 
+## A Sample Eight-Week Trial
+
+Dark spots and uneven tone fade slowly, so judge niacinamide over weeks, not days. A simple plan:
+
+1. **Week 0:** take a photo in daylight, in the same spot, without makeup.
+2. **Weeks 1 to 2:** apply a low-strength serum once a day, after cleansing and before moisturizer. Use sunscreen every morning.
+3. **Weeks 3 to 8:** if your skin is comfortable, move to twice a day. Don't add another new active at the same time, or you won't know what caused a reaction.
+4. **Week 8:** take a second photo in the same light and compare.
+
+If you see no change after eight weeks, a higher percentage isn't automatically the answer, since stronger products can irritate. Consider asking a dermatologist about other options. If stinging, redness or flaking appears, cut back to once every other day or stop.
+
+Daily sunscreen matters more than any serum here. Without it, new sun exposure can darken spots faster than niacinamide can fade them.
+
 ## FAQs
 
 ### What Does Niacinamide Do for Skin?

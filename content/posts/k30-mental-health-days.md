@@ -111,6 +111,18 @@ Eligibility rules apply, and details depend on your situation. Talk to HR or an 
 
 Access and use both vary, according to [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
 
+## A Script for Asking
+
+Many workers worry about what to say. You usually don't need to give medical details. A short, factual message often works:
+
+- **By email or chat:** "I'm not feeling well today and need to take a sick day. I'll check messages tomorrow morning. [Colleague] can cover anything urgent."
+- **If your employer requires a reason:** "I'm taking a sick day for a health reason." Check your policy first, since rules on notice and documentation vary.
+- **If you want to be open:** "I'm taking a mental health day to rest and come back focused." Only share this if you feel safe doing so.
+
+Before you send the message, check that any urgent deadlines are covered. Set an out-of-office reply and turn off work notifications for the day.
+
+If you find you need these days often, that's useful information. Frequent stress days can be an early sign of burnout or a health condition, and a doctor, therapist or employee assistance program can help you work out the next step.
+
 ## FAQs
 
 ### What Is a Mental Health Day?

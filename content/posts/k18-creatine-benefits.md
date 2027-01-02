@@ -100,6 +100,14 @@ It's less useful for endurance-only training, and it won't build muscle without 
 
 Creatine only helps if you train consistently. At home, [adjustable dumbbells](/fitness/best-adjustable-dumbbells/) cover most strength exercises in a small space. If you're choosing a training style, see [Pilates vs strength training](/fitness/pilates-vs-strength-training/). Protein matters too: most strength trials pair creatine with a normal diet, not a special one. Strength training rates fall with age in national [fitness statistics by activity and age](/fitness/fitness-statistics-by-activity-and-age/).
 
+## A Simple Way to Decide
+
+Ask three questions before buying a tub. First, are you lifting at least twice a week? The trials paired creatine with resistance training, so without the training there's little to gain. Second, do you have kidney disease or take medicines that affect the kidneys? If so, talk to a doctor first. Third, can you find a product with a third-party seal? Supplements aren't approved by the FDA before they're sold, so an independent check on contents matters.
+
+If the answers point to yes, yes-cleared and yes, a plain creatine monohydrate powder is the form most studies used. Take it daily with a meal, and keep training notes for eight to twelve weeks. Compare your lifts at the start and the end rather than relying on how you feel, since early weight gain is often water.
+
+Stop and check with a clinician if you notice swelling, reduced urination or stomach problems that don't settle.
+
 ## FAQs
 
 ### What Are the Benefits of Creatine?

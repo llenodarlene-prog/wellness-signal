@@ -104,6 +104,18 @@ If you're concerned about lead exposure, a doctor can order a blood lead test.
 
 Supplements are a large slice of US [wellness spending](/wellness/wellness-statistics-participation-spending/).
 
+## Reading a Certificate of Analysis
+
+If a brand publishes a certificate of analysis (COA), a few checks make it useful:
+
+- **Match the batch.** The lot or batch number on the COA should match your tub.
+- **Check the lab.** It should name an independent, accredited lab, not just the brand.
+- **Look at the date.** A COA from several years ago may not reflect current sourcing.
+- **Find the units.** Heavy metals are often listed in parts per million or micrograms per serving. Make sure you're comparing the same units across products.
+- **Check what's missing.** A COA that lists protein and calories but no metals doesn't answer the lead question.
+
+A missing or vague COA doesn't prove a product is unsafe, but a clear one gives you more to go on than a seal alone.
+
 ## FAQs
 
 ### What Does Third-Party Tested Mean for Protein Powder?

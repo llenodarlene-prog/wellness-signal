@@ -127,6 +127,18 @@ If you have a medical condition, a registered dietitian can help build a plan th
 
 Our [Noom alternatives](/wellness/noom-alternatives/) guide compares coaching apps, and our [wellness statistics](/wellness/wellness-statistics-participation-spending/) show how many Americans use diet and wellness programs.
 
+## Common Mistakes to Avoid
+
+Intermittent fasting works about as well as standard calorie cutting in trials, so the outcome depends on what happens in the eating window. These are the most common ways it goes wrong:
+
+- **Overeating when the window opens.** A large, rushed meal can cancel out the hours without food. Start with protein and vegetables, and eat slowly.
+- **Skipping fluids.** Water, plain tea and black coffee are usually fine during the fast. Dehydration can feel like hunger or cause headaches.
+- **Starting too strict.** Jumping straight to long fasts makes it harder to stick with. Begin with a 12-hour overnight fast and extend slowly.
+- **Ignoring medicines.** People on insulin or other glucose-lowering drugs can have dangerous lows. Talk to a doctor before changing meal timing.
+- **Dropping exercise.** Fasting doesn't replace activity. Keep strength training to protect muscle while losing weight.
+
+If fasting leads to bingeing, constant thoughts about food or anxiety around meals, stop and talk with a doctor or registered dietitian. A regular meal pattern may suit you better.
+
 ## FAQs
 
 ### What Is Intermittent Fasting?

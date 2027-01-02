@@ -122,6 +122,18 @@ Many approaches have stronger or safer evidence:
 
 If you're considering supplements for sleep, compare the evidence with other options. For diet-based changes, a registered dietitian can help. Products marketed for stress and sleep are a fast-growing part of [functional food trends](/wellness/functional-food-trends/). Supplements are a large slice of US [wellness spending](/wellness/wellness-statistics-participation-spending/).
 
+## A Safer Way to Approach a Trial
+
+If you and your doctor decide ashwagandha is reasonable to try, a cautious plan keeps the risks small:
+
+1. **Check your medicines first.** Bring the product label to a pharmacist and ask about thyroid, sedative, diabetes, blood pressure and immune-suppressing drugs.
+2. **Pick one product with a third-party seal** and note its extract type and dose.
+3. **Set a start and end date.** NCCIH's safety statement covers up to three months, so plan a shorter trial and a clear stopping point.
+4. **Track one outcome.** Rate your stress or sleep from 1 to 10 each morning for a week before starting, then during the trial.
+5. **Know the warning signs.** Stop and seek care for yellowing skin or eyes, dark urine, unusual tiredness or pain in the upper right abdomen, which can signal liver problems.
+
+If your scores haven't improved by the end date, there's little reason to continue. Therapy, regular exercise and consistent sleep habits have stronger evidence for stress and sleep.
+
 ## FAQs
 
 ### What Are the Benefits of Ashwagandha?
