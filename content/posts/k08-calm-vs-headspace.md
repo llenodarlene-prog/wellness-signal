@@ -68,7 +68,9 @@ If you never want to pay, both are outclassed by fully free apps. Our comparison
 
 **Headspace** is built around structured courses. You start with basics and work through themed series on stress, focus, relationships and more, often led by former Buddhist monk and co-founder Andy Puddicombe. It suits people who want a clear path and a daily habit.
 
-{{carousel: Headspace app screenshots}}
+{{carousel: Calm and Headspace app screenshots}}
+
+![Calm app Home screen with Daily Jay and Daily Calm sessions and Meditation, Sleep and Music shortcuts](shot-calm-home "Screenshot: Calm app, Home screen, January 2027.")
 
 ![Headspace app Today tab with a Start your day suggestion and Favorites and Recent shortcuts](shot-headspace-home "Screenshot: Headspace app, Today tab, January 2027.")
 
