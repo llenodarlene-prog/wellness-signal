@@ -73,7 +73,7 @@ In the Chilibeck meta-analysis, four studies reported stomach issues and two rep
 
 **Kidneys:** creatine raises creatinine, a waste product doctors use to estimate kidney function. That can make a blood test look worse even when your kidneys are fine. Tell your doctor you take creatine before a blood test. If you have kidney disease or take medicines that affect your kidneys, ask a doctor before using it.
 
-**Hair loss:** one small 2009 study in 20 rugby players reported a rise in DHT, a hormone linked to hair loss, but it didn't measure hair loss and hasn't been replicated. There isn't good evidence that creatine causes baldness.
+**Hair loss:** one small [2009 trial in 20 rugby players](https://pubmed.ncbi.nlm.nih.gov/19741313/) found DHT, a hormone linked to hair loss, rose 56% after a week of loading and stayed 40% above baseline during maintenance. It didn't measure hair loss and hasn't been replicated. There isn't good evidence that creatine causes baldness.
 
 **Purity:** supplements aren't approved by the FDA before sale. Look for third-party testing such as NSF Certified for Sport or Informed Sport, especially if you compete. The same seals appear on [third-party tested protein powder](/wellness/third-party-tested-protein-powder/).
 

@@ -44,9 +44,8 @@ Sources: [NPR's report on the Consumer Reports study](https://npr.org/2025/10/16
 
 | Certification | Main focus | Notes |
 |---|---|---|
-| NSF Certified for Sport | Tests for more than 280 substances banned in sport and verifies the label matches contents | Used by many pro sports leagues; includes facility audits |
+| NSF Certified for Sport | Tests each lot for more than 290 substances banned in sport and verifies the label matches contents | Used by many pro sports leagues; includes facility audits |
 | Informed Sport | Tests every batch for banned substances | Certified batches can be looked up by batch number |
-| Informed Choice | Tests regular samples for banned substances | Less frequent testing than Informed Sport |
 | USP Verified | Checks that ingredients match the label, with no harmful levels of specified contaminants | More common on vitamins than protein powders |
 | Clean Label Project certification | Screens for heavy metals and other contaminants | A nonprofit certification; criteria set by the group |
 
@@ -125,7 +124,7 @@ In CR's testing, dairy-based powders averaged much lower lead than plant-based o
 
 ### What Is NSF Certified for Sport?
 
-A program that tests supplements for more than 280 banned substances and confirms the label matches the contents.
+A program that tests supplements for more than 290 banned substances and confirms the label matches the contents.
 
 ### Does NSF Certification Mean No Heavy Metals?
 

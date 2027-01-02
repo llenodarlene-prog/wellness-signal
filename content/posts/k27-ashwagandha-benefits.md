@@ -69,9 +69,10 @@ LiverTox advises avoiding ashwagandha if you have cirrhosis or advanced chronic 
 Talk to a doctor or pharmacist before taking it, and generally avoid it, if you:
 
 - **Have liver disease** or a history of liver problems.
-- **Are pregnant or breastfeeding.** NCCIH says it may be unsafe in pregnancy.
+- **Are pregnant or breastfeeding.** NCCIH says to avoid it during pregnancy and not to use it while breastfeeding.
 - **Have a thyroid condition** or take thyroid medicine, because ashwagandha may affect thyroid hormone levels.
 - **Take sedatives, sleep medicines or anti-anxiety drugs**, since it may add to drowsiness.
+- **Take immunosuppressants, diabetes or blood pressure medicines, or anti-seizure drugs.** NCCIH lists these among possible interactions.
 - **Have an autoimmune condition** or take immune-suppressing medicines.
 - **Are scheduled for surgery.**
 - **Have prostate cancer** that's hormone-sensitive, because it may affect testosterone.

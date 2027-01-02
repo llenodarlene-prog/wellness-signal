@@ -28,7 +28,7 @@ Research links it to short-term stress relief. A 2019 review found lower cortiso
 |---|---|---|
 | [Antonelli et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31001682/) | 22 in the review, 8 in the meta-analysis | Lower cortisol after forest exposure in nearly all studies; the authors say the effect is short-term and expectations may contribute |
 | [Ideno et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28814305/) | 20 trials, 732 participants | Lower systolic and diastolic blood pressure after forest exposure, from a small and varied evidence base |
-| Yi et al., 2022 (meta-analysis cited in later reviews) | Randomized controlled trials only | No significant effect on blood pressure, but a significant reduction in depression |
+| [Yi et al., 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9518146/) | 8 randomized trials in the meta-analysis | No significant effect on blood pressure, but a significant reduction in depression |
 
 **What this means:** forest time seems to help people feel less stressed and less low, at least in the short term. The bigger physical claims, such as lasting blood pressure changes, aren't settled. Many studies were small, short and done in Japan, China and South Korea, so results may not apply everywhere.
 

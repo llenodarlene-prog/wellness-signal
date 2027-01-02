@@ -94,7 +94,7 @@ Some US states have passed laws allowing students to take excused absences for m
 
 If you need more than a day or two, federal law may help:
 
-- **The Family and Medical Leave Act (FMLA)** gives eligible employees at covered employers up to 12 weeks of unpaid, job-protected leave a year for a serious health condition, which can include mental health conditions.
+- **The Family and Medical Leave Act (FMLA)** gives eligible employees at covered employers up to 12 workweeks of unpaid, job-protected leave in a 12-month period for a serious health condition, which can include mental health conditions. You generally need 12 months with the employer and 1,250 hours worked in the past year.
 - **The Americans with Disabilities Act (ADA)** may require employers to provide reasonable accommodations, such as schedule changes, for qualifying conditions.
 
 Eligibility rules apply, and details depend on your situation. Talk to HR or an employment lawyer for specifics.

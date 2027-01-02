@@ -33,7 +33,7 @@ Niacinamide, also called nicotinamide, is a form of vitamin B3. In skincare, it'
 | [Bissett et al., 2005](https://pubmed.ncbi.nlm.nih.gov/16029679/) | 50 women aged 40 to 60 | 5% niacinamide vs the same product without it, one on each side of the face, for 12 weeks | Less visible fine lines, wrinkles, dark spots, red blotchiness and sallowness; improved elasticity |
 | [Hakozaki et al., 2002](https://academic.oup.com/bjd/article/147/1/20/6628642) | 18 Japanese women with hyperpigmentation | 5% niacinamide moisturizer vs plain moisturizer | Less hyperpigmentation and lighter skin after 4 weeks |
 
-Both studies were small and associated with Procter & Gamble, which makes niacinamide skincare. Neither has been widely replicated by independent teams. Later trials tested niacinamide combined with other ingredients, so they don't show what niacinamide does on its own.
+Both studies were small, and their authors included Procter & Gamble scientists; the company makes niacinamide skincare. Neither has been widely replicated by independent teams. Later trials tested niacinamide combined with other ingredients, so they don't show what niacinamide does on its own.
 
 **How it may work:** lab work in the 2002 study suggested niacinamide reduces the transfer of pigment from the cells that make it to the surface skin cells. That would explain its effect on dark spots, but lab findings don't guarantee how much you'll see in the mirror.
 
