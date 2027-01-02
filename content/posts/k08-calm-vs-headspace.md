@@ -82,6 +82,8 @@ If you never want to pay, both are outclassed by fully free apps. Our comparison
 
 This is where Calm stands out. Its App Store listing advertises more than 100 exclusive Sleep Stories, bedtime audio read by narrators, alongside sleep music and soundscapes. Headspace offers Sleepcasts, which are long, ambient audio stories, plus wind-down exercises and a "Nighttime SOS" section for when you wake in the night.
 
+![Calm app Sleep Story player for Dreaming With Frida, with narrator and author credits](shot-calm-sleep-story "Screenshot: Calm app, Sleep Story player, January 2027.")
+
 If sleep audio is your main goal, compare more options in our guide to [meditation apps for sleep](/mind-sleep/meditation-apps-for-sleep-compared/). These apps can help you relax, but they aren't treatment for insomnia. If poor sleep lasts for weeks, talk to a doctor.
 
 ## Coaching, Therapy and AI Features

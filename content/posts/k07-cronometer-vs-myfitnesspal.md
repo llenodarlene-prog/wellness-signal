@@ -42,7 +42,13 @@ Prices and features are from each company's site and the US App Store, checked D
 
 **Cronometer Basic.** The [Cronometer Gold page](https://cronometer.com/gold/) lists these as free: the barcode scanner, syncing with apps and devices (all integrations except its ChatGPT plugin), custom macro targets, custom foods and recipes, and 7-day reports and charts. The database has more than a million foods that are lab-analyzed or verified.
 
+{{carousel: MyFitnessPal screenshots}}
+
+![MyFitnessPal Diary screen with calorie goal, food, exercise and remaining calories, plus logged breakfast and lunch](shot-myfitnesspal-diary "Screenshot: MyFitnessPal app, Diary screen, January 2027.")
+
 ![MyFitnessPal food search screen showing the Barcode Scan entry button](shot-myfitnesspal-barcode "Screenshot: MyFitnessPal Help, January 2, 2027.")
+
+{{/carousel}}
 
 **MyFitnessPal free.** The free plan lets you log food from the full database, track calories and macros, and sync with apps. According to the [MyFitnessPal Premium page](https://www.myfitnesspal.com/premium), barcode scan and meal scan are "not included with free account." Voice logging, the AI coach, custom macro goals and ad-free logging are also Premium features.
 
