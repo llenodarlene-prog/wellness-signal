@@ -18,7 +18,7 @@ draft: false
 
 # Intermittent Fasting: Methods, What a 99-Trial Analysis Found and Who Should Avoid It
 
-**Intermittent fasting** means limiting when you eat, rather than only what you eat. Popular versions include eating within an 8-hour window (16:8), eating very little on two days a week (5:2), or fasting every other day. It can help with weight loss, but mainly because it helps some people eat less overall.
+Intermittent fasting means limiting when you eat, rather than only what you eat. Popular versions include eating within an 8-hour window (16:8), eating very little on two days a week (5:2), or fasting every other day. It can help with weight loss, but mainly because it helps some people eat less overall.
 
 A 2025 network meta-analysis in *The BMJ* pooled 99 randomized trials with 6,582 adults. It found intermittent fasting had similar benefits to standard calorie restriction for weight loss and heart-health markers. Only alternate-day fasting showed a small extra benefit, about 1.3 kg (3 pounds) more weight loss. So the best approach is usually the one you can stick with. Intermittent fasting isn't safe for everyone, including people with diabetes on certain medicines, pregnant people and anyone with a history of eating disorders.
 

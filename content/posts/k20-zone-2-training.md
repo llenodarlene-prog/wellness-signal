@@ -18,7 +18,7 @@ draft: false
 
 # Zone 2 Training: What It Is, How to Find It and What the Evidence Shows
 
-**Zone 2 training** is steady, easy-to-moderate aerobic exercise just below your first lactate threshold, the point where lactate starts to build in your blood. In practice, it feels like a pace you can hold for a long time while still talking in full sentences. Researchers often describe it as blood lactate below about 2 mmol/L, but there's no single standard definition.
+Zone 2 training is steady, easy-to-moderate aerobic exercise just below your first lactate threshold, the point where lactate starts to build in your blood. In practice, it feels like a pace you can hold for a long time while still talking in full sentences. Researchers often describe it as blood lactate below about 2 mmol/L, but there's no single standard definition.
 
 Zone 2 is useful, especially for building a base of fitness if you're new to exercise. But it isn't magic. A 2025 review in *Sports Medicine* concluded that current evidence doesn't support zone 2 as the best intensity for improving mitochondrial function or fat burning. Most people do best combining plenty of easy work with some harder sessions, within the federal guideline of 150 to 300 minutes of moderate activity a week.
 
@@ -95,7 +95,7 @@ That's 135 to 165 minutes of moderate cardio, plus two strength days. As fitness
 - **Rowing, swimming or an elliptical**, if you want low impact.
 - **Easy jogging**, if you can keep it conversational. Many new runners need to walk some intervals to stay in zone 2.
 
-Pair cardio with strength work for the best overall results. Our guide to [creatine benefits](/fitness/creatine-benefits/) covers the evidence for strength training with supplements, and our [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/) show how many Americans meet the guidelines.
+Pair cardio with strength work for the best overall results. Strength gains can be a little larger with [creatine](/fitness/creatine-benefits/), and national [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/) show how few Americans meet both guidelines.
 
 ## Using a Wearable
 

@@ -71,7 +71,7 @@ If both work about equally for soreness, choose the one you'll do consistently a
 
 ## Does a Sauna and Cold Plunge Count?
 
-Many studios sell "contrast therapy" as rounds of sauna and cold plunge. The trials above mostly used hot and cold **water**, and a few used warm showers, so they don't directly test sauna-and-plunge circuits. Sauna air is also much hotter than bath water. The [American Medical Association](https://patients.ama-assn.org/public-health/prevention-wellness/4-things-know-about-cold-plunges-and-contrast-therapy) notes saunas typically run around 120°F, compared with 100 to 104°F for hot tubs. If you use a sauna, see our guides to the [sauna vs steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/) and [sauna after a workout](/longevity-recovery/sauna-after-workout-benefits/) for heat-specific advice.
+Many studios sell "contrast therapy" as rounds of sauna and cold plunge. The trials above mostly used hot and cold **water**, and a few used warm showers, so they don't directly test sauna-and-plunge circuits. Sauna air is also much hotter than bath water. The [American Medical Association](https://patients.ama-assn.org/public-health/prevention-wellness/4-things-know-about-cold-plunges-and-contrast-therapy) notes saunas typically run around 120°F, compared with 100 to 104°F for hot tubs. Heat advice differs between a [sauna and a steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/), and timing matters if you use a [sauna after a workout](/longevity-recovery/sauna-after-workout-benefits/).
 
 ## Claims to Treat With Caution
 

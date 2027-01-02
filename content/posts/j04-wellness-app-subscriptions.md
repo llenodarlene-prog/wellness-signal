@@ -44,7 +44,7 @@ Calm notes that trials through the App Store or Google Play follow different rul
 
 Headspace publishes its renewal rates. For 2026, its help center lists **$69.99 a year for Solo**, $99.00 for Family and $9.99 for Student in the US. Renewals billed through an app store can differ from direct renewals.
 
-Prices change, so check the current renewal screen before you commit. Our [Calm vs Headspace](/mind-sleep/calm-vs-headspace/) comparison covers both apps' plans side by side. For how consumers spend on wellness overall, see our [wellness statistics](/wellness/wellness-statistics-participation-spending/). Our [free meditation apps comparison](/mind-sleep/free-meditation-apps-compared/) shows which apps keep useful features free.
+Prices change, so check the current renewal screen before you commit. Plans differ in price and trial length between [Calm vs Headspace](/mind-sleep/calm-vs-headspace/). For how consumers spend on wellness overall, see our [wellness statistics](/wellness/wellness-statistics-participation-spending/). Our [free meditation apps comparison](/mind-sleep/free-meditation-apps-compared/) shows which apps keep useful features free.
 
 ## Work Out the Real Cost
 

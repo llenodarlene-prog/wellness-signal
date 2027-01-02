@@ -54,7 +54,7 @@ A dermatologist quoted by the American Academy of Dermatology (AAD) advises usin
 
 1. **Pick one product.** Don't stack several retinoids.
 2. **Start slowly.** Every other night, then build up as your skin allows.
-3. **Moisturize.** A plain moisturizer helps with dryness, and a gentle hydrating serum can help too; see our guide to [hyaluronic acid benefits](/beauty-aesthetics/hyaluronic-acid-benefits/).
+3. **Moisturize.** A plain moisturizer helps with dryness, and a [hyaluronic acid](/beauty-aesthetics/hyaluronic-acid-benefits/) serum can add hydration.
 4. **Use sunscreen daily.** Seek shade and cover up too. The [Sunscreen Amount Calculator](/sunscreen-amount-calculator/) works out how much to apply for your body size and what you're wearing.
 5. **Skip harsh extras at first.** Avoid acids, scrubs and strong exfoliants on the same night until you know how your skin reacts.
 6. **Ease off if it stings.** Reduce how often you use it, or stop and ask a dermatologist.

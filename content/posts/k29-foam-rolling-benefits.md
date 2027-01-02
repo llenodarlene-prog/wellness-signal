@@ -18,7 +18,7 @@ draft: false
 
 # Foam Rolling Benefits: What a Meta-Analysis of 21 Studies Found
 
-The **foam rolling benefits** backed by research are small but real. A 2019 meta-analysis of 21 studies found that foam rolling before exercise improved flexibility by about 4% and sprint performance by about 0.7%, with no meaningful effect on jumping or strength. Foam rolling after exercise reduced perceived muscle pain by about 6% and slightly sped the recovery of sprint and strength performance.
+The foam rolling benefits backed by research are small but real. A 2019 meta-analysis of 21 studies found that foam rolling before exercise improved flexibility by about 4% and sprint performance by about 0.7%, with no meaningful effect on jumping or strength. Foam rolling after exercise reduced perceived muscle pain by about 6% and slightly sped the recovery of sprint and strength performance.
 
 The authors called the effects "rather minor and partly negligible," but relevant in some cases, such as flexibility or soreness. They concluded the evidence better supports foam rolling as part of a warm-up than as a recovery tool. It's cheap, low risk and easy to do at home, so it can be worth a few minutes if it helps you feel looser.
 
@@ -87,7 +87,7 @@ That's 1.5 + 1.5 + 1 + 1 = **5 minutes**. Based on the meta-analysis, you might 
 | Best for | Large muscle groups | Targeted spots and hard-to-reach areas |
 | Evidence | 21-study meta-analysis | Smaller body of research |
 
-Our guide to the [best massage guns](/longevity-recovery/best-massage-guns/) compares seven models by specs and price. If you use several recovery tools, our [sauna vs steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/) guide covers heat options, and [cold plunge benefits](/longevity-recovery/cold-plunge-benefits/) covers cold water.
+Prices and specs vary widely among the [best massage guns](/longevity-recovery/best-massage-guns/). If you use several recovery tools, our [sauna vs steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/) guide covers heat options, and [cold plunge benefits](/longevity-recovery/cold-plunge-benefits/) covers cold water.
 
 ## Foam Rolling for Runners and Lifters
 

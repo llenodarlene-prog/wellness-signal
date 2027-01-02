@@ -18,7 +18,7 @@ draft: false
 
 # Employee Assistance Programs: What an EAP Covers and How to Use It
 
-An **employee assistance program** (EAP) is a work-based benefit that gives employees free, confidential help with personal and work problems. The U.S. [Office of Personnel Management](https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/) describes it as a voluntary program offering "free and confidential assessments, short-term counseling, referrals" and follow-up. Most EAPs also help with practical issues such as legal questions, money problems and finding child or elder care.
+An employee assistance program (EAP) is a work-based benefit that gives employees free, confidential help with personal and work problems. The U.S. [Office of Personnel Management](https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/) describes it as a voluntary program offering "free and confidential assessments, short-term counseling, referrals" and follow-up. Most EAPs also help with practical issues such as legal questions, money problems and finding child or elder care.
 
 The key condition is that an EAP is short-term. It's designed to assess a problem, help with a few sessions and refer you on. If you need ongoing therapy or medical treatment, that usually goes through your health insurance instead. Check your own plan's details, because session limits, family eligibility and extra services differ from employer to employer.
 
@@ -73,7 +73,7 @@ That's why EAP counseling is free at the point of use and limited in length, and
 
 ## EAP vs Wellness Program
 
-People often confuse the two because both sit in the benefits package. An EAP is mainly a confidential support service for problems you already have. A wellness program focuses on prevention, with things like health screenings, step challenges and fitness discounts. See our guide to [workplace wellness programs](/work-wellness/workplace-wellness-programs/) for how those work and what the evidence shows.
+People often confuse the two because both sit in the benefits package. An EAP is mainly a confidential support service for problems you already have. A wellness program focuses on prevention, with things like health screenings, step challenges and fitness discounts. Those [workplace wellness programs](/work-wellness/workplace-wellness-programs/) have their own, mixed evidence base.
 
 ## How to Use Your EAP
 
@@ -98,7 +98,7 @@ People often confuse the two because both sit in the benefits package. An EAP is
 
 An EAP is a good first step, but it has limits. If you have ongoing depression, anxiety, trauma, an eating disorder or a substance use disorder, you'll probably need longer-term care through your health plan. In an emergency, call 911. For a mental health crisis, call or text 988 to reach the 988 Suicide & Crisis Lifeline.
 
-Burnout is one of the most common reasons people call an EAP. Our guide to [employee burnout](/work-wellness/employee-burnout/) covers signs and what tends to help. For data on how many workers can access these benefits, see our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
+Burnout is one of the most common reasons people call an EAP. Exhaustion, cynicism and falling performance are common signs of [employee burnout](/work-wellness/employee-burnout/). Access varies widely by employer size, as [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/) show.
 
 ## FAQs
 

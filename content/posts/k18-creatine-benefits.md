@@ -18,7 +18,7 @@ draft: false
 
 # Creatine Benefits: Strength, Muscle, Dosage and Safety
 
-The main **creatine benefits** are more strength and muscle when you pair it with resistance training. In a meta-analysis of 22 randomized trials in adults with an average age of 57 to 70, people who took creatine while strength training gained about **1.37 kg (3 pounds) more lean mass** than those who trained with a placebo. They also got stronger on the chest press and leg press.
+The main creatine benefits are more strength and muscle when you pair it with resistance training. In a meta-analysis of 22 randomized trials in adults with an average age of 57 to 70, people who took creatine while strength training gained about **1.37 kg (3 pounds) more lean mass** than those who trained with a placebo. They also got stronger on the chest press and leg press.
 
 Creatine is one of the most studied supplements. The International Society of Sports Nutrition (ISSN) says short- and long-term use is safe and well tolerated in healthy people. Most studies use 3 to 5 grams a day, sometimes after a short loading phase. Creatine works with training, not instead of it, and it can cause a small amount of water weight. If you have kidney disease, talk to a doctor first.
 
@@ -75,7 +75,7 @@ In the Chilibeck meta-analysis, four studies reported stomach issues and two rep
 
 **Hair loss:** one small 2009 study in 20 rugby players reported a rise in DHT, a hormone linked to hair loss, but it didn't measure hair loss and hasn't been replicated. There isn't good evidence that creatine causes baldness.
 
-**Purity:** supplements aren't approved by the FDA before sale. Look for third-party testing such as NSF Certified for Sport or Informed Sport, especially if you compete. Our guide to [third-party tested protein powder](/wellness/third-party-tested-protein-powder/) explains what those seals check.
+**Purity:** supplements aren't approved by the FDA before sale. Look for third-party testing such as NSF Certified for Sport or Informed Sport, especially if you compete. The same seals appear on [third-party tested protein powder](/wellness/third-party-tested-protein-powder/).
 
 ## Who Might Benefit
 
@@ -98,7 +98,7 @@ It's less useful for endurance-only training, and it won't build muscle without 
 
 ## Pair It With a Training Plan
 
-Creatine only helps if you train consistently. Our [best adjustable dumbbells](/fitness/best-adjustable-dumbbells/) guide covers home equipment. If you're choosing a training style, see [Pilates vs strength training](/fitness/pilates-vs-strength-training/). Protein matters too: most strength trials pair creatine with a normal diet, not a special one. For how many Americans strength train, see our [fitness statistics by activity and age](/fitness/fitness-statistics-by-activity-and-age/).
+Creatine only helps if you train consistently. At home, [adjustable dumbbells](/fitness/best-adjustable-dumbbells/) cover most strength exercises in a small space. If you're choosing a training style, see [Pilates vs strength training](/fitness/pilates-vs-strength-training/). Protein matters too: most strength trials pair creatine with a normal diet, not a special one. Strength training rates fall with age in national [fitness statistics by activity and age](/fitness/fitness-statistics-by-activity-and-age/).
 
 ## FAQs
 

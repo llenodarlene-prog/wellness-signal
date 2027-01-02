@@ -18,7 +18,7 @@ draft: false
 
 # Magnesium for Sleep: What the Evidence Shows, Forms and Safe Limits
 
-**Magnesium for sleep** has some evidence behind it, but less than its popularity suggests. The best-known review pooled three small trials in 151 older adults with insomnia and found magnesium helped people fall asleep about 17 minutes faster than a placebo. The authors rated the evidence low to very low quality, and total sleep time didn't change significantly.
+Magnesium for sleep has some evidence behind it, but less than its popularity suggests. The best-known review pooled three small trials in 151 older adults with insomnia and found magnesium helped people fall asleep about 17 minutes faster than a placebo. The authors rated the evidence low to very low quality, and total sleep time didn't change significantly.
 
 So magnesium may help a little, especially if your diet is low in it, but it isn't a proven insomnia treatment. If you try a supplement, stay within the adult limit of 350 mg a day from supplements, and talk to a doctor first if you have kidney disease or take other medicines. For ongoing insomnia, the first-line treatment is cognitive behavioral therapy for insomnia (CBT-I), not a supplement.
 
@@ -38,7 +38,7 @@ The key study is a [2021 systematic review and meta-analysis by Mah and Pitre](h
 - All trials were at moderate to high risk of bias.
 - The authors rated the evidence low to very low quality and said it isn't strong enough for doctors to make well-informed recommendations.
 
-A separate [2022 systematic review of magnesium and sleep](https://pubmed.ncbi.nlm.nih.gov/35184264/) looked at a wider range of studies. Observational studies linked magnesium status with sleep, but the randomized trials showed an uncertain effect. In short, people with better magnesium intake may sleep better, but it's not clear that adding a supplement causes better sleep.
+A separate [2023 systematic review of magnesium and sleep](https://pubmed.ncbi.nlm.nih.gov/35184264/) looked at a wider range of studies. Observational studies linked magnesium status with sleep, but the randomized trials showed an uncertain effect. In short, people with better magnesium intake may sleep better, but it's not clear that adding a supplement causes better sleep.
 
 ## How Much Magnesium Is Safe?
 
@@ -121,7 +121,7 @@ Magnesium is a small lever. Habits usually matter more:
 4. **Use your bed only for sleep**, and get up if you can't fall asleep after about 20 minutes.
 5. **Try CBT-I** for insomnia that lasts three months or more. It's the recommended first treatment.
 
-Our guide on [how to improve deep sleep](/mind-sleep/how-to-improve-deep-sleep/) covers these in more detail. If worry keeps you awake, see our guide to [sleep anxiety](/mind-sleep/sleep-anxiety/). Both sit within our [free meditation apps](/mind-sleep/free-meditation-apps-compared/) hub for mind and sleep.
+These habits are also the core of [how to improve deep sleep](/mind-sleep/how-to-improve-deep-sleep/). If worry keeps you awake, [sleep anxiety](/mind-sleep/sleep-anxiety/) needs its own strategies. Both sit within our [free meditation apps](/mind-sleep/free-meditation-apps-compared/) hub for mind and sleep.
 
 If you snore loudly, stop breathing at night or feel very sleepy during the day, see a doctor. Those can be signs of sleep apnea, which a supplement won't fix.
 

@@ -18,7 +18,7 @@ draft: false
 
 # Online Dietitian Services: Insurance, Credentials and How They Compare
 
-**Online dietitian services** let you meet a registered dietitian by video, and many bill your health insurance so you may pay little or nothing. Nourish, Fay, Culina Health, Berry Street and Season Health all say they work with registered dietitians and accept major insurers such as Aetna, Cigna, UnitedHealthcare and Blue Cross Blue Shield plans. Several say most of their patients pay $0 out of pocket.
+Online dietitian services let you meet a registered dietitian by video, and many bill your health insurance so you may pay little or nothing. Nourish, Fay, Culina Health, Berry Street and Season Health all say they work with registered dietitians and accept major insurers such as Aetna, Cigna, UnitedHealthcare and Blue Cross Blue Shield plans. Several say most of their patients pay $0 out of pocket.
 
 The condition that matters is your own plan. "Most patients pay $0" describes a company's patients overall, not you. Before booking, use the service's coverage check, then confirm with your insurer whether nutrition counseling is covered, how many visits are included, and whether you need a referral or a specific diagnosis.
 
@@ -38,7 +38,7 @@ None of these companies published a standard self-pay price on the pages we read
 
 ## Why Insurance Coverage Varies
 
-Whether your plan pays depends on its benefits and sometimes your diagnosis. Medicare, for example, covers medical nutrition therapy for diabetes, kidney disease or a kidney transplant in the last 36 months, with a doctor's referral; our guide to [registered dietitian vs nutritionist](/wellness/registered-dietitian-vs-nutritionist/) explains those rules and the hours covered. Private plans set their own rules. Some cover a set number of visits for any reason, others only for specific conditions such as diabetes, heart disease or obesity.
+Whether your plan pays depends on its benefits and sometimes your diagnosis. Medicare, for example, covers medical nutrition therapy for diabetes, kidney disease or a kidney transplant in the last 36 months, with a doctor's referral; the difference between a [registered dietitian vs nutritionist](/wellness/registered-dietitian-vs-nutritionist/) also affects what's covered. Private plans set their own rules. Some cover a set number of visits for any reason, others only for specific conditions such as diabetes, heart disease or obesity.
 
 **Questions to ask your insurer:**
 - Is nutrition counseling with a registered dietitian covered, and is telehealth included?
@@ -111,10 +111,10 @@ Be cautious if a service pushes supplements, promises specific weight loss, or c
 
 1. **Bring data.** Recent lab results, a list of medications and a few days of food notes help your dietitian tailor advice.
 2. **Set one or two goals.** Focused goals are easier to act on between visits.
-3. **Use an app if it helps.** Tracking apps can make your notes more precise; our [Cronometer vs MyFitnessPal](/wellness/cronometer-vs-myfitnesspal/) comparison covers two options.
+3. **Use an app if it helps.** Tracking apps such as [Cronometer or MyFitnessPal](/wellness/cronometer-vs-myfitnesspal/) can make your notes more precise.
 4. **Plan follow-ups.** Ask how often you should meet and how many visits your plan covers.
 
-For how spending on nutrition and wellness services is changing, see our [wellness statistics](/wellness/wellness-statistics-participation-spending/).
+Spending on nutrition services is part of wider [wellness statistics](/wellness/wellness-statistics-participation-spending/) on participation and cost.
 
 ## FAQs
 
@@ -128,7 +128,7 @@ Medicare covers medical nutrition therapy for diabetes, kidney disease or a rece
 
 ### How Much Does an Online Dietitian Cost Without Insurance?
 
-None of the five services published a standard self-pay price on the pages we read. Ask before booking, and see our [HSA eligible wellness expenses](/wellness/hsa-eligible-wellness-expenses/) guide on paying with pre-tax money.
+None of the five services published a standard self-pay price on the pages we read. Ask before booking. Nutrition counseling for a diagnosed condition is often among [HSA eligible wellness expenses](/wellness/hsa-eligible-wellness-expenses/).
 
 ### Are Online Dietitians Real Registered Dietitians?
 

@@ -18,7 +18,7 @@ draft: false
 
 # Best Ergonomic Office Chairs: Adjustments, Warranties and Prices Compared
 
-The **best ergonomic office chairs** are the ones you can adjust to fit your body, not the ones with the most features. Look first for adjustable seat height and depth, adjustable lumbar support, a backrest that reclines and locks, and armrests that let your shoulders relax. Those are the basics in [OSHA's computer workstation guidance](https://www.osha.gov/etools/computer-workstations/components/chairs).
+The best ergonomic office chairs are the ones you can adjust to fit your body, not the ones with the most features. Look first for adjustable seat height and depth, adjustable lumbar support, a backrest that reclines and locks, and armrests that let your shoulders relax. Those are the basics in [OSHA's computer workstation guidance](https://www.osha.gov/etools/computer-workstations/components/chairs).
 
 On price, the IKEA MARKUS ($299.99, 10-year warranty, 365-day returns) is the safest low-risk buy. The Autonomous ErgoChair Pro ($499) adds more adjustment and a lifetime limited warranty. If you sit all day and can spend more, the Herman Miller Aeron and Steelcase Leap offer 12-year warranties and wider fit ranges.
 
@@ -108,7 +108,7 @@ The [Steelcase Leap](https://www.steelcase.com/products/office-chairs/leap/) is 
 5. **Armrests:** low enough that your shoulders relax and your elbows stay near your sides.
 6. **Move:** no chair replaces getting up. Change position and take short breaks through the day.
 
-If you're adding movement to your desk setup, see our guides to [blue light glasses](/work-wellness/blue-light-glasses/) for screen eye strain and the [best desk exercise equipment](/work-wellness/best-desk-exercise-equipment/). For how many employers offer ergonomic and wellness support, see our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
+A good chair is one part of the setup; screen eye strain is usually better fixed by breaks than [blue light glasses](/work-wellness/blue-light-glasses/), and [desk exercise equipment](/work-wellness/best-desk-exercise-equipment/) adds movement. Ergonomic support is less common at smaller employers, according to [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
 
 If you have ongoing back, neck or hip pain, a chair alone may not fix it. Talk to a doctor or physical therapist, and ask your employer whether it offers an ergonomic assessment.
 

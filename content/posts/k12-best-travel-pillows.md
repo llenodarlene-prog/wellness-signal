@@ -18,7 +18,7 @@ draft: false
 
 # Best Travel Pillows: Support, Packability and Price Compared
 
-The **best travel pillows** match how you sleep sitting up. If your head drops sideways, a wrap or brace design such as the Trtl Pillow Plus gives the most side support. If your chin drops forward, a pillow with front support, such as the J-Pillow or Cabeau Evolution S3, helps more. If you want something that packs small, the Trtl is the lightest we could verify, at 9 ounces.
+The best travel pillows match how you sleep sitting up. If your head drops sideways, a wrap or brace design such as the Trtl Pillow Plus gives the most side support. If your chin drops forward, a pillow with front support, such as the J-Pillow or Cabeau Evolution S3, helps more. If you want something that packs small, the Trtl is the lightest we could verify, at 9 ounces.
 
 We compared five travel pillows using each brand's product page, checked January 1, 2027. We didn't test them on flights, so this guide compares published designs, materials, weights, care instructions, return windows and prices. **Disclosure:** WellSignal isn't paid by any brand here, and the links aren't affiliate links.
 
@@ -97,7 +97,7 @@ A travel pillow helps you rest, but sitting still for hours has its own risks. T
 
 So on a long-haul flight, don't let a comfortable pillow keep you in one position the whole way. Set a reminder to stand, stretch and walk when it's safe. If you have a history of blood clots, recent surgery, pregnancy or other risk factors, ask your doctor before a long flight.
 
-For more on planning restful trips, see our guides to [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) and the [destination spa vs wellness resort](/travel-retreats/destination-spa-vs-wellness-resort/) decision. Our [wellness tourism](/travel-retreats/wellness-tourism/) outlook covers the wider market.
+If the trip itself is for rest, compare [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) and decide between a [destination spa or wellness resort](/travel-retreats/destination-spa-vs-wellness-resort/). Our [wellness tourism](/travel-retreats/wellness-tourism/) outlook covers the wider market.
 
 ## FAQs
 

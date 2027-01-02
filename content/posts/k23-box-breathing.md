@@ -18,7 +18,7 @@ draft: false
 
 # Box Breathing: How to Do It, What a 2023 Trial Found and When to Use It
 
-**Box breathing** is a simple breathing exercise with four equal steps: breathe in for a count of four, hold for four, breathe out for four, and hold for four. Then repeat. It's also called square breathing or 4-4-4-4 breathing, because each step is one side of the "box."
+Box breathing is a simple breathing exercise with four equal steps: breathe in for a count of four, hold for four, breathe out for four, and hold for four. Then repeat. It's also called square breathing or 4-4-4-4 breathing, because each step is one side of the "box."
 
 It has some research behind it. In a 2023 randomized trial of 111 adults, five minutes a day of box breathing, or of two other breathing exercises, for a month reduced anxiety and negative mood. But an exhale-focused technique called cyclic sighing did best, improving mood more than mindfulness meditation. Box breathing is a useful, free tool for moments of stress, not a treatment for anxiety disorders.
 
@@ -71,7 +71,7 @@ The paper didn't single out box breathing as the best option. If you want the ap
 
 - **Before a stressful event**, such as a presentation, interview or medical appointment.
 - **During a stress spike**, to slow down and focus on something simple.
-- **At bedtime**, as part of a wind-down routine. Our guide to [sleep anxiety](/mind-sleep/sleep-anxiety/) covers other bedtime strategies.
+- **At bedtime**, as part of a wind-down routine. Other strategies for [sleep anxiety](/mind-sleep/sleep-anxiety/) include a worry list and a fixed wake time.
 - **As a daily habit**, five minutes a day, as in the 2023 trial.
 
 Because it needs no equipment, you can do it anywhere, including at your desk or in the car (while parked).

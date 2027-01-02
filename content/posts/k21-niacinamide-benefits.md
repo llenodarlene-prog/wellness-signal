@@ -18,7 +18,7 @@ draft: false
 
 # Niacinamide Benefits: What 5% Serums Can and Can't Do for Skin
 
-The best-studied **niacinamide benefits** are a modest reduction in dark spots and a smoother-looking skin tone. In a 12-week split-face trial of 50 women aged 40 to 60, a 5% niacinamide product reduced the appearance of fine lines, wrinkles, dark spots, red blotchiness and sallowness compared with the same product without niacinamide. A smaller trial found 5% niacinamide lightened hyperpigmentation after 4 weeks.
+The best-studied niacinamide benefits are a modest reduction in dark spots and a smoother-looking skin tone. In a 12-week split-face trial of 50 women aged 40 to 60, a 5% niacinamide product reduced the appearance of fine lines, wrinkles, dark spots, red blotchiness and sallowness compared with the same product without niacinamide. A smaller trial found 5% niacinamide lightened hyperpigmentation after 4 weeks.
 
 The condition is that this evidence is limited. The key trials are small, short and largely run by the company that made the products. Niacinamide is a gentle, well-tolerated ingredient worth trying for uneven tone, but it works slowly and subtly, and it won't replace sunscreen or prescription treatment for conditions like melasma.
 
@@ -68,7 +68,7 @@ The main trials used 5%. Products range from about 2% to 10%, and some go higher
 
 | Ingredient | Can you combine it? |
 |---|---|
-| Retinol or retinal | Yes. Niacinamide is often used alongside retinoids. Our [retinol vs retinal](/beauty-aesthetics/retinol-vs-retinal/) guide compares them. |
+| Retinol or retinal | Yes. Niacinamide is often used alongside retinoids. Strength and irritation differ between [retinol vs retinal](/beauty-aesthetics/retinol-vs-retinal/). |
 | Vitamin C | Yes, despite an old myth. Modern formulas are generally fine together; some people prefer separate times of day. |
 | AHAs and BHAs | Yes, but introduce one new active at a time to spot irritation. |
 | Sunscreen | Yes. Some sunscreens include niacinamide. |
@@ -104,7 +104,7 @@ Topical niacinamide is generally well tolerated. Some people get redness, stingi
 - **Be skeptical of big claims.** "Erases dark spots in 7 days" isn't supported by the studies.
 - **Price doesn't predict results.** The trials used ordinary moisturizers, not luxury serums.
 
-If you're thinking about in-clinic options for dark spots, our guide on [how to choose a Botox injector](/beauty-aesthetics/how-to-choose-a-botox-injector/) covers checking credentials for any aesthetic provider.
+If you're thinking about in-clinic options for dark spots, the credential checks for [how to choose a Botox injector](/beauty-aesthetics/how-to-choose-a-botox-injector/) apply to any aesthetic provider.
 
 ## FAQs
 

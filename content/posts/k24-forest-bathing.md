@@ -18,7 +18,7 @@ draft: false
 
 # Forest Bathing: What It Is, How to Do It and What Studies Show
 
-**Forest bathing**, or *shinrin-yoku* in Japanese, means spending slow, mindful time among trees, paying attention to what you see, hear, smell and feel. It isn't a hike or a workout. A typical session covers a short distance over one to three hours, often with pauses to sit quietly.
+Forest bathing, or *shinrin-yoku* in Japanese, means spending slow, mindful time among trees, paying attention to what you see, hear, smell and feel. It isn't a hike or a workout. A typical session covers a short distance over one to three hours, often with pauses to sit quietly.
 
 Research links it to short-term stress relief. A 2019 review found lower cortisol, a stress hormone, after time in forests compared with urban settings, and a 2022 analysis of randomized trials found it reduced depression. Blood pressure results are mixed: an earlier review found a drop, but the 2022 analysis of randomized trials didn't find a significant effect. Forest bathing is a low-cost, low-risk way to unwind, not a medical treatment.
 
@@ -64,7 +64,7 @@ Guided sessions are a nice way to start, but you don't need one. Self-guided for
 
 ## Forest Bathing on a Wellness Trip
 
-Many wellness resorts and retreats include guided forest walks. If you're choosing where to go, our guide to [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) compares properties by program type, and our [destination spa vs wellness resort](/travel-retreats/destination-spa-vs-wellness-resort/) guide explains how the two differ. To find trails near home or on a trip, our roundup of the [best hiking apps](/travel-retreats/best-hiking-apps/) compares maps and offline features.
+Many wellness resorts and retreats include guided forest walks. Programs vary across [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/), and a [destination spa and a wellness resort](/travel-retreats/destination-spa-vs-wellness-resort/) schedule the day differently. To find trails near home or on a trip, our roundup of the [best hiking apps](/travel-retreats/best-hiking-apps/) compares maps and offline features.
 
 ## Seasonal Ideas
 

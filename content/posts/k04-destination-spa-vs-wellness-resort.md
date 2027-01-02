@@ -18,7 +18,7 @@ draft: false
 
 # Destination Spa vs Wellness Resort: What's Included and How to Choose
 
-A **destination spa** is a place where the whole stay is the wellness program. Meals, fitness classes, hikes, talks and often a set schedule are built around health, and most guests come specifically for that. A wellness resort is a vacation property with wellness options added: a spa, classes and healthy menus that you can use as much or as little as you like.
+A destination spa is a place where the whole stay is the wellness program. Meals, fitness classes, hikes, talks and often a set schedule are built around health, and most guests come specifically for that. A wellness resort is a vacation property with wellness options added: a spa, classes and healthy menus that you can use as much or as little as you like.
 
 Neither term is regulated, and properties use them loosely. So the useful question isn't the label but what's included in the rate, how structured the days are, and what costs extra. A week at a program-based destination spa can cost several thousand dollars per person, but it may include meals, classes and airport transfers that a resort charges for separately.
 
@@ -84,7 +84,7 @@ Use this checklist for each property:
 | Spa treatments as the main event | Either; compare credits | Treatments are often extra at both |
 | Children along | Wellness resort | Many destination spas are adults only |
 
-If you're still deciding where to go, our guide to [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) compares specific properties by program type. For how these trips fit the wider market, see our [wellness tourism](/travel-retreats/wellness-tourism/) outlook. Flying in? Our [best travel pillows](/travel-retreats/best-travel-pillows/) guide compares neck support.
+Specific [wellness retreats in the US](/travel-retreats/wellness-retreats-in-the-us/) differ a lot by program type. Both formats are part of a growing [wellness tourism](/travel-retreats/wellness-tourism/) market. Flying in? Our [best travel pillows](/travel-retreats/best-travel-pillows/) guide compares neck support.
 
 ## How to Tell Which One a Property Really Is
 

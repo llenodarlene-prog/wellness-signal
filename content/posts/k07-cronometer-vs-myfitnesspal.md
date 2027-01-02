@@ -18,7 +18,7 @@ draft: false
 
 # Cronometer vs MyFitnessPal: Free Features, Prices and Which to Use
 
-The biggest practical difference in **Cronometer vs MyFitnessPal** is what you get for free. Cronometer's free plan includes barcode scanning and tracks more than 95 vitamins and minerals from a database it describes as verified. MyFitnessPal's barcode scanner is a Premium feature, but its database is far larger, with more than 20.5 million foods including restaurant dishes.
+The biggest practical difference in Cronometer vs MyFitnessPal is what you get for free. Cronometer's free plan includes barcode scanning and tracks more than 95 vitamins and minerals from a database it describes as verified. MyFitnessPal's barcode scanner is a Premium feature, but its database is far larger, with more than 20.5 million foods including restaurant dishes.
 
 So Cronometer suits people who want detailed, accurate nutrient data without paying. MyFitnessPal suits people who eat out often, want the biggest food database and are willing to pay for faster logging. Paid plans differ too: Cronometer Gold costs $59.99 a year, while MyFitnessPal Premium costs $79.99 a year.
 

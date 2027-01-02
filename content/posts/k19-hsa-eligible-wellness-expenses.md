@@ -18,7 +18,7 @@ draft: false
 
 # HSA Eligible Expenses for Wellness: Gyms, Supplements and IRS Rules
 
-When it comes to **HSA eligible expenses**, most general wellness spending doesn't qualify. IRS Publication 502 says medical expenses "don't include expenses that are merely beneficial to general health, such as vitamins or a vacation," and it lists health club dues among expenses you can't include. That rules out an ordinary gym membership, everyday vitamins and a spa weekend.
+When it comes to HSA eligible expenses, most general wellness spending doesn't qualify. IRS Publication 502 says medical expenses "don't include expenses that are merely beneficial to general health, such as vitamins or a vacation," and it lists health club dues among expenses you can't include. That rules out an ordinary gym membership, everyday vitamins and a spa weekend.
 
 The exception is treatment for a specific medical condition. Per the IRS, a weight-loss program can qualify when it treats a diagnosed disease, and nutritional supplements can qualify when a medical practitioner recommends them to treat a specific condition. In those cases, many HSA and FSA administrators ask for a letter of medical necessity from your clinician. For 2027, you can contribute up to **$4,500** to an HSA with self-only coverage or **$9,000** with family coverage.
 
@@ -55,7 +55,7 @@ Publication 502 lists health club dues as not includible. Staying fit for genera
 
 ### Supplements and Vitamins
 
-A daily multivitamin for general health isn't eligible. If your doctor recommends a supplement to treat a specific condition, such as iron for diagnosed anemia, it may qualify. Keep the recommendation on file. Our guide to [magnesium for sleep](/mind-sleep/magnesium-for-sleep/) shows how thin the evidence can be for popular supplements.
+A daily multivitamin for general health isn't eligible. If your doctor recommends a supplement to treat a specific condition, such as iron for diagnosed anemia, it may qualify. Keep the recommendation on file. The evidence for popular supplements can be thin; [magnesium for sleep](/mind-sleep/magnesium-for-sleep/) rests on three small trials.
 
 ### Weight-Loss Programs
 

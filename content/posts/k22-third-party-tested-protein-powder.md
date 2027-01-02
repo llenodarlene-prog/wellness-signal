@@ -18,7 +18,7 @@ draft: false
 
 # Third-Party Tested Protein Powder: Lead Findings and What Certifications Mean
 
-A **third-party tested protein powder** has been checked by an independent lab, not just the brand. That matters because supplements don't need FDA approval before they're sold, and recent tests have found heavy metals in many products. In October 2025, Consumer Reports said about **70% of 23 protein powders and shakes** it tested had more than 120% of its daily "level of concern" for lead. Plant-based powders averaged the highest levels.
+A third-party tested protein powder has been checked by an independent lab, not just the brand. That matters because supplements don't need FDA approval before they're sold, and recent tests have found heavy metals in many products. In October 2025, Consumer Reports said about **70% of 23 protein powders and shakes** it tested had more than 120% of its daily "level of concern" for lead. Plant-based powders averaged the highest levels.
 
 No seal guarantees a product is free of lead. But certifications such as NSF Certified for Sport and Informed Sport do mean an independent lab tested the product for banned substances and checked its label, and some programs test for contaminants too. If you use protein powder daily, choosing a certified product, rotating sources and getting most of your protein from food are sensible steps.
 
@@ -69,7 +69,7 @@ Many people can meet their protein needs from food. Powder is a convenience, not
 
 **A worked example:** a 70 kg (154 lb) adult aiming for 1.2 g of protein per kilogram a day, a level often used for active people, needs 70 × 1.2 = **84 grams** a day. Three meals with 25 grams each provide 75 grams. A single 10-gram snack, such as a cup of Greek yogurt or a glass of milk with nuts, covers the rest without any powder.
 
-If you're unsure how much you need, a registered dietitian can help. Our guide to [online dietitian services](/wellness/online-dietitian-services/) compares options that bill insurance. To track intake, our [Cronometer vs MyFitnessPal](/wellness/cronometer-vs-myfitnesspal/) comparison covers two tracking apps.
+If you're unsure how much you need, a registered dietitian can help. Many [online dietitian services](/wellness/online-dietitian-services/) bill insurance. To track intake, our [Cronometer vs MyFitnessPal](/wellness/cronometer-vs-myfitnesspal/) comparison covers two tracking apps.
 
 ## Questions to Ask a Brand
 
@@ -103,7 +103,7 @@ If you're concerned about lead exposure, a doctor can order a blood lead test.
 - **Seal and batch number.** Check them on the certifier's site.
 - **Brand testing page.** Some brands post certificates of analysis (COAs) showing lab results.
 
-For how much Americans spend on supplements and wellness overall, see our [wellness statistics](/wellness/wellness-statistics-participation-spending/).
+Supplements are a large slice of US [wellness spending](/wellness/wellness-statistics-participation-spending/).
 
 ## FAQs
 

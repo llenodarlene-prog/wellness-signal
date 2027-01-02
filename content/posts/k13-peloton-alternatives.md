@@ -18,7 +18,7 @@ draft: false
 
 # Peloton Alternatives: Bikes and Apps Compared by Two-Year Cost
 
-The best **Peloton alternatives** depend on whether you want Peloton's classes without its bike, or a cheaper bike without a required subscription. For most people, a Schwinn IC4 or Bowflex C6 with the Peloton App is the lowest-cost way to get Peloton-style classes. Both bikes work with Peloton, Zwift and JRNY, and neither requires a subscription to ride.
+The best Peloton alternatives depend on whether you want Peloton's classes without its bike, or a cheaper bike without a required subscription. For most people, a Schwinn IC4 or Bowflex C6 with the Peloton App is the lowest-cost way to get Peloton-style classes. Both bikes work with Peloton, Zwift and JRNY, and neither requires a subscription to ride.
 
 The difference adds up. Over two years, a Peloton Cross Training Bike with All-Access Membership costs about $2,895 at list prices. A Schwinn IC4 with the Peloton App One comes to about $1,311 at list prices. We compared prices from each brand's site, checked January 1, 2027. Several New Year promotions end between January 9 and January 18, 2027, so we use list prices for totals.
 
@@ -109,7 +109,7 @@ Many people use these with an existing bike or no equipment. Our [best free fitn
 5. **Space and noise.** Magnetic resistance is quiet; air bikes are louder.
 6. **Delivery and returns.** Return shipping on a heavy bike can be costly. Peloton and Schwinn say return fees or shipping deductions may apply.
 
-For why Peloton relies on memberships, see our analysis of the [Peloton business model](/fitness/peloton-business-model-hardware-memberships/). For how many Americans exercise at home, see our [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/).
+Memberships are central to the [Peloton business model](/fitness/peloton-business-model-hardware-memberships/), which is why the bike costs more to run than to buy. Home exercise is a large share of activity in national [fitness statistics](/fitness/fitness-statistics-by-activity-and-age/).
 
 Whichever you choose, try a free trial before committing to a long subscription.
 

@@ -18,7 +18,7 @@ draft: false
 
 # Melatonin Dosage: What Studies Show, Label Accuracy and Safety
 
-There's no official **melatonin dosage** in the US, because melatonin is sold as a dietary supplement rather than an approved drug. Products commonly range from under 1 mg to 10 mg or more, and the amount inside often doesn't match the label. A 2023 study found 22 of 25 melatonin gummies were mislabeled, with actual amounts from 74% to 347% of what the label said.
+There's no official melatonin dosage in the US, because melatonin is sold as a dietary supplement rather than an approved drug. Products commonly range from under 1 mg to 10 mg or more, and the amount inside often doesn't match the label. A 2023 study found 22 of 25 melatonin gummies were mislabeled, with actual amounts from 74% to 347% of what the label said.
 
 The benefit is modest. A meta-analysis of 19 trials found melatonin helped people fall asleep about 7 minutes faster and sleep about 8 minutes longer. The American Academy of Sleep Medicine doesn't recommend it for chronic insomnia. It has better support for jet lag. For children, the AASM says to talk to a health professional before giving any dose.
 
@@ -112,7 +112,7 @@ These points come from NCCIH and the AASM, not a dosing guideline:
 
 ## What Works Better for Insomnia
 
-For insomnia that lasts three months or more, the recommended first treatment is cognitive behavioral therapy for insomnia (CBT-I). Regular wake times, morning light, less caffeine and alcohol, and a dark, cool bedroom all help. Our guide on [how to improve deep sleep](/mind-sleep/how-to-improve-deep-sleep/) covers the basics, and our [free meditation apps](/mind-sleep/free-meditation-apps-compared/) hub lists wind-down tools.
+For insomnia that lasts three months or more, the recommended first treatment is cognitive behavioral therapy for insomnia (CBT-I). Regular wake times, morning light, less caffeine and alcohol, and a dark, cool bedroom all help. Those basics are the foundation of [how to improve deep sleep](/mind-sleep/how-to-improve-deep-sleep/), and [free meditation apps](/mind-sleep/free-meditation-apps-compared/) can help you wind down.
 
 If you snore loudly, stop breathing during sleep or feel very sleepy in the day, see a doctor about sleep apnea.
 

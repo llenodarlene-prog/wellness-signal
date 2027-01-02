@@ -68,7 +68,7 @@ When you see a burnout figure, check:
 
 Keep responses confidential.
 
-If you're experiencing ongoing exhaustion, anxiety or low mood, talk to a health professional. If you need a short break, our guide to [mental health days](/work-wellness/mental-health-days/) covers how to take one. Many employers also offer free, confidential counseling through [employee assistance programs](/work-wellness/employee-assistance-programs/). For employer programs, see our guide to [workplace wellness programs](/work-wellness/workplace-wellness-programs/) and our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
+If you're experiencing ongoing exhaustion, anxiety or low mood, talk to a health professional. A short break can help, and most [mental health days](/work-wellness/mental-health-days/) can be taken as ordinary sick leave. Many employers also offer free, confidential counseling through [employee assistance programs](/work-wellness/employee-assistance-programs/). For employer programs, see our guide to [workplace wellness programs](/work-wellness/workplace-wellness-programs/) and our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
 
 ## FAQs
 

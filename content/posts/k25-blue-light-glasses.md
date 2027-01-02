@@ -18,7 +18,7 @@ draft: false
 
 # Do Blue Light Glasses Work? What a Cochrane Review of 17 Trials Found
 
-For eye strain from screens, **blue light glasses** probably don't help much. A 2023 Cochrane review of 17 randomized trials concluded that blue-light filtering lenses may not reduce short-term eye strain from computer work compared with regular clear lenses. The evidence was low certainty, and results for sleep were mixed. The review found they probably make little or no difference to how well you see.
+For eye strain from screens, blue light glasses probably don't help much. A 2023 Cochrane review of 17 randomized trials concluded that blue-light filtering lenses may not reduce short-term eye strain from computer work compared with regular clear lenses. The evidence was low certainty, and results for sleep were mixed. The review found they probably make little or no difference to how well you see.
 
 If your eyes feel tired after screen work, simpler fixes tend to matter more: regular breaks, blinking, a well-placed screen, good lighting and an up-to-date eye exam. If you like your blue light glasses, they're unlikely to harm you, but don't rely on them to solve eye strain.
 
@@ -66,7 +66,7 @@ Every 20 minutes, look at something about 20 feet away for 20 seconds. It's a si
 - Increase text size rather than leaning in.
 - Match screen brightness to the room.
 
-Our guide to the [best ergonomic office chairs](/work-wellness/best-ergonomic-office-chairs/) covers seat height and posture, which affect how you view the screen. If you switch between sitting and standing, our [standing desk benefits](/work-wellness/standing-desk-benefits/) guide explains how to set monitor height for both.
+Seat height and posture also change how you view the screen, so set up your [ergonomic office chair](/work-wellness/best-ergonomic-office-chairs/) first. If you switch between sitting and standing, reset monitor height each time; [standing desk benefits](/work-wellness/standing-desk-benefits/) depend on that setup.
 
 ### Blink and Lubricate
 

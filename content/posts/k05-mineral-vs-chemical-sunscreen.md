@@ -18,7 +18,7 @@ draft: false
 
 # Mineral vs Chemical Sunscreen: FDA Status, Absorption and Which to Use
 
-The difference in **mineral vs chemical sunscreen** is the active ingredient. Mineral sunscreens use zinc oxide or titanium dioxide. Chemical sunscreens use organic filters such as avobenzone, homosalate or octocrylene. Both can protect your skin well when they're broad spectrum, SPF 30 or higher, and applied generously and often.
+The difference in mineral vs chemical sunscreen is the active ingredient. Mineral sunscreens use zinc oxide or titanium dioxide. Chemical sunscreens use organic filters such as avobenzone, homosalate or octocrylene. Both can protect your skin well when they're broad spectrum, SPF 30 or higher, and applied generously and often.
 
 Where they differ is in the evidence the FDA has on file. The FDA has proposed that zinc oxide and titanium dioxide are generally recognized as safe and effective (GRASE). For 12 common chemical filters, it has said it needs more safety data before deciding. That's a request for data, not a finding that they're unsafe. The best sunscreen for most people is still the one they'll wear every day.
 
@@ -59,7 +59,7 @@ The authors were clear: "These findings do not indicate that individuals should 
 
 The [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/sunscreen-faqs) suggests a physical (mineral) sunscreen with zinc oxide or titanium dioxide if you have sensitive skin. Mineral filters are less likely to sting, and they're a common choice for rosacea, eczema-prone skin and children.
 
-If your skin barrier is already irritated, a short, fragrance-free formula helps. Our guide to [damaged skin barrier signs](/beauty-aesthetics/damaged-skin-barrier-signs/) explains what to pause and what to keep. For dark spots, pair daily sunscreen with a gentle ingredient such as [niacinamide](/beauty-aesthetics/niacinamide-benefits/).
+If your skin barrier is already irritated, a short, fragrance-free formula helps. Stinging, flaking and tightness are [damaged skin barrier signs](/beauty-aesthetics/damaged-skin-barrier-signs/) that call for a simpler routine. For dark spots, pair daily sunscreen with a gentle ingredient such as [niacinamide](/beauty-aesthetics/niacinamide-benefits/).
 
 ## Which Is Better for Deeper Skin Tones?
 
@@ -83,7 +83,7 @@ The FDA's [sun protection page](https://www.fda.gov/drugs/understanding-over-cou
 
 ## What About Reef Safety?
 
-Some places restrict certain chemical filters over concerns about coral reefs, most notably Hawaii, which restricts oxybenzone and octinoxate. If you're traveling, check local rules before you pack. Mineral sunscreens are a common choice for reef-sensitive destinations, though "reef safe" isn't a term the FDA defines, so check the active ingredients rather than the label.
+Some places restrict certain chemical filters over concerns about coral reefs, including Hawaii, which restricts oxybenzone and octinoxate. If you're traveling, check local rules before you pack. Mineral sunscreens are a common choice for reef-sensitive destinations, though "reef safe" isn't a term the FDA defines, so check the active ingredients rather than the label.
 
 ## How to Choose
 
@@ -100,7 +100,7 @@ Some places restrict certain chemical filters over concerns about coral reefs, m
 
 ## Sunscreen Around Treatments
 
-Sun protection matters even more when your skin is sensitized by exfoliating acids, retinoids or in-office procedures such as peels, microneedling or laser. Many providers tell patients to avoid direct sun and use a broad-spectrum SPF 30 or higher afterward, and a mineral formula is often easier to tolerate on freshly treated skin. Follow your own provider's aftercare instructions, since they know what was done. If you're still choosing a clinic, our guide on [how to choose a Botox injector](/beauty-aesthetics/how-to-choose-a-botox-injector/) covers the credential and safety questions to ask any aesthetic provider.
+Sun protection matters even more when your skin is sensitized by exfoliating acids, retinoids or in-office procedures such as peels, microneedling or laser. Many providers tell patients to avoid direct sun and use a broad-spectrum SPF 30 or higher afterward, and a mineral formula is often easier to tolerate on freshly treated skin. Follow your own provider's aftercare instructions, since they know what was done. If you're still choosing a clinic, the credential questions for [how to choose a Botox injector](/beauty-aesthetics/how-to-choose-a-botox-injector/) apply to any aesthetic provider.
 
 ## FAQs
 

@@ -18,7 +18,7 @@ draft: false
 
 # Hyaluronic Acid Benefits for Skin: What Serums Can Do and How to Use Them
 
-The main **hyaluronic acid benefits** for skin are better hydration and a plumper, smoother look. In a 60-day randomized trial of 76 women aged 30 to 60, creams with 0.1% hyaluronic acid (HA) improved skin hydration and elasticity at every molecular weight tested. Only the low molecular weight versions also significantly reduced wrinkle depth around the eyes.
+The main hyaluronic acid benefits for skin are better hydration and a plumper, smoother look. In a 60-day randomized trial of 76 women aged 30 to 60, creams with 0.1% hyaluronic acid (HA) improved skin hydration and elasticity at every molecular weight tested. Only the low molecular weight versions also significantly reduced wrinkle depth around the eyes.
 
 The condition is that topical HA works mostly on the surface. It holds water in the outer skin, so results are real but modest and fade if you stop. It won't match injectable fillers, which also contain HA but are placed under the skin by a clinician. HA is gentle and suits most skin types, including sensitive skin.
 
@@ -77,7 +77,7 @@ The authors suggested low molecular weight HA worked on wrinkles because it pene
 | Ingredient | Can you combine it? |
 |---|---|
 | Retinol | Yes. HA's hydration can help with retinoid dryness.  |
-| Niacinamide | Yes. Both are gentle and commonly layered. See our guide to [niacinamide benefits](/beauty-aesthetics/niacinamide-benefits/). |
+| Niacinamide | Yes. Both are gentle and commonly layered. Small trials support [niacinamide](/beauty-aesthetics/niacinamide-benefits/) for dark spots. |
 | Vitamin C | Yes. |
 | AHAs and BHAs | Yes. Apply exfoliating acids first if using both. |
 
@@ -95,7 +95,7 @@ Topical HA is generally well tolerated. Occasional redness or stinging is usuall
 | How long it lasts | While you use it | Months, depending on product and area |
 | Risk | Low | Bruising, swelling, and rare serious complications |
 
-If you're considering fillers, choosing a qualified injector matters. Our guide on [how to choose a Botox injector](/beauty-aesthetics/how-to-choose-a-botox-injector/) explains how to check credentials for any injectable treatment.
+If you're considering fillers, choosing a qualified injector matters. The credential checks for [how to choose a Botox injector](/beauty-aesthetics/how-to-choose-a-botox-injector/) apply to any injectable treatment.
 
 ## Hyaluronic Acid Supplements
 

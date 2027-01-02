@@ -18,7 +18,7 @@ draft: false
 
 # Registered Dietitian vs Nutritionist: Credentials, Rules and Which to See
 
-The main difference in **registered dietitian vs nutritionist** is regulation. A registered dietitian nutritionist (RDN) holds a national credential with fixed education, training and exam requirements. "Nutritionist" has no single national standard. Depending on the state, the word can describe a licensed professional, a board-certified specialist or someone with no formal training at all.
+The main difference in registered dietitian vs nutritionist is regulation. A registered dietitian nutritionist (RDN) holds a national credential with fixed education, training and exam requirements. "Nutritionist" has no single national standard. Depending on the state, the word can describe a licensed professional, a board-certified specialist or someone with no formal training at all.
 
 If you need nutrition care for a medical condition, or you want insurance to pay for it, start with an RDN or a licensed nutrition professional in your state. If you want general healthy-eating guidance, a credentialed nutritionist such as a Certified Nutrition Specialist (CNS) may also be a good fit. The deciding question isn't the job title. It's which credential the person holds and whether your state licenses it.
 
@@ -80,7 +80,7 @@ Some states license both dietitians and nutritionists. Others license only dieti
 | Sports performance | RDN with CSSD, or a CNS with sports experience | Specialty training helps |
 | General healthy eating, no condition | RDN or a credentialed nutritionist | Either can help; check credentials |
 
-If you're weighing an at-home nutrition test or a tailored meal plan, read our guide to [personalized nutrition](/wellness/personalized-nutrition/) first, then take the results to a qualified professional. For how nutrition fits wider consumer spending, see our [wellness statistics](/wellness/wellness-statistics-participation-spending/).
+If you're weighing an at-home nutrition test or a tailored meal plan, know what [personalized nutrition](/wellness/personalized-nutrition/) tests can and can't tell you, then take the results to a qualified professional. Nutrition is one of the biggest categories in US [wellness spending](/wellness/wellness-statistics-participation-spending/).
 
 ## Questions to Ask Before You Book
 

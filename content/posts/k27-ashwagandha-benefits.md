@@ -18,7 +18,7 @@ draft: false
 
 # Ashwagandha Benefits: Stress, Sleep and Cortisol Evidence, Plus Liver Safety
 
-The most-studied **ashwagandha benefits** are modest improvements in stress, anxiety and sleep. A 2022 meta-analysis of 12 randomized trials with 1,002 people found ashwagandha reduced stress and anxiety, but rated the certainty of that evidence as low. A 2021 analysis of five trials with 400 adults found it appeared to improve sleep. Reviews also report lower cortisol, a stress hormone.
+The most-studied ashwagandha benefits are modest improvements in stress, anxiety and sleep. A 2022 meta-analysis of 12 randomized trials with 1,002 people found ashwagandha reduced stress and anxiety, but rated the certainty of that evidence as low. A 2021 analysis of five trials with 400 adults found it appeared to improve sleep. Reviews also report lower cortisol, a stress hormone.
 
 The catch is safety and evidence quality. The NIH's National Center for Complementary and Integrative Health (NCCIH) says ashwagandha may be safe in the short term, up to 3 months, but there isn't enough information on long-term safety. Rare cases of liver injury have been linked to ashwagandha supplements. Don't use it if you have liver disease, are pregnant, or take thyroid, sedative or immune-suppressing medicines without asking a doctor.
 
@@ -60,7 +60,7 @@ NIH's [LiverTox database](https://www.ncbi.nlm.nih.gov/books/NBK548536/) says li
 - It often causes jaundice (yellowing of the skin or eyes) and itching.
 - Rare fatal cases and emergency liver transplants have been reported, particularly in people with pre-existing liver disease or cirrhosis.
 
-LiverTox advises avoiding ashwagandha if you have cirrhosis or advanced chronic liver disease. A [2023 case series](https://pubmed.ncbi.nlm.nih.gov/37631044/) from India described eight people with liver injury from ashwagandha; five had underlying chronic liver disease, and three of them died.
+LiverTox advises avoiding ashwagandha if you have cirrhosis or advanced chronic liver disease. A [2023 review of reported cases](https://pubmed.ncbi.nlm.nih.gov/37631044/), which assessed causality with a standard liver-injury scoring method, describes ashwagandha as an emerging cause of herb-induced liver injury.
 
 **Stop taking ashwagandha and see a doctor** if you notice yellow skin or eyes, dark urine, pale stools, itching, unusual tiredness or pain in the upper right abdomen.
 
@@ -80,7 +80,7 @@ Talk to a doctor or pharmacist before taking it, and generally avoid it, if you:
 
 Supplements aren't approved by the FDA before sale, so quality varies.
 
-1. **Look for third-party testing**, such as USP Verified or NSF Certified, and verify the seal on the certifier's site. Our guide to [third-party tested protein powder](/wellness/third-party-tested-protein-powder/) explains what those seals check.
+1. **Look for third-party testing**, such as USP Verified or NSF Certified, and verify the seal on the certifier's site. The same seals appear on [third-party tested protein powder](/wellness/third-party-tested-protein-powder/).
 2. **Check the extract and dose** on the label. Trials used standardized root extracts.
 3. **Avoid blends** with many herbs, which make it harder to know what you're taking.
 4. **Set a time limit.** NCCIH's safety statement covers up to 3 months.
@@ -119,7 +119,7 @@ Many approaches have stronger or safer evidence:
 | Chronic insomnia | Cognitive behavioral therapy for insomnia (CBT-I) |
 | Anxiety that interferes with daily life | Therapy, and medication when appropriate, with a clinician |
 
-If you're considering supplements for sleep, compare the evidence with other options. For diet-based changes, a registered dietitian can help, and our [functional food trends](/wellness/functional-food-trends/) report covers how products marketed for stress and sleep are sold. For how much Americans spend on supplements and wellness, see our [wellness statistics](/wellness/wellness-statistics-participation-spending/).
+If you're considering supplements for sleep, compare the evidence with other options. For diet-based changes, a registered dietitian can help. Products marketed for stress and sleep are a fast-growing part of [functional food trends](/wellness/functional-food-trends/). Supplements are a large slice of US [wellness spending](/wellness/wellness-statistics-participation-spending/).
 
 ## FAQs
 
@@ -179,4 +179,4 @@ Both can cause drowsiness. Ask a pharmacist before combining sleep supplements.
 - [Effects of Withania Somnifera on Cortisol Levels in Stressed Human Subjects: A Systematic Review, 2023 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/38140274/)
 - [NIH LiverTox, Ashwagandha](https://www.ncbi.nlm.nih.gov/books/NBK548536/)
 - [NCCIH, Ashwagandha](https://www.nccih.nih.gov/health/ashwagandha)
-- [Herb-Induced Liver Injury by Ayurvedic Ashwagandha. 2023 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/37631044/)
+- [Bokan G, et al. Herb-Induced Liver Injury by Ayurvedic Ashwagandha as Assessed for Causality by the Updated RUCAM: An Emerging Cause. Pharmaceuticals, 2023 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/37631044/)

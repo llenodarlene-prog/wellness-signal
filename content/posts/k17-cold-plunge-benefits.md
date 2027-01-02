@@ -18,7 +18,7 @@ draft: false
 
 # Cold Plunge Benefits: What a 2025 Review of 11 Trials Found
 
-The evidence for **cold plunge benefits** is real but narrower than the hype. A 2025 systematic review in *PLOS ONE* pooled 11 randomized trials with 3,177 participants. It found cold-water immersion reduced stress about 12 hours afterward and was linked to better sleep quality and quality of life. It didn't improve mood, it had no measurable effect on immunity, and it caused a short-term rise in inflammation.
+The evidence for cold plunge benefits is real but narrower than the hype. A 2025 systematic review in *PLOS ONE* pooled 11 randomized trials with 3,177 participants. It found cold-water immersion reduced stress about 12 hours afterward and was linked to better sleep quality and quality of life. It didn't improve mood, it had no measurable effect on immunity, and it caused a short-term rise in inflammation.
 
 So a cold plunge may help you feel less stressed later in the day, but it isn't a proven treatment for anything. The authors called the evidence limited: few trials, small samples and little diversity. Cold water also carries real risks, especially for people with heart conditions. Start short, never plunge alone, and ask a doctor first if you have heart disease or high blood pressure.
 
@@ -59,7 +59,7 @@ The trial wasn't blinded and relied on self-reports, and the authors said it cou
 | Cold plunge or ice bath | Sitting in cold water up to the chest or neck | A bag of ice to thousands for a tub | Included in the 2025 review |
 | Contrast therapy | Alternating hot and cold | Spa fees or home setup | Mostly sports recovery studies |
 
-If you want to try alternating heat and cold, our guide to [contrast therapy](/longevity-recovery/contrast-therapy/) explains how it works. For the heat side, see our [sauna vs steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/) comparison.
+Alternating heat and cold is called [contrast therapy](/longevity-recovery/contrast-therapy/). For the heat side, a [sauna and a steam room](/longevity-recovery/sauna-vs-steam-room-benefits-differences/) differ in temperature and humidity.
 
 ## Cold Plunging and Workout Recovery
 

@@ -18,7 +18,7 @@ draft: false
 
 # Mental Health Days: How to Take One, What to Tell Your Boss and What the Data Shows
 
-**Mental health days** are days off used to rest and recover from stress, burnout or a mental health condition, rather than a physical illness. Most US employers don't have a separate "mental health day" policy. Instead, you usually use sick leave or paid time off (PTO), depending on your employer's rules and your state's sick leave law.
+Mental health days are days off used to rest and recover from stress, burnout or a mental health condition, rather than a physical illness. Most US employers don't have a separate "mental health day" policy. Instead, you usually use sick leave or paid time off (PTO), depending on your employer's rules and your state's sick leave law.
 
 You generally don't have to explain why you're taking a sick day in detail. Many workers don't: in the 2025 NAMI workplace poll, only **13%** of workers said they had told a manager that their mental health was suffering because of work demands. A day off can help you reset, but if stress or low mood lasts for weeks, a day off isn't enough, and it's worth talking to a professional or your employee assistance program.
 
@@ -71,13 +71,13 @@ A mental health day works best when it's genuinely restful. Ideas include:
 
 Consider more support if:
 
-- You feel exhausted, detached or cynical about work most days. Our guide to [employee burnout](/work-wellness/employee-burnout/) covers the signs.
+- You feel exhausted, detached or cynical about work most days. Those are common signs of [employee burnout](/work-wellness/employee-burnout/).
 - Stress or low mood lasts for more than two weeks.
 - You have trouble sleeping, eating or concentrating.
 - You're using alcohol or other substances to cope.
 - You have thoughts of harming yourself. Call or text **988** in the US to reach the Suicide & Crisis Lifeline.
 
-Many employers offer free, confidential counseling through an employee assistance program. Our guide to [employee assistance programs](/work-wellness/employee-assistance-programs/) explains how EAPs work and what they typically cover.
+Many employers offer free, confidential counseling through an employee assistance program. [Employee assistance programs](/work-wellness/employee-assistance-programs/) usually cover a few free counseling sessions.
 
 ## Returning to Work After a Mental Health Day
 
@@ -109,7 +109,7 @@ Eligibility rules apply, and details depend on your situation. Talk to HR or an 
 | Promote the EAP | Many employees don't know it exists |
 | Train managers | Helps them respond supportively |
 
-For data on how many employers offer wellness programs and how many workers use them, see our [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
+Access and use both vary, according to [workplace wellness statistics](/work-wellness/workplace-wellness-statistics-access-participation/).
 
 ## FAQs
 
