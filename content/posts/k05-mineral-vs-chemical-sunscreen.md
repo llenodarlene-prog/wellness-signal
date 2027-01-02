@@ -41,7 +41,7 @@ The FDA's [sunscreen Q&A](https://www.fda.gov/drugs/understanding-over-counter-m
 - **Not GRASE:** PABA and trolamine salicylate, because of safety concerns.
 - **More data needed:** cinoxate, dioxybenzone, ensulizole, homosalate, meradimate, octinoxate, octisalate, octocrylene, padimate O, sulisobenzone, oxybenzone and avobenzone.
 
-On September 10, 2026, the FDA issued a final order removing PABA and trolamine salicylate from the sunscreen monograph, saying their risks outweigh their benefits. It said it isn't aware of any marketed product that contains them. The proposals for the mineral filters and the 12 chemical filters are still pending, so all remain legal to sell.
+In September 2026, the FDA issued a final order removing PABA and trolamine salicylate from the sunscreen monograph, saying their risks outweigh their benefits. It said it isn't aware of any marketed product that contains them. The proposals for the mineral filters and the 12 chemical filters are still pending, so all remain legal to sell.
 
 "More data needed" means the manufacturers haven't yet submitted the studies the FDA now requires, such as absorption and long-term safety tests. It doesn't mean the FDA has found harm.
 
@@ -153,6 +153,8 @@ It's a sunscreen filter the FDA added in June 2026, the first new one in about 2
 "Reef safe" isn't an FDA-defined term. Mineral filters avoid the oxybenzone and octinoxate restricted in Hawaii, but check the full ingredient list.
 
 ## Sources
+
+*Figures and sources checked January 2, 2027.*
 
 - [FDA, Questions and Answers: FDA Posts Deemed Final Order and Proposed Order for Over-the-Counter Sunscreen](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-posts-deemed-final-order-and-proposed-order-over-counter-sunscreen). Updated September 10, 2026.
 - [FDA, Sunscreen: How to Help Protect Your Skin From the Sun](https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun). Updated October 16, 2026.

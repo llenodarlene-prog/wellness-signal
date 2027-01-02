@@ -185,5 +185,7 @@ No. It controls your breathing, while mindfulness meditation observes it. The 20
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Balban MY, Neri E, Kogon MM, et al. Brief Structured Respiration Practices Enhance Mood and Reduce Physiological Arousal. Cell Rep Med, 2023 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/36630953/)
 - [Stanford Medicine, Cyclic Sighing Can Help Breathe Away Anxiety, 2023](https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html)

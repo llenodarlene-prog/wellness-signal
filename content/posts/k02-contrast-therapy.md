@@ -178,6 +178,8 @@ Trials used 1 to 4 sessions spaced 24 hours apart. There's no proven ideal frequ
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Bieuzen F, Bleakley CM, Costello JT. Contrast Water Therapy and Exercise Induced Muscle Damage: A Systematic Review and Meta-Analysis. PLOS ONE, 2013](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0062356)
 - [Cochrane, Does Cold Water Immersion Help Recovery After Exercise?](https://www.cochrane.org/CD008262/MUSC_cold-water-immersion-help-recovery-after-exercise)
 - [Bleakley C et al. Cold-Water Immersion (Cryotherapy) for Preventing and Treating Muscle Soreness After Exercise. PubMed](https://pubmed.ncbi.nlm.nih.gov/22336838/)

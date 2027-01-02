@@ -81,7 +81,7 @@ The IRS set the 2027 figures in [Revenue Procedure 2026-24](https://www.irs.gov/
 
 People 55 or older can contribute an extra $1,000 catch-up. You need to be covered by a qualifying high-deductible health plan (HDHP) to contribute.
 
-**A worked example:** say you're in a 22% federal tax bracket and contribute the full $4,500 self-only limit. Because HSA contributions are pre-tax or deductible, the federal income tax saving is 22% × $4,500 = **$990** for the year, before any state tax effects. If you then use $300 of it on an ineligible gym membership, that $300 becomes taxable income, and if you're under 65, it generally faces an additional 20% tax, or 20% × $300 = **$60** on top.
+**A worked example:** say you're in a 22% federal tax bracket and contribute the full $4,500 self-only limit. Because HSA contributions are pre-tax or deductible, the federal income tax saving is 22% × $4,500 = **$990** for the year, before any state tax effects. If you then use $300 of it on an ineligible gym membership, that $300 becomes taxable income, and if you're under 65, it generally faces an additional 20% tax, as [IRS Publication 969](https://www.irs.gov/publications/p969) explains, or 20% × $300 = **$60** on top.
 
 ## Wearables, Tests and Devices
 
@@ -165,5 +165,8 @@ Start with IRS Publication 502, then your HSA or FSA administrator's eligible-ex
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [IRS, Publication 502: Medical and Dental Expenses](https://www.irs.gov/publications/p502). 2025 edition, checked January 1, 2027.
 - [IRS, Revenue Procedure 2026-24 (2027 HSA limits)](https://www.irs.gov/pub/irs-drop/rp-26-24.pdf)
+- [IRS, Publication 969: Health Savings Accounts and Other Tax-Favored Health Plans](https://www.irs.gov/publications/p969). Taxable distributions and the additional 20% tax.

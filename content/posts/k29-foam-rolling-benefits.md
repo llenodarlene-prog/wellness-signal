@@ -188,6 +188,8 @@ People with osteoporosis, clotting disorders or recent injuries should check wit
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Wiewelhove T, Döweling A, Schneider C, et al. A Meta-Analysis of the Effects of Foam Rolling on Performance and Recovery. Front Physiol, 2019 (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6465761/)
 - [Frontiers in Physiology, full text](https://www.frontiersin.org/articles/10.3389/fphys.2019.00376/full)
 - [PubMed record 31024339](https://pubmed.ncbi.nlm.nih.gov/31024339/)

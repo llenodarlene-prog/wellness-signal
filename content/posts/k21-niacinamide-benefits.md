@@ -171,5 +171,7 @@ Often, yes, at lower percentages. Patch test first.
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Bissett DL, Oblong JE, Berge CA. Niacinamide: A B Vitamin That Improves Aging Facial Skin Appearance. Dermatol Surg, 2005 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/16029679/)
 - [Hakozaki T, Minwalla L, Zhuang J, et al. The Effect of Niacinamide on Reducing Cutaneous Pigmentation and Suppression of Melanosome Transfer. Br J Dermatol, 2002](https://academic.oup.com/bjd/article/147/1/20/6628642)

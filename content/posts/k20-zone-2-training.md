@@ -164,6 +164,8 @@ No. Lab tests are most precise, but the talk test works for most people.
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Storoschuk KL, Moran-MacDonald A, Gibala MJ, Gurd BJ. Much Ado About Zone 2. Sports Med, 2025 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/40560504/)
 - [What Is "Zone 2 Training"? Experts' Viewpoint on Definition, Training Methods, and Expected Adaptations, 2025 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/40010355/)
 - [Zone 2 Intensity: A Critical Comparison of Individual Variability in Different Submaximal Exercise Intensity Boundaries, 2025 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/40225831/)

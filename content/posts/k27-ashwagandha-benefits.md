@@ -186,6 +186,8 @@ Both can cause drowsiness. Ask a pharmacist before combining sleep supplements.
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Ashwagandha for Anxiety and Stress: Systematic Review and Meta-Analysis. Phytother Res, 2022 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/36017529/)
 - [Effects of Ashwagandha (Withania Somnifera) on Stress and Anxiety: A Systematic Review and Meta-Analysis. Explore, 2024 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/39348746/)
 - [Effect of Ashwagandha (Withania Somnifera) Extract on Sleep: A Systematic Review and Meta-Analysis. PLOS ONE, 2021 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/34559859/)

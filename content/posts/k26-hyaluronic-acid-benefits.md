@@ -190,5 +190,7 @@ Hydration can feel immediate. The 2011 trial measured results over 60 days.
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Pavicic T, Gauglitz GG, Lersch P, et al. Efficacy of Cream-Based Novel Formulations of Hyaluronic Acid of Different Molecular Weights in Anti-Wrinkle Treatment. J Drugs Dermatol, 2011 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/22052267/)
 - [Efficacy of a New Topical Nano-Hyaluronic Acid in Humans. J Clin Aesthet Dermatol, 2014 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/24688623/)

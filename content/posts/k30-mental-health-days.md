@@ -175,6 +175,8 @@ A day off can help you recover, but burnout usually needs changes at work too.
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [NAMI, The 2025 NAMI Workplace Mental Health Poll](https://www.nami.org/research/publications-reports/survey-reports/the-2025-nami-workplace-mental-health-poll/)
 - [HR Dive, Workers Lie About Sick Days to Take Time Off](https://www.hrdive.com/news/workers-lie-about-sick-days-time-off/753910/)
 - [APA, 2023 Work in America Survey: Workplaces as Engines of Psychological Health and Well-Being](https://www.apa.org/pubs/reports/work-in-America/2023-workplace-health-well-being)

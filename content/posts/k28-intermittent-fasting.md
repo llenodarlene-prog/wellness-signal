@@ -2,7 +2,7 @@
 content_id: WS-K28
 type: Article
 title: "Intermittent Fasting: Methods, What a 99-Trial Analysis Found and Who Should Avoid It"
-seo_title: "Intermittent Fasting: Methods, Evidence and Who Should Avoid It"
+seo_title: "Intermittent Fasting: Methods, Evidence and Risks"
 description: "A 2025 BMJ analysis of 99 trials found intermittent fasting works about as well as standard calorie cutting for weight loss. Methods, evidence and risks."
 primary_keyword: intermittent fasting
 keywords: intermittent fasting, intermittent fasting for weight loss, 16:8 fasting, alternate day fasting, 5:2 diet, time-restricted eating, is intermittent fasting safe
@@ -190,6 +190,8 @@ Eating enough protein and strength training help protect muscle during any weigh
 Balanced meals with protein, vegetables, fiber-rich carbs and healthy fats.
 
 ## Sources
+
+*Figures and sources checked January 2, 2027.*
 
 - [Intermittent Fasting Strategies and Their Effects on Body Weight and Other Cardiometabolic Risk Factors: Systematic Review and Network Meta-Analysis of Randomised Clinical Trials. BMJ, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12175170/)
 - [Cochrane, Intermittent Fasting for Adults With Overweight or Obesity (PubMed)](https://pubmed.ncbi.nlm.nih.gov/41692034/)

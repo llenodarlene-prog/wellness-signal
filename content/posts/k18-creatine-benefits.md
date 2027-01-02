@@ -2,7 +2,7 @@
 content_id: WS-K18
 type: Article
 title: "Creatine Benefits: Strength, Muscle, Dosage and Safety"
-seo_title: "Creatine Benefits: What the Research Shows on Muscle and Safety"
+seo_title: "Creatine Benefits: Research on Muscle, Dosage and Safety"
 description: "In 22 trials of older adults, creatine plus strength training added 1.37 kg of lean mass vs training alone. See the dose used in studies and the safety data."
 primary_keyword: creatine benefits
 keywords: creatine benefits, what does creatine do, creatine dosage, creatine side effects, creatine for women, creatine for older adults, creatine loading
@@ -159,6 +159,8 @@ Not for building muscle. The gains in studies came with resistance training.
 A meta-analysis of 22 trials in adults aged 57 to 70 on average found more lean mass and strength with training.
 
 ## Sources
+
+- [van der Merwe J, Brooks NE, Myburgh KH. Three Weeks of Creatine Monohydrate Supplementation Affects Dihydrotestosterone to Testosterone Ratio in College-Aged Rugby Players. Clin J Sport Med, 2009 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/19741313/)
 
 - [Kreider RB, Kalman DS, Antonio J, et al. International Society of Sports Nutrition Position Stand: Safety and Efficacy of Creatine Supplementation in Exercise, Sport, and Medicine. JISSN, 2017 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/28615996/)
 - [Chilibeck PD, Kaviani M, Candow DG, Zello GA. Effect of Creatine Supplementation During Resistance Training on Lean Tissue Mass and Muscular Strength in Older Adults: A Meta-Analysis. Open Access J Sports Med, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5679696/)

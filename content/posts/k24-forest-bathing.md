@@ -174,5 +174,8 @@ Generally yes. Tell someone where you're going, stay on trails and check for tic
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Antonelli M, Barbieri G, Donelli D. Effects of Forest Bathing (Shinrin-Yoku) on Levels of Cortisol as a Stress Biomarker: A Systematic Review and Meta-Analysis. Int J Biometeorol, 2019 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/31001682/)
 - [Ideno Y, Hayashi K, Abe Y, et al. Blood Pressure-Lowering Effect of Shinrin-Yoku (Forest Bathing): A Systematic Review and Meta-Analysis. BMC Complement Altern Med, 2017 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/28814305/)
+- [Yi Y, Seo E, An J. Does Forest Therapy Have Physio-Psychological Benefits? A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Int J Environ Res Public Health, 2022 (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9518146/)
