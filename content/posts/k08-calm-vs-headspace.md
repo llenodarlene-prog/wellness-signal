@@ -68,6 +68,14 @@ If you never want to pay, both are outclassed by fully free apps. Our comparison
 
 **Headspace** is built around structured courses. You start with basics and work through themed series on stress, focus, relationships and more, often led by former Buddhist monk and co-founder Andy Puddicombe. It suits people who want a clear path and a daily habit.
 
+{{carousel: Headspace app screenshots}}
+
+![Headspace app Today tab with a Start your day suggestion and Favorites and Recent shortcuts](shot-headspace-home "Screenshot: Headspace app, Today tab, January 2027.")
+
+![Headspace app Meditate tab with Today's Meditation, courses and singles and beginning meditation](shot-headspace-meditation "Screenshot: Headspace app, Meditate tab, January 2027.")
+
+{{/carousel}}
+
 **Calm** offers meditation too, including a "Daily Calm" session and programs on topics such as anxiety and self-esteem, but it's less course-driven. It leans more toward relaxation, breathing exercises, music and soundscapes.
 
 ## Sleep Content Compared
