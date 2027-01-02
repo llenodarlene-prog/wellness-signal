@@ -69,6 +69,14 @@ Treat any tracker's stage totals as estimates. Sleep audio and wind-down routine
 
 **Apple Watch.** According to [Apple Support](https://support.apple.com/en-us/108906), the Apple Watch tracks Awake, REM, Core and Deep sleep. It gives a Sleep Score from 0 to 100 each morning, built from duration (50 points), bedtime consistency over the last 13 nights (30 points) and interruptions (20 points). You need to wear it for at least an hour of sleep and charge it to at least 30% before bed. Apple Watch Series 9 and later, Ultra 2 and later, and SE 3 can also send sleep apnea notifications, which Apple says are intended to detect signs of moderate to severe sleep apnea. They aren't a diagnosis.
 
+{{carousel: Sleep Features Compared screenshots}}
+
+![Oura app Readiness screen on an iPhone showing the daily readiness score and contributors](shot-oura-readiness "Screenshot: Oura Member Care, January 2, 2027.")
+
+![Apple Health Sleep screen on an iPhone showing time in each sleep stage](shot-apple-health-sleep "Screenshot: Apple Support, January 2, 2027.")
+
+{{/carousel}}
+
 **Oura.** Oura gives Sleep, Readiness and Activity scores. According to [Oura's membership page](https://support.ouraring.com/hc/en-us/articles/4409086524819-Oura-Membership), without a membership you only see the three daily scores, battery and basic settings. Detailed sleep analysis, trends and most insights need the membership. New members get one included month, which starts when you pair the ring.
 
 If you'd rather add a dedicated app to your watch, our roundup of [sleep apps for Apple Watch](/mind-sleep/best-sleep-apps-apple-watch/) compares options.
@@ -82,6 +90,14 @@ An Apple Watch has no subscription for sleep features, so its two-year cost is t
 ## Battery and Comfort
 
 This is often the deciding factor. The Oura Ring 4 lasts 5 to 8 days and is light enough that most people forget it's there. The Apple Watch Series 12 lasts up to 24 hours, so you need to charge it during the day, for example while you shower and dress, to keep it on overnight. The Ultra 4 lasts up to 50 hours, which makes overnight wear easier. Some people also find a watch uncomfortable in bed.
+
+{{carousel: Battery and Comfort screenshots}}
+
+![Oura Ring 4 smart ring product photo from Oura](shot-oura-ring-4 "Photo: Oura, January 2, 2027.")
+
+![Apple Watch product photo from the Apple Store](shot-apple-watch-series "Photo: Apple, January 2, 2027.")
+
+{{/carousel}}
 
 ## Which Should You Choose?
 

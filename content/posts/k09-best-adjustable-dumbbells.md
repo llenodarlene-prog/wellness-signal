@@ -56,6 +56,8 @@ We focused on sets that cover a real range for home strength training and publis
 
 The [SelectTech 552](https://www.bowflex.com/selecttech/552/100131.html) is the best-known adjustable dumbbell. You turn a dial at each end to choose from 15 settings between 5 and 52.5 pounds. Steps are 2.5 pounds up to 25 pounds, then 5 pounds above that, which suits beginners who need small jumps on light lifts.
 
+![BowFlex SelectTech 552 dumbbell pair on a US retailer product page](shot-bowflex-552 "Screenshot: BowFlex via Dick’s Sporting Goods, January 2, 2027.")
+
 - **Size:** 16.9 by 8.3 by 9 inches per dumbbell, so it's long. Some people find it bulky for curls and presses close to the body.
 - **Warranty:** 2 years on parts, with paid protection plans available.
 - **Watch for:** Bowflex's footnote says individual weight settings may vary.
@@ -68,19 +70,27 @@ The [SelectTech 1090](https://www.bowflex.com/products/bowflex-results-series-10
 
 The [PowerBlock Pro 100 EXP](https://powerblock.com/products/pro-100-exp-adjustable-dumbbells) uses a block-shaped design with a magnetic selector pin. You buy the stage you need, starting at 40 pounds per dumbbell for $539, and add expansion kits up to 100 pounds. Increments are 2.5 or 5 pounds. PowerBlock says it replaces 30 pairs of dumbbells and takes about 1.75 feet of floor space. It has a 5-year limited warranty for residential use.
 
+![PowerBlock Pro 100 EXP Stage 1 adjustable dumbbell set](shot-powerblock-pro-100 "Photo: PowerBlock via Gym Emotion, January 2, 2027.")
+
 The full 100-pound configuration is listed at $1,196, so check whether you'll really need it before paying up front.
 
 ### Ironmaster Quick-Lock: Best Long-Term Value for Serious Lifters
 
 The [Ironmaster Quick-Lock](https://www.ironmaster.com/products/quick-lock-adjustable-dumbbells-75-original) uses traditional plates held by a locking screw that needs only a partial turn. The 75-pound set offers 2.5-pound steps from 5 to 75 pounds and can be expanded to 120 or 165 pounds with add-on kits. It carries a lifetime warranty. Changing weight takes longer than a dial, but the design is simple and durable. Ironmaster also lists a 45-pound set for $499.
 
+![Ironmaster Quick-Lock adjustable dumbbells product page](shot-ironmaster-quick-lock "Screenshot: Ironmaster, January 2, 2027.")
+
 ### REP QuickDraw: Best Budget Pick With a Lifetime Warranty
 
 The [REP QuickDraw](https://repfitness.com/products/quickdraw-adjustable-dumbbell-lb) comes in pair sizes of 30, 40, 50 or 60 pounds. Steel "Lock-N-Load" switches let you change weight quickly, and micro-plates give 2.5-pound steps. A 60-pound pair is $350.99, the lowest price per pound in this comparison, with a lifetime warranty for the original buyer. REP's page didn't list dumbbell dimensions, so check fit if space is tight.
 
+![REP Fitness QuickDraw adjustable dumbbell product photo](shot-rep-quickdraw "Photo: REP Fitness, January 2, 2027.")
+
 ### Core Home Fitness: Best Twist-Handle Design
 
 The [Core Home Fitness set](https://corehomefitness.com/products/adjustable-dumbbell-set) adjusts by twisting the handle, with 10 settings from 5 to 50 pounds in 5-pound steps. At 14.5 inches long, it's shorter than the Bowflex 552. It has a 2-year parts warranty. Its collection page showed the set as sold out when we checked, though the product page allowed ordering.
+
+![Core Home Fitness adjustable dumbbell set product page](shot-core-home-fitness "Screenshot: Core Home Fitness, January 2, 2027.")
 
 ## Which Should You Choose?
 

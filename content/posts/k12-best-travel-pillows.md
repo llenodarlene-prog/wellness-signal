@@ -58,21 +58,31 @@ Sale prices were live on January 1, 2027 and may change. "Not listed" means we c
 
 The [Trtl Pillow Plus](https://trtltravel.com/products/trtl-pillow-plus) wraps around your neck like a scarf, with a support inside that braces your head on one side. It weighs 9 ounces and measures 8.7 by 8.7 by 3.6 inches. It's made of hypoallergenic fleece with cushioning foam, and you can remove the support and machine wash it on a cold cycle. Trtl offers a 100-day money-back guarantee with free US returns. Trtl also sells a simpler Trtl Travel Pillow, listed at $54.99.
 
+![Trtl Pillow Plus travel pillow gallery photo](shot-trtl-pillow-plus "Photo: Trtl, January 2, 2027.")
+
 ### Cabeau Evolution S3: Best Budget Memory Foam Pick
 
 The [Cabeau Evolution S3](https://www.cabeau.com/products/evolution-s3-neck-pillow) is a memory foam U-shape with raised sides and a front support, at $39.99. It comes with a travel case that compresses it to about a third of its size, and its cover is removable and machine washable on cool. Cabeau offers a lifetime warranty if you register with its club within 30 days, covering one replacement a year.
+
+![Cabeau Evolution S3 neck pillow lifestyle photo](shot-cabeau-evolution-s3 "Photo: Cabeau, January 2, 2027.")
 
 ### J-Pillow: Best for Forward Head Drop
 
 The [J-Pillow](https://www.j-pillow.com/) uses a J shape that supports your chin and the side of your head. It lists at $89.95, with a sale price of $69.95 when we checked. J-Pillow says it's fully machine washable and that its bag compresses it to half its size. It offers a 100-day money-back guarantee.
 
+![J-Pillow travel pillow product photo with brand annotations](shot-j-pillow "Photo: J Pillow, January 2, 2027.")
+
 ### Ostrich Pillow Go: Two Sizes
 
 The [Ostrich Pillow Go](https://www.ostrichpillow.com/products/go) is a U-shaped pillow sold in Regular and Small sizes at $69, useful if standard pillows feel too big. It comes with 100-day returns and a 2-year warranty. We couldn't find material, weight or care details on its page, so check before you buy.
 
+![Ostrichpillow Go neck pillow product photo](shot-ostrichpillow-go "Photo: Ostrichpillow, January 2, 2027.")
+
 ### Travelrest Nest: Simple Memory Foam U-Shape
 
 The [Travelrest Nest](https://travelrest.net/) is a memory foam U-shape listed at $49.99, with a lower price of $39.95 shown when we checked. Travelrest sells replacement covers for $6.95 and offers 30-day returns.
+
+![Travelrest Nest memory foam travel pillow product page](shot-travelrest-nest "Screenshot: Travelrest, January 2, 2027.")
 
 ## Travel Pillow Tips
 

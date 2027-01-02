@@ -58,17 +58,25 @@ Steelcase's pages didn't show prices when we checked, and Branch's page didn't l
 
 The [IKEA MARKUS](https://www.ikea.com/us/en/p/markus-office-chair-vissle-dark-gray-90289172/) costs $299.99 and comes with a 10-year limited warranty and a 365-day full-refund return window, the longest return period here. It offers adjustable seat height, tilt tension, a 3-position tilt lock and built-in lumbar support, and it's tested for 276 pounds. The trade-off is fixed armrests and no seat-depth adjustment, which OSHA's checklist includes. It suits average-height users who mainly need good lower-back support.
 
+![IKEA MARKUS office chair product page](shot-ikea-markus "Screenshot: IKEA, January 2, 2027.")
+
 ### Branch Ergonomic Chair: Popular Mid-Price Option
 
 The [Branch Ergonomic Chair](https://www.branchfurniture.com/products/ergonomic-chair) costs $369 and is listed as best for people 5'2" to 6'2" and up to 275 pounds. It has a 4.5-star rating from more than 7,000 reviews on Branch's site. We couldn't read its full adjustment list, warranty or trial terms, so check those before buying.
+
+![Branch Ergonomic Chair product photo](shot-branch-ergonomic-chair "Photo: Branch, January 2, 2027.")
 
 ### Autonomous ErgoChair Pro: Most Adjustment for the Price
 
 The [ErgoChair Pro](https://www.autonomous.ai/office-chairs/ergonomic-chair) costs $499 and lists 9 adjustment points, including 6 inches of lumbar travel and a 22-degree recline with 5 lock positions. It supports 300 pounds and carries a lifetime limited warranty for the original purchaser. Returns are free within 30 days in the US, but Autonomous charges a 30% restocking fee if you don't return it in the original packaging, so keep the box.
 
+![Autonomous ErgoChair Pro product page](shot-autonomous-ergochair-pro "Screenshot: Autonomous, January 2, 2027.")
+
 ### Herman Miller Aeron: Best for Fit Range and Warranty
 
 The [Herman Miller Aeron](https://store.hermanmiller.com/office-chairs/aeron-chair) comes in three sizes, which matters more than most features.
+
+![Herman Miller Aeron office chair product photo](shot-herman-miller-aeron "Photo: Herman Miller, January 2, 2027.")
 
 | Aeron size | Seat height range | Chair weight | Capacity |
 |---|---|---|---|
@@ -82,9 +90,19 @@ You can choose basic back support, adjustable lumbar over a 4.5-inch range, or P
 
 The [Embody](https://store.hermanmiller.com/home-office-chairs/embody-chair/4737.html?lang=en_US) starts at $2,395 in its base configuration, with fully adjustable arms (6.5 to 11.5 inches high), adjustable seat height and depth, a 300-pound capacity, a 12-year warranty and 30-day returns.
 
+![Herman Miller Embody office chair product photo](shot-herman-miller-embody "Photo: Herman Miller, January 2, 2027.")
+
 ### Steelcase Leap and Series 1: Best for Larger Users
 
 The [Steelcase Leap](https://www.steelcase.com/products/office-chairs/leap/) is rated for up to 400 pounds, with a Leap Plus version up to 500 pounds, the highest capacity in this guide. It has adjustable lumbar with a lower-back firmness dial, arms that adjust in height, depth, width and pivot, and a recline with four stops and an upright lock. The [Series 1](https://www.steelcase.com/products/office-chairs/steelcase-series-1) is a simpler model with adjustable lumbar, seat height and depth, and a weight-activated recline, also rated to 400 pounds. Both carry a 12-year warranty. Steelcase's store didn't show prices when we checked.
+
+{{carousel: Steelcase Leap and Series 1 screenshots}}
+
+![Steelcase Leap office chair product photo](shot-steelcase-leap "Photo: Steelcase, January 2, 2027.")
+
+![Steelcase Series 1 office chair product photo](shot-steelcase-series-1 "Photo: Steelcase, January 2, 2027.")
+
+{{/carousel}}
 
 ## How to Choose
 

@@ -153,6 +153,8 @@ Health coaches can usually offer general guidance, but rules on individualized n
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Commission on Dietetic Registration, New Graduate Degree Eligibility Requirement Effective January 1, 2024](https://www.cdrnet.org/new-graduate-degree-eligibility-requirement-effective-january-1-2024)
 - [Academy of Nutrition and Dietetics, About RDNs and NDTRs](https://www.eatright.org/about-rdns-and-ndtrs)
 - [American Nutrition Association, Become a CNS](https://www.theana.org/become-a-cns/)

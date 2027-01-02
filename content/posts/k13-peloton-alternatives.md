@@ -35,6 +35,8 @@ The difference adds up. Over two years, a Peloton Cross Training Bike with All-A
 | Peloton App One | $12.99 a month on the web after the intro offer |
 | Peloton App+ | $28.99 a month after the intro offer |
 
+![Peloton Bike product photo from the Peloton shop](shot-peloton-bike "Photo: Peloton, January 2, 2027.")
+
 Source: [Peloton bikes](https://www.onepeloton.com/bikes), [membership](https://www.onepeloton.com/membership) and [app](https://www.onepeloton.com/app) pages. Peloton says its bike still works without a membership, but you won't get classes or saved workout history. App One includes unlimited strength, yoga and meditation plus 3 cardio equipment classes a month; App+ adds unlimited cardio classes on any bike.
 
 ## Peloton Alternatives Compared
@@ -67,6 +69,8 @@ These totals use list prices and ignore tax, delivery, intro offers and free tri
 
 The [Schwinn IC4](https://www.schwinnfitness.com/products/schwinn-ic4-indoor-cycling-bike) has 100 magnetic resistance levels and a backlit LCD console, and works with the Peloton, Zwift and JRNY apps on your own tablet. Schwinn says it needs "zero subscriptions" to ride. It carries a 10-year frame warranty and 3 years on mechanical parts and electronics.
 
+![Schwinn IC4 indoor cycling bike product photo](shot-schwinn-ic4 "Photo: Schwinn Fitness, January 2, 2027.")
+
 ### Bowflex C6: Same Idea, Same Warranty
 
 The [Bowflex C6](https://www.bowflex.com/products/c6-bike) mirrors the IC4 closely: 100 magnetic levels, an LCD console, app compatibility with Peloton, Zwift and JRNY, and the same warranty terms. Bowflex's FAQ says no subscription is required. Choose between the two on price and availability.
@@ -75,13 +79,19 @@ The [Bowflex C6](https://www.bowflex.com/products/c6-bike) mirrors the IC4 close
 
 [Echelon](https://echelonfit.com/) sells bikes with its own class membership, Premier, at $39.99 a month. The EX-5s has a 22-inch screen and starts at $999.99, while the Connect EX-5 starts at $799.99. Echelon offers 60-day returns, the longest of the bikes here. We couldn't verify whether every feature works without Premier, so check before buying.
 
+![Echelon Connect EX-5s smart exercise bike from a US retailer listing](shot-echelon-ex-5s "Photo: Echelon via Walmart, January 2, 2027.")
+
 ### Concept2 BikeErg: Best No-Subscription Bike
 
 The [Concept2 BikeErg](https://www.concept2.com/bikeerg) costs $1,100 and uses an air flywheel, so resistance rises the harder you pedal. It includes the PM5 monitor and works with Concept2's free ErgData app, with Zwift optional. It doesn't have classes built in, so it suits self-directed riders.
 
+![Concept2 BikeErg official US product page](shot-concept2-bikeerg "Screenshot: Concept2, January 2, 2027.")
+
 ### App-Only: Keep Your Bike or Skip One
 
 If you already have a bike, or want classes without new hardware:
+
+![Peloton app mobile Peloton Gym screen from the official support guide](shot-peloton-app "Screenshot: Peloton Support, January 2, 2027.")
 
 - **Peloton App One** at $12.99 a month on the web gives unlimited strength, yoga and meditation, plus 3 cardio equipment classes a month.
 - **Peloton App+** at $28.99 a month adds unlimited cardio classes on any bike, treadmill or rower.

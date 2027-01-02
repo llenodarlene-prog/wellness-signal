@@ -42,6 +42,14 @@ Sources: each app's US App Store listing, Headspace's subscriptions page and Cal
 
 **Headspace.** Its [App Store listing](https://apps.apple.com/us/app/headspace-meditation-sleep/id493145008) states US subscription options of **$12.99 a month or $69.99 a year**. The [Headspace subscriptions page](https://www.headspace.com/subscriptions) offers a 14-day free trial and links to separate student and family plans. The listing also shows a "Headspace Plus" in-app purchase at $94.99, and it says coaching and therapy pricing varies by subscription.
 
+{{carousel: Prices and Trials screenshots}}
+
+![Calm support page explaining the free trial and renewal price](shot-calm-pricing "Screenshot: Calm Support, December 28, 2026.")
+
+![Headspace help page explaining what subscribers are charged at renewal](shot-headspace-pricing "Screenshot: Headspace Help, January 2, 2027.")
+
+{{/carousel}}
+
 **Calm.** According to [Calm's help center](https://support.calm.com/hc/en-us/articles/360003084493-Calm-Web-Free-Trial-Sign-Up-Cancellation-Steps), new users get a 14-day free trial of Calm Premium on the web, which converts to a **$79.99 annual subscription** unless you cancel at least 24 hours before it ends. Trials through the App Store or Google Play follow those stores' rules. Calm's App Store listing shows several in-app prices, including $14.99 and $16.99 entries, without saying which is monthly, so check the price on the purchase screen.
 
 **A worked example:** over two years on annual plans, Headspace costs 2 × $69.99 = **$139.98** and Calm costs 2 × $79.99 = **$159.98**, a $20 difference. Paying Headspace monthly for two years would cost 24 × $12.99 = $311.76, more than double its annual plan.
@@ -60,11 +68,23 @@ If you never want to pay, both are outclassed by fully free apps. Our comparison
 
 **Headspace** is built around structured courses. You start with basics and work through themed series on stress, focus, relationships and more, often led by former Buddhist monk and co-founder Andy Puddicombe. It suits people who want a clear path and a daily habit.
 
+{{carousel: Calm and Headspace app screenshots}}
+
+![Calm app Home screen with Daily Jay and Daily Calm sessions and Meditation, Sleep and Music shortcuts](shot-calm-home "Screenshot: Calm app, Home screen, January 2027.")
+
+![Headspace app Today tab with a Start your day suggestion and Favorites and Recent shortcuts](shot-headspace-home "Screenshot: Headspace app, Today tab, January 2027.")
+
+![Headspace app Meditate tab with Today's Meditation, courses and singles and beginning meditation](shot-headspace-meditation "Screenshot: Headspace app, Meditate tab, January 2027.")
+
+{{/carousel}}
+
 **Calm** offers meditation too, including a "Daily Calm" session and programs on topics such as anxiety and self-esteem, but it's less course-driven. It leans more toward relaxation, breathing exercises, music and soundscapes.
 
 ## Sleep Content Compared
 
 This is where Calm stands out. Its App Store listing advertises more than 100 exclusive Sleep Stories, bedtime audio read by narrators, alongside sleep music and soundscapes. Headspace offers Sleepcasts, which are long, ambient audio stories, plus wind-down exercises and a "Nighttime SOS" section for when you wake in the night.
+
+![Calm app Sleep Story player for Dreaming With Frida, with narrator and author credits](shot-calm-sleep-story "Screenshot: Calm app, Sleep Story player, January 2027.")
 
 If sleep audio is your main goal, compare more options in our guide to [meditation apps for sleep](/mind-sleep/meditation-apps-for-sleep-compared/). These apps can help you relax, but they aren't treatment for insomnia. If poor sleep lasts for weeks, talk to a doctor.
 

@@ -54,7 +54,7 @@ Digital eye strain, sometimes called computer vision syndrome, is usually less a
 
 ### The 20-20-20 Rule
 
-Every 20 minutes, look at something about 20 feet away for 20 seconds. It's a simple way to rest your focusing muscles and remind yourself to blink.
+The [American Academy of Ophthalmology](https://aao.org/eye-health/tips-prevention/are-computer-glasses-worth-it) recommends the rule, and it doesn't recommend special eyewear for computer use. Every 20 minutes, look at something about 20 feet away for 20 seconds. It's a simple way to rest your focusing muscles and remind yourself to blink.
 
 **A worked example:** in an 8-hour workday, a break every 20 minutes gives 8 × 3 = **24 breaks**. At 20 seconds each, that's 24 × 20 = 480 seconds, or **8 minutes** a day. Many people use a timer or app reminder.
 
@@ -187,5 +187,8 @@ If it's frequent, doesn't improve with breaks, or comes with pain or vision chan
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [Singh S, Keller PR, Busija L, et al. Blue-Light Filtering Spectacle Lenses for Visual Performance, Sleep, and Macular Health in Adults. Cochrane Database Syst Rev, 2023 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/37593770/)
 - [Cochrane, Blue-Light Filtering Spectacles: Plain Language Summary](https://www.cochrane.org/CD013244/EYES_blue-light-filtering-spectacles-reduce-eye-strain-or-improve-sleep-quality)
+- [American Academy of Ophthalmology, Are Blue Light-Blocking Glasses Worth It?](https://aao.org/eye-health/tips-prevention/are-computer-glasses-worth-it)

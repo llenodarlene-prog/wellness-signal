@@ -152,6 +152,8 @@ An EAP supports you through problems you already have. A wellness program focuse
 
 ## Sources
 
+*Figures and sources checked January 2, 2027.*
+
 - [U.S. Office of Personnel Management, What Is an Employee Assistance Program (EAP)?](https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/)
 - [Washington State Employee Assistance Program](https://eap.wa.gov/)
 - [29 CFR 2590.732, Special Rules Relating to Group Health Plans (Cornell LII)](https://www.law.cornell.edu/cfr/text/29/2590.732)

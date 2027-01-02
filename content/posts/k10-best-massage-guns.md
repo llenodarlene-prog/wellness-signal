@@ -59,29 +59,43 @@ The authors concluded massage guns "can help to improve short-term range of moti
 
 The [Hypervolt Go 2](https://hyperice.com/products/hypervolt-go-2-black) weighs 1.5 pounds, has three speeds, a 40W motor and two heads (flat and bullet). Hyperice lists 3 hours of battery. At a list price of $139, it's the cheapest model here, and it's light enough for travel.
 
+![Hyperice Hypervolt Go 2 massage gun product page](shot-hypervolt-go-2 "Screenshot: Hyperice, January 2, 2027.")
+
 ### Theragun Mini (3rd Gen): Most Compact
 
 The [Theragun Mini](https://www.therabody.com/products/theragun-mini-gen-3-black) is the smallest gun in this guide at 0.40 kg, with three speeds of 1,750, 2,100 and 2,400 percussions per minute and 150 minutes of battery. It comes with a 1-year limited warranty. It's best for calves, forearms and shoulders rather than large muscle groups.
+
+![Theragun Mini 3rd generation listing on a US retailer page](shot-theragun-mini-3 "Screenshot: Therabody via Best Buy, January 2, 2027.")
 
 ### Hypervolt 2: Best Mid-Size Quiet Option
 
 The [Hypervolt 2](https://hyperice.com/products/hypervolt-2-black) has a 60W brushless motor, three speeds, five heads and 3 hours of battery, at 1.8 pounds. Hyperice says its QuietGlide technology gives "near silent operation," but it doesn't publish a decibel figure.
 
+![Hyperice Hypervolt 2 massage gun product page](shot-hypervolt-2 "Screenshot: Hyperice, January 2, 2027.")
+
 ### Ekrin B37: Best Battery Life and Warranty
 
 The [Ekrin B37](https://www.ekrin.com/products/b37-percussion-massager) lists up to 8 hours of battery, five speeds from 1,400 to 3,200 RPM, a 15-degree angled handle, four attachments and a lifetime warranty. It's one of the few that publishes noise levels, at 35 to 55 dB. It showed as out of stock when we checked.
+
+![Ekrin B37 percussion massager product page](shot-ekrin-b37 "Screenshot: Ekrin Athletics, January 2, 2027.")
 
 ### Theragun Prime (6th Gen): Best Full-Size Ergonomic Handle
 
 The [Theragun Prime](https://www.therabody.com/products/theragun-prime-gen-6-massage-gun-navy) uses Therabody's triangle-shaped handle, which makes it easier to reach your back. It weighs 907 grams, has five speeds and 120 minutes of battery, and comes with a 1-year limited warranty.
 
+![Theragun Prime 6th generation listing on a US retailer page](shot-theragun-prime-6 "Screenshot: Therabody via Best Buy, January 2, 2027.")
+
 ### Bob and Brad D6 Ultra Max: Most Features
 
 The [Bob and Brad D6 Ultra Max](https://store.bobandbrad.com/products/bob-and-brad-d6-ultra-max-massage-gun) is the only model here that lists stall force (85 pounds) and adjustable amplitude (8 to 16 mm in 9 settings). It also has six speeds, four programs, eight heads, heat settings of 104°F and 113°F, red and near-infrared lights, and a 2-year warranty. Extra features don't mean better results; the research above tested percussion, not heat or light.
 
+![Bob and Brad D6 Ultra Max massage gun product photo](shot-bob-and-brad-d6 "Photo: Bob and Brad, January 2, 2027.")
+
 ### Theragun PRO Plus: Premium Option
 
 The [Theragun PRO Plus](https://www.therabody.com/products/theragun-pro-plus) is the most expensive model here at $649.99. It weighs 1,650 grams, has five speeds and about 150 minutes of battery. It showed as sold out when we checked. Most people don't need a gun at this price.
+
+![Theragun PRO Plus massage gun product photo](shot-theragun-pro-plus "Photo: Therabody, January 2, 2027.")
 
 ## How to Choose
 

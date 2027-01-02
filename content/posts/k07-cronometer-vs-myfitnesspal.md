@@ -42,6 +42,16 @@ Prices and features are from each company's site and the US App Store, checked D
 
 **Cronometer Basic.** The [Cronometer Gold page](https://cronometer.com/gold/) lists these as free: the barcode scanner, syncing with apps and devices (all integrations except its ChatGPT plugin), custom macro targets, custom foods and recipes, and 7-day reports and charts. The database has more than a million foods that are lab-analyzed or verified.
 
+{{carousel: MyFitnessPal screenshots}}
+
+![MyFitnessPal Diary screen with calorie goal, food, exercise and remaining calories, plus logged breakfast and lunch](shot-myfitnesspal-diary "Screenshot: MyFitnessPal app, Diary screen, January 2027.")
+
+![MyFitnessPal food search screen showing the Barcode Scan entry button](shot-myfitnesspal-barcode "Screenshot: MyFitnessPal Help, January 2, 2027.")
+
+![MyFitnessPal Scan a Barcode screen with the camera framing a product barcode](shot-myfitnesspal-scanner "Screenshot: MyFitnessPal app, barcode scanner, January 2027.")
+
+{{/carousel}}
+
 **MyFitnessPal free.** The free plan lets you log food from the full database, track calories and macros, and sync with apps. According to the [MyFitnessPal Premium page](https://www.myfitnesspal.com/premium), barcode scan and meal scan are "not included with free account." Voice logging, the AI coach, custom macro goals and ad-free logging are also Premium features.
 
 **A worked example:** say you log three packaged foods a day. With Cronometer's free scanner, that's three scans. On MyFitnessPal free, you'd search for each item by name and pick the right entry, which takes longer and risks choosing a wrong user-entered listing. Over a month, that's about 90 searches instead of 90 scans.
@@ -70,6 +80,14 @@ If you mostly cook at home or eat packaged foods, Cronometer's accuracy is usual
 ## Micronutrient Tracking
 
 Cronometer's main strength is detail. Its App Store listing says it tracks more than 95 vitamins and minerals, such as iron, vitamin D, magnesium and fiber. That's useful if you follow a vegetarian or vegan diet, are watching a specific nutrient, or are working with a dietitian. MyFitnessPal focuses on calories, macros and a smaller set of nutrients.
+
+{{carousel: Micronutrient Tracking screenshots}}
+
+![Cronometer mobile Diary screen with logged foods and nutrient summary](shot-cronometer-diary "Screenshot: Cronometer help center, January 2, 2027.")
+
+![Cronometer mobile nutrient target settings, Minerals section](shot-cronometer-targets "Screenshot: Cronometer help center, January 2, 2027.")
+
+{{/carousel}}
 
 If you're tracking nutrients for a medical reason, share the data with a qualified professional. Many [online dietitian services](/wellness/online-dietitian-services/) bill insurance for video visits.
 
