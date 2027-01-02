@@ -42,6 +42,14 @@ Sources: each app's US App Store listing, Headspace's subscriptions page and Cal
 
 **Headspace.** Its [App Store listing](https://apps.apple.com/us/app/headspace-meditation-sleep/id493145008) states US subscription options of **$12.99 a month or $69.99 a year**. The [Headspace subscriptions page](https://www.headspace.com/subscriptions) offers a 14-day free trial and links to separate student and family plans. The listing also shows a "Headspace Plus" in-app purchase at $94.99, and it says coaching and therapy pricing varies by subscription.
 
+{{carousel: Prices and Trials screenshots}}
+
+![Calm support page explaining the free trial and renewal price](shot-calm-pricing "Screenshot: Calm Support, December 28, 2026.")
+
+![Headspace help page explaining what subscribers are charged at renewal](shot-headspace-pricing "Screenshot: Headspace Help, January 2, 2027.")
+
+{{/carousel}}
+
 **Calm.** According to [Calm's help center](https://support.calm.com/hc/en-us/articles/360003084493-Calm-Web-Free-Trial-Sign-Up-Cancellation-Steps), new users get a 14-day free trial of Calm Premium on the web, which converts to a **$79.99 annual subscription** unless you cancel at least 24 hours before it ends. Trials through the App Store or Google Play follow those stores' rules. Calm's App Store listing shows several in-app prices, including $14.99 and $16.99 entries, without saying which is monthly, so check the price on the purchase screen.
 
 **A worked example:** over two years on annual plans, Headspace costs 2 × $69.99 = **$139.98** and Calm costs 2 × $79.99 = **$159.98**, a $20 difference. Paying Headspace monthly for two years would cost 24 × $12.99 = $311.76, more than double its annual plan.

@@ -74,21 +74,31 @@ For an eating disorder, a dietitian is one part of care. Make sure they coordina
 
 [Nourish](https://www.nourish.com/) says all its dietitians are RDNs, that it's in network with hundreds of insurance policies in all 50 states, and that 94% of its patients pay $0 out of pocket. It lists Medicare among accepted insurers. You sign up, verify insurance, choose a provider and meet by Zoom, with sessions of 50 to 60 minutes.
 
+![Nourish public insurance coverage check form with no information entered](shot-nourish-coverage "Screenshot: Nourish, January 2, 2027.")
+
 ### Fay: Directory-Style Matching
 
 [Fay](https://www.faynutrition.com/) connects members with registered dietitians after credential verification. You can filter by insurer, including a cash-pay option, and book online or in person. Fay says most members pay $0 with insurance and that booking takes under 3 minutes.
+
+![Fay insurance provider selection screen with no information entered](shot-fay-price "Screenshot: Fay, January 2, 2027.")
 
 ### Culina Health: Longer First Session
 
 [Culina Health](https://culinahealth.com/) was founded by registered dietitians and works via telehealth in 50 states. It says it's in network with most major plans and offers self-pay options. You're matched in about 10 minutes; the first session is 60 minutes and follow-ups are 45.
 
+![Culina Health booking and coverage flow, step 1, with no information entered](shot-culina-health-booking "Screenshot: Culina Health, January 2, 2027.")
+
 ### Berry Street: Fast Appointments
 
 [Berry Street](https://www.berrystreet.co/) says every provider is a licensed, board-certified registered dietitian, covers more than 1,250 insurance plans, and that 96% of patients pay $0 out of pocket. Same-day appointments are available. Its site shows program pricing examples but labels them as examples, not personal estimates.
 
+![Berry Street public intake welcome screen](shot-berry-street-intake "Screenshot: Berry Street, January 2, 2027.")
+
 ### Season Health: Dietitians Plus Meals
 
 [Season Health](https://www.seasonhealth.com/) says its dietitians are in network and that 95% of patients meet with a dietitian for free. It pairs counseling with an optional food marketplace for prepared meals, sold separately.
+
+![Season Health eligibility flow first question with no answer selected](shot-season-health-eligibility "Screenshot: Season Health, January 2, 2027.")
 
 ## How to Choose
 
