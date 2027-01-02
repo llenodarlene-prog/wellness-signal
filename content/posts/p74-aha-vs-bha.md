@@ -52,7 +52,7 @@ The FDA's advice for BHA products:
 
 ## Can You Use AHA and BHA Together?
 
-Some products combine them. Using two separate acids at once raises the chance of irritation, though, especially on sensitive skin or alongside retinoids. A safer start is one acid, a few times a week, then build up if your skin tolerates it. If you also use a retinoid, our [retinol vs retinal comparison](/beauty-aesthetics/retinol-vs-retinal/) covers how strong each one is.
+Some products combine them. Using two separate acids at once raises the chance of irritation, though, especially on sensitive skin or alongside retinoids. A safer start is one acid, a few times a week, then build up if your skin tolerates it. Because acids raise sun sensitivity, pair them with daily SPF, either [mineral or chemical sunscreen](/beauty-aesthetics/mineral-vs-chemical-sunscreen/).
 
 ## Signs You're Overdoing It
 

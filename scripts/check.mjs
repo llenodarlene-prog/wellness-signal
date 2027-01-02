@@ -49,10 +49,21 @@ for (const f of ['dist/mcp/index.php', 'dist/mcp/calculators.php', 'dist/mcp/ser
     if (/rel="[^"]*sponsored/.test(unpaid) || unpaid.includes('sponsored-label')) throw new Error('weightlifting apps: unpaid page has a sponsored marker');
     if (!/href="https:\/\/help\.strongapp\.io[^"]*" rel="noopener"/.test(unpaid)) throw new Error('weightlifting apps: editorial links changed');
   }
-  // Polaris Health placement removed December 2026: the Fitbod guide is unpaid again.
+  // Polaris Health #5 sponsored entry in the Fitbod guide: disclosure first, count parity, FAQs, only one paid link.
   const fitbod = await read('/fitness/fitbod-alternatives/');
-  if (fitbod && (/rel="[^"]*sponsored/.test(fitbod) || fitbod.includes('sponsored-label') || fitbod.includes('Polaris'))) throw new Error('fitbod alternatives: sponsored placement markers remain after removal');
-  for (const [path, brand, href] of [['/fitness/workout-planner-apps/', 'Gym Life', 'https://gymlifeapp.com']]) {
+  if (fitbod) {
+    const h1 = (fitbod.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || '';
+    const title = (fitbod.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '';
+    if (!h1.includes('5 Strength Apps') || /\b4 Strength Apps\b/.test(fitbod)) throw new Error('fitbod alternatives: H1 and copy must say 5 alternatives');
+    const entries = [...fitbod.matchAll(/<h2[^>]*>\s*(\d)\. /g)].map(m => +m[1]);
+    if (entries.join() !== '1,2,3,4,5') throw new Error(`fitbod alternatives: expected entries 1-5, found ${entries.join()}`);
+    const body = fitbod.slice(fitbod.indexOf('<h1')), disclosure = body.indexOf('sponsored inclusion'), firstPaid = body.indexOf('Polaris Health');
+    if (disclosure < 0 || (disclosure > firstPaid && !/^Polaris Health \(sponsored\)/.test(body.slice(firstPaid)))) throw new Error('fitbod alternatives: payment disclosure must precede the first Polaris mention');
+    if ((fitbod.match(/rel="sponsored noopener"/g) || []).length !== 1) throw new Error('fitbod alternatives: exactly one sponsored link expected');
+    if (!/<details id="[^"]+"[^>]*>\s*<summary[^>]*>[^<]*What Is Polaris Health\?/.test(fitbod)) throw new Error('fitbod alternatives: Polaris FAQ must render as a visible accordion');
+    if (title.includes('Polaris')) throw new Error('fitbod alternatives: title changed unexpectedly');
+  }
+  for (const [path, brand, href] of [['/fitness/workout-planner-apps/', 'Gym Life', 'https://gymlifeapp.com'], ['/fitness/fitbod-alternatives/', 'Polaris Health', 'https://polarishealth.ai/']]) {
     const html = await read(path);
     if (!html) continue;
     if (!html.includes(`href="${href}" rel="sponsored noopener"`)) throw new Error(`${path}: paid link to ${href} lost rel="sponsored noopener"`);

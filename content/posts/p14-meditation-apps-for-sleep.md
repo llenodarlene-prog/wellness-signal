@@ -183,7 +183,7 @@ The most useful app is often the one whose content and access rules match a pers
 3. **Review nighttime controls.** Consider timers, repeat settings and offline availability.
 4. **Check voice and pacing.** Narration style may influence whether a session feels comfortable.
 5. **Confirm renewal terms.** Review annual versus monthly billing and the relevant cancellation process.
-6. **Consider privacy.** Read the provider's data practices, especially if the app collects sleep or health information or connects to a [sleep-tracking wearable](/longevity-recovery/whoop-vs-oura/).
+6. **Consider privacy.** Read the provider's data practices, especially if the app collects sleep or health information or connects to a [sleep-tracking wearable](/mind-sleep/oura-ring-vs-apple-watch/).
 
 Apps also differ in whether they require an account and how much device interaction is needed at bedtime. A simple routine may be preferable to extensive browsing if the purpose is to wind down.
 

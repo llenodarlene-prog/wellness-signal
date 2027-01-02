@@ -52,7 +52,7 @@ An under-desk elliptical uses a shorter, gliding foot path instead of a bike's c
 
 ![WalkingPad C2 foldable walking treadmill product page showing the $399 price](shot-walkingpad-c2 "Screenshot: WalkingPad, WalkingPad C2 Foldable Walking Treadmill product page, captured December 2026.")
 
-A walking pad adds the most movement, but typing and detailed work get harder while walking. Use it only at its rated speed, with clear space around the belt. Example: the **WalkingPad C2** was listed at **$399** (down from $599) in December 2026. Our [walking pad vs treadmill guide](/fitness/walking-pad-vs-treadmill/) explains which one fits your space and goals.
+A walking pad adds the most movement, but typing and detailed work get harder while walking. Use it only at its rated speed, with clear space around the belt. Example: the **WalkingPad C2** was listed at **$399** (down from $599) in December 2026. Check the manufacturer's desk and space guidance before buying. For time spent seated, the [best ergonomic office chairs](/work-wellness/best-ergonomic-office-chairs/) differ most in adjustments and warranties.
 
 ## 4. Resistance Bands
 

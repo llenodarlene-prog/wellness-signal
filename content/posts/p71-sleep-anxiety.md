@@ -87,7 +87,7 @@ Yes. Some people feel fine all day and only get anxious as bedtime approaches, w
 
 ### Does Melatonin Help Sleep Anxiety?
 
-Melatonin isn't a treatment for anxiety. Guidelines recommend CBT-I first for chronic insomnia. Ask a doctor or pharmacist before trying any sleep aid.
+Melatonin isn't a treatment for anxiety, and [melatonin dosage](/mind-sleep/melatonin-dosage/) labels are often inaccurate. Guidelines recommend CBT-I first for chronic insomnia. Ask a doctor or pharmacist before trying any sleep aid.
 
 ### Should I Get Out of Bed If I Can't Sleep?
 

@@ -44,7 +44,7 @@ KFF's published comparison applies to firms offering health benefits. KFF's 2026
 
 ### Why Employer Size Changes Access
 
-Larger firms more frequently offer the programs assessed by KFF, but that finding does not show how frequently employees use the benefits. Spending on these services is sized separately in our [corporate wellness market](/work-wellness/corporate-wellness-market-size-employer-spending/) comparison. Cost, administration and employee needs can influence what employers provide.
+Larger firms more frequently offer the programs assessed by KFF, but that finding does not show how frequently employees use the benefits. Spending on these services is sized separately in our [corporate wellness market](/work-wellness/corporate-wellness-market-size-employer-spending/) comparison. Cost, administration and employee needs can influence what employers provide. Confidential counseling usually comes through separate [employee assistance programs](/work-wellness/employee-assistance-programs/).
 
 ## Historical CDC Worksite Data
 
@@ -62,7 +62,7 @@ An employee completing a screening, attending a class or enrolling in coaching r
 
 A 2019 JAMA trial included 32,974 employees across 160 worksites. Researchers found changes in some self-reported behaviors after 18 months but no statistically significant effects on measured clinical markers, healthcare spending or employment outcomes.
 
-Environmental changes show a similar gap between engagement and outcomes. Reviews find that [standing desk benefits](/work-wellness/standing-desk-benefits/) are mostly about less sitting rather than more exercise, which is worth knowing before an employer buys [desk exercise equipment](/work-wellness/best-desk-exercise-equipment/) for every workstation.
+Environmental changes show a similar gap between engagement and outcomes. Seating is part of the same picture; our [best ergonomic office chairs](/work-wellness/best-ergonomic-office-chairs/) guide uses OSHA's checklist, and screen eye strain is usually better fixed by breaks than by [blue light glasses](/work-wellness/blue-light-glasses/). Time off matters too, yet many workers hide why they take [mental health days](/work-wellness/mental-health-days/). Reviews find that [standing desk benefits](/work-wellness/standing-desk-benefits/) are mostly about less sitting rather than more exercise, which is worth knowing before an employer buys [desk exercise equipment](/work-wellness/best-desk-exercise-equipment/) for every workstation.
 
 ## Measuring Program Performance
 
